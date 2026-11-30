@@ -213,11 +213,6 @@ def apply_figure_style(*, frame="open", font=None, sizes=(8, 7, 6), grid=False):
     mpl.rcParams.update(rc)
 
 
-# Load data
-pr = pd.read_parquet('/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/artifacts/proj_9e1556dba6c0/0317533f-7ccb-4c33-8632-c1aae63b1bb0/vfff66702_probe_sessions.parquet')
-st = pd.read_csv('/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/artifacts/proj_9e1556dba6c0/4c8ba1c8-7b7d-44dc-b9a8-8f25517ac392/vb7aed25d_session_table.csv')
-cnn = pd.read_parquet('/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/artifacts/proj_9e1556dba6c0/cfe9cd99-46d6-4232-a9dc-0f73f5d80140/v1084c10e_lobo_cnn_sessions.parquet')
-
 # Figure
 apply_figure_style()
 

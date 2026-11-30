@@ -1,0 +1,10 @@
+ok       contrast_check.csv                                           rows=     3 max|diff|=0
+ok       halfwidth_scaling.csv                                        rows=  1980 max|diff|=0
+ok       scaling_constants.csv                                        rows=     3 max|diff|=0
+ok       simulation_candidates.csv                                    rows=     9 max|diff|=0
+ok       power_simulation.csv                                         rows=    81 max|diff|=0
+ok       power_simulation_replicates.parquet                          rows= 81000 max|diff|=0
+ok       planning_numbers.csv                                         rows=    36 max|diff|=0
+ok       power_at_tabulated_sizes.csv                                 rows=    36 max|diff|=0
+ok       shipped_vs_new_simulation.csv                                rows=    24 max|diff|=0
+9/9 tables identical

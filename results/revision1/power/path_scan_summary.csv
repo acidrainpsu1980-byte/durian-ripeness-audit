@@ -1,0 +1,7 @@
+version,pattern_class,lines,files,files_scanned
+bac094e,A_absolute,3,1,95
+bac094e,B_home_relative,2,1,95
+bac094e,C_layout,6,5,95
+worktree,A_absolute,0,0,97
+worktree,B_home_relative,2,1,97
+worktree,C_layout,6,5,97
