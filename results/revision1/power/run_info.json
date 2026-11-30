@@ -1,0 +1,22 @@
+{
+ "population_sessions": 104,
+ "fruits": 103,
+ "replicates_per_cell": 1000,
+ "fracs_simulated": [
+  1.0,
+  1.5,
+  2.0,
+  3.0,
+  4.0,
+  6.0,
+  8.0,
+  10.0,
+  12.0
+ ],
+ "n_boot": 2000,
+ "n_perm": 20000,
+ "seed0": 20261130,
+ "F1_scaling_rows_max_abs_diff_vs_shipped": 0.0,
+ "sessions_per_fruit": 1.0097087378640777,
+ "defaults_used": true
+}

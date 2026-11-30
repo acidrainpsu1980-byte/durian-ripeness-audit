@@ -1,0 +1,9 @@
+## power_analysis.py of bac094e: compare_tables.py docs/protocol <regenerated> (exit 0)
+ok       power_analysis.csv                                           rows=    46 max|diff|=0
+ok       power_halfwidth_scaling.csv                                  rows=   660 max|diff|=0
+2/2 tables identical
+
+## power_analysis.py of worktree: compare_tables.py docs/protocol <regenerated> (exit 0)
+ok       power_analysis.csv                                           rows=    46 max|diff|=0
+ok       power_halfwidth_scaling.csv                                  rows=   660 max|diff|=0
+2/2 tables identical
