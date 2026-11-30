@@ -1,0 +1,9 @@
+current lobo:Immature: train 3390 endpoint knocks (4102 baseline knocks), test 1474, 7s
+current lobo:Mature: train 2472 endpoint knocks (4819 baseline knocks), test 2392, 5s
+current lobo:Overmature: train 3866 endpoint knocks (4643 baseline knocks), test 998, 7s
+current outer:0: train 3757 endpoint knocks (5331 baseline knocks), test 1107, 7s
+current outer:1: train 3980 endpoint knocks (5466 baseline knocks), test 884, 7s
+current outer:2: train 3816 endpoint knocks (5436 baseline knocks), test 1048, 7s
+current outer:3: train 3833 endpoint knocks (5357 baseline knocks), test 1031, 7s
+current outer:4: train 4070 endpoint knocks (5538 baseline knocks), test 794, 8s
+DONE

@@ -1,0 +1,71 @@
+[tail of the ANCHOR block; stage-1 top-level tables (fusion_results*.csv etc.) copied from results/ because stage 1 of run_all.sh was not run in this call]
+Traceback (most recent call last):
+  File "/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/adc8da18-0ca5-44d1-a01b-fc1bfd08966f/repo/src/audit/build_supplementary_tables.py", line 30, in <module>
+    T["S12_nested_selection_choices"] = r("v14/nested_choices.csv")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/adc8da18-0ca5-44d1-a01b-fc1bfd08966f/repo/src/audit/build_supplementary_tables.py", line 13, in <lambda>
+    r = lambda f: pd.read_csv(os.path.join(RES, f), low_memory=False)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1866, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 423, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2721, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2988, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/common.py", line 948, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results_repro/v14/nested_choices.csv'
+MISSING  TableS24_preregistered_adaptation.csv
+MISSING  TableS25_fruit_specific_baseline.csv
+MISSING  TableS26_foundation_encoders.csv
+MISSING  TableS27_anchored_shift.csv
+MISSING  TableS28_ranking_vs_thresholding.csv
+MISSING  TableS29_rank_then_anchor.csv
+0/6 tables identical
+Matplotlib is building the font cache; this may take a moment.
+ok       power_analysis.csv                                           rows=    46 max|diff|=0
+ok       power_halfwidth_scaling.csv                                  rows=   660 max|diff|=0
+ok       harvest_variance_scenarios.csv                               rows=    42 max|diff|=0
+3/3 tables identical
+EXIT 0
+[supplementary S24-S29 retry: results/v14, v15, v20 copied into results_repro/ as stages 3-4 and LABELSENS were not run in this call]
+Traceback (most recent call last):
+  File "/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/adc8da18-0ca5-44d1-a01b-fc1bfd08966f/repo/src/audit/build_supplementary_tables.py", line 69, in <module>
+    S = r("v17/matched_space_summary.csv"); C = r("v17/procedure_level_comparisons.csv")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/adc8da18-0ca5-44d1-a01b-fc1bfd08966f/repo/src/audit/build_supplementary_tables.py", line 13, in <lambda>
+    r = lambda f: pd.read_csv(os.path.join(RES, f), low_memory=False)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1866, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 423, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2721, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2988, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/common.py", line 948, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results_repro/v17/matched_space_summary.csv'
+EXIT 1
+[supplementary S24-S29 retry 2: every results/<dir> not regenerated by the ANCHOR block copied into results_repro/]
+ok       TableS24_preregistered_adaptation.csv                        rows=  1175 max|diff|=0
+ok       TableS25_fruit_specific_baseline.csv                         rows=   163 max|diff|=0
+ok       TableS26_foundation_encoders.csv                             rows=   440 max|diff|=0
+ok       TableS27_anchored_shift.csv                                  rows=   115 max|diff|=0
+ok       TableS28_ranking_vs_thresholding.csv                         rows=    33 max|diff|=0
+ok       TableS29_rank_then_anchor.csv                                rows=   127 max|diff|=0
+6/6 tables identical
+EXIT 0

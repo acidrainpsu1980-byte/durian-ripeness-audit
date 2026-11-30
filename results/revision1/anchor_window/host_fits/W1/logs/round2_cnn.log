@@ -1,0 +1,19 @@
+tri lobo -> Immature ref knocks 2680
+tri Mature -> Immature ref knocks 2680
+tri Overmature -> Immature ref knocks 2680
+tri lobo -> Mature ref knocks 1963
+tri Immature -> Mature ref knocks 1963
+tri Overmature -> Mature ref knocks 1963
+tri lobo -> Overmature ref knocks 2139
+tri Immature -> Overmature ref knocks 2139
+tri Mature -> Overmature ref knocks 2139
+bin lobo -> Immature ref knocks 1474
+bin Mature -> Immature ref knocks 1474
+bin Overmature -> Immature ref knocks 1474
+bin lobo -> Mature ref knocks 2392
+bin Immature -> Mature ref knocks 2392
+bin Overmature -> Mature ref knocks 2392
+bin lobo -> Overmature ref knocks 1112
+bin Immature -> Overmature ref knocks 1112
+bin Mature -> Overmature ref knocks 1112
+control C1 outer vs round-1 M5 max|diff| 0.0

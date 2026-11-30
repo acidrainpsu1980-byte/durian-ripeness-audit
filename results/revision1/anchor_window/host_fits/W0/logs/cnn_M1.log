@@ -1,0 +1,6 @@
+knock labels changed: 522
+CNN_NORM anchor reference knocks 7600
+lobo:Immature: train 8424 knocks, test 5095, knock acc 0.574, 40s
+lobo:Mature: train 8223 knocks, test 5626, knock acc 0.509, 38s
+lobo:Overmature: train 8509 knocks, test 4988, knock acc 0.526, 40s
+DONE

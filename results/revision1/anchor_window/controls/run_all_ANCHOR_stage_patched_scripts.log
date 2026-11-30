@@ -1,0 +1,93 @@
+[ANCHOR] intake-anchored calibration and physics-guided acoustics -> results_repro/v21
+ok       anchor_sessions.csv                                          rows=   315 max|diff|=0
+1/1 tables identical
+ok       anchor_draws.csv                                             rows=   580 max|diff|=0
+1/1 tables identical
+ok       anchor_draws.csv                                             rows=   580 max|diff|=0
+ok       anchor_sensitivity.csv                                       rows=    80 max|diff|=0
+ok       anchor_sessions.csv                                          rows=   315 max|diff|=0
+ok       primary_contrasts.csv                                        rows=     3 max|diff|=0
+ok       scores.csv                                                   rows=   840 max|diff|=0
+ok       secondary_contrasts.csv                                      rows=    45 max|diff|=0
+ok       within_batch_scores.csv                                      rows=    64 max|diff|=0
+ok       within_batch_summary.csv                                     rows=    10 max|diff|=0
+ok       anchor_sens_classical.parquet                                rows= 13696 max|diff|=0
+ok       anchor_sens_cnn.parquet                                      rows=  4304 max|diff|=0
+ok       lobo_baselines_sessions.parquet                              rows=  4035 max|diff|=0
+ok       lobo_classical_sessions.parquet                              rows=  5625 max|diff|=0
+ok       lobo_cnn_sessions.parquet                                    rows=  1883 max|diff|=0
+ok       physics_knocks.parquet                                       rows= 15709 max|diff|=0
+ok       physics_recordings.parquet                                   rows=   538 max|diff|=0
+ok       within_batch_physics.parquet                                 rows=  5380 max|diff|=0
+ok       within_batch_rgb.parquet                                     rows=  6240 max|diff|=0
+ok       within_batch_thermal.parquet                                 rows=  5500 max|diff|=0
+18/18 tables identical
+ok       inner_scores.csv                                             rows=    45 max|diff|=0
+ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+ok       scores.csv                                                   rows=    40 max|diff|=0
+ok       secondary_contrasts.csv                                      rows=     9 max|diff|=0
+ok       selection.csv                                                rows=     3 max|diff|=0
+ok       cnn_sessions.parquet                                         rows=  1614 max|diff|=0
+ok       inner_classical_sessions.parquet                             rows=  1712 max|diff|=0
+7/7 tables identical
+ok       inner_scores.csv                                             rows=    36 max|diff|=0
+ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+ok       priors.csv                                                   rows=     9 max|diff|=0
+ok       scores.csv                                                   rows=    36 max|diff|=0
+ok       secondary_contrasts.csv                                      rows=    12 max|diff|=0
+ok       selection.csv                                                rows=     3 max|diff|=0
+6/6 tables identical
+ok       baseline_only_diagnostic.csv                                 rows=     4 max|diff|=0
+ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+ok       scores.csv                                                   rows=   117 max|diff|=0
+ok       secondary_contrasts.csv                                      rows=    40 max|diff|=0
+ok       classical_sessions.parquet                                   rows=  6930 max|diff|=0
+5/5 tables identical
+ok       audio_family_contrasts.csv                                   rows=     4 max|diff|=0
+ok       baseline_only_diagnostic.csv                                 rows=     2 max|diff|=0
+ok       batch_decodability.csv                                       rows=    17 max|diff|=0
+ok       posthoc_auc_ci.csv                                           rows=    33 max|diff|=0
+ok       posthoc_auc_diff.csv                                         rows=    15 max|diff|=0
+ok       posthoc_shift_diagnostic.csv                                 rows=    33 max|diff|=0
+ok       posthoc_shift_rules.csv                                      rows=    28 max|diff|=0
+ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+ok       scores.csv                                                   rows=   264 max|diff|=0
+ok       secondary_contrasts.csv                                      rows=    42 max|diff|=0
+10/10 tables identical
+ok       per_batch_ci.csv                                             rows=    32 max|diff|=0
+ok       primary_contrast.csv                                         rows=     1 max|diff|=0
+ok       scores.csv                                                   rows=    68 max|diff|=0
+ok       secondary_contrasts.csv                                      rows=    14 max|diff|=0
+4/4 tables identical
+ok       batch_decodability_centred.csv                               rows=     2 max|diff|=0
+ok       posthoc_oracle_headroom.csv                                  rows=    13 max|diff|=0
+ok       posthoc_oracle_headroom_contrasts.csv                        rows=     8 max|diff|=0
+ok       primary_contrast.csv                                         rows=     1 max|diff|=0
+ok       ranking_offset_diagnostics.csv                               rows=    36 max|diff|=0
+ok       scores.csv                                                   rows=    48 max|diff|=0
+ok       secondary_contrasts.csv                                      rows=    14 max|diff|=0
+7/7 tables identical
+Traceback (most recent call last):
+  File "/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/adc8da18-0ca5-44d1-a01b-fc1bfd08966f/repo/src/audit/build_supplementary_tables.py", line 15, in <module>
+    fu = r("fusion_results.csv")
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/adc8da18-0ca5-44d1-a01b-fc1bfd08966f/repo/src/audit/build_supplementary_tables.py", line 13, in <lambda>
+    r = lambda f: pd.read_csv(os.path.join(RES, f), low_memory=False)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1866, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 423, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2721, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2988, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/Users/sakonchankhachon/.claude-science/conda/envs/durian/lib/python3.12/site-packages/pandas/io/common.py", line 948, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results_repro/fusion_results.csv'
+EXIT 1

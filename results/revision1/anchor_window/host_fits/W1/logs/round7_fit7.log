@@ -1,0 +1,9 @@
+blocks built 268 sessions 1s
+identity F3 vs round 6 max|diff| 0.0e+00
+R7 done 2s
+R7-nc done 3s
+R7-ce done 4s
+R7-A done 4s
+R7-noRGB done 5s
+rows 4453 | intake per batch {'Immature': 59, 'Mature': 54, 'Overmature': 36} | selected C [0.001, 0.01, 0.1]
+pair counts (first LOBO split of R7) {'Mature': 420, 'Overmature': 204} | 13s

@@ -1,0 +1,6 @@
+window W1: uncertain sessions 13
+label_common  Overripe  Ripe  Unripe
+anchor                              
+False               49    57      13
+True                 0     3     146
+anchor recordings 298

@@ -1,0 +1,6 @@
+Immature anchor knocks src/tgt 4102 2680 all tgt 4154 shift [-0.14   0.129 -0.375]
+Mature anchor knocks src/tgt 4819 1963 all tgt 4355 shift [ 0.219 -0.913 -0.375]
+Overmature anchor knocks src/tgt 4643 2139 all tgt 4069 shift [ 1.654 -1.628 -1.489]
+control reload M0r vs M0 max|diff| 7.450580596923828e-06
+control M0 vs shipped cnn_lobo_recprobs max|diff| 0.0 recordings 432
+{'M0': 269, 'M1': 269, 'M2': 269, 'M3': 269, 'M4': 269, 'M5': 269, 'M6': 269}

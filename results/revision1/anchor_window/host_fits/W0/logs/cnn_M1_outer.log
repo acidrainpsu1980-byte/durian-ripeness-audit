@@ -1,0 +1,8 @@
+knock labels changed: 522
+CNN_NORM anchor reference knocks 7600
+outer:0: train 9695 knocks, test 3582, knock acc 0.719, 46s
+outer:1: train 10018 knocks, test 3162, knock acc 0.696, 46s
+outer:2: train 10064 knocks, test 3162, knock acc 0.688, 46s
+outer:3: train 10122 knocks, test 3095, knock acc 0.684, 47s
+outer:4: train 10413 knocks, test 2708, knock acc 0.668, 48s
+DONE
