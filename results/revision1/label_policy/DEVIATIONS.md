@@ -1,6 +1,6 @@
 # RA3 (label policy) — deviations from and additions to `docs/ANALYSIS_PLAN_revision1.md`
 
-Written 30 November 2026 with the results. Nothing planned was dropped: parts (a), (b) and (c) were run at the stated depth
+Written 30 November 2026 with the results; addition E appended later the same day. Nothing planned was dropped: parts (a), (b) and (c) were run at the stated depth
 (10 partitions × 3 sets × 4 cells; CDR-RO, F3 and R6 refitted without each set and scored with and without it; 20 draws per set).
 
 ## Departures and choices the plan left open
@@ -45,6 +45,18 @@ C. **Second manifest** (`across_partitions.csv`, `p0cpu_p1to9_gpu`): the ten-par
    of the main text; the wording rule gives the same outcome.
 D. **`R6 − F3`** rows in `lobo_contrasts.csv` (the effect of the anchored shift under each policy); not interpreted in the summary.
 
+E. **Seed variability of the batch-held-out knock CNN** (added 30 November 2026, **requested by the lead after the planned results and
+   additions A–D had been seen**; it also bears on Reviewer 1, comment 3). The M0 network behind CDR-RO refitted on the GPU with seeds 1–5
+   in addition to the shipped seed 42, with the unchanged training set and with each of the three sets removed from training (60 fits);
+   tables `lobo_seed_scores.csv`, `lobo_seed_contrasts.csv`, `lobo_seed_summary.csv`, `lobo_seed_fall.csv`, `lobo_seed_agreement.csv`;
+   section 5b of the summary. For this, `cnn_label.py` received a `CNN_SEED` switch (default 42) and `cnn_pack.py` an optional seed
+   column (`CNN_PACK_SEED`); with the default the script is bit-identical to the version that produced every other fit (15 fits refitted
+   with the switch unset and 3 with `CNN_SEED=42`: max |diff| 0, `cnn_seed_check.json`; the earlier version is kept on the host as
+   `cnn_label_v1.py`). No other result was changed: all 13 earlier tables regenerate identically. The verdict criterion of section 5b
+   ("yes" only if every seed shows a fall and the mean fall is at least twice the seed SD of the unchanged network) was chosen after
+   the seed results had been seen. Six seeds describe the spread only roughly; seed variability of the ten-partition fits, of the control
+   draws and of the other models was not examined.
+
 ## Incidents
 
 - The first GPU job stopped before any CNN fit because of an error in my own input check (a chained comparison); the F3 refits of that
@@ -55,8 +67,7 @@ D. **`R6 − F3`** rows in `lobo_contrasts.csv` (the effect of the anchored shif
 
 ## Not done
 
-- **Seed variability of the knock CNN.** Every fit uses the shipped seed (42). A seed-variability diagnostic for the batch-held-out
-  networks (the unchanged and the three retrained M0 networks refitted with further seeds) was considered after part (b), because the
-  CPU-versus-GPU difference of the unchanged network (16 of 104 gated predictions) suggests that the reference is sensitive to numerical
-  detail; it was not run. The matched random-removal controls measure deletion variability, not seed variability (limitation 2 of the summary).
+- **Seed variability of the knock CNN** was not part of the first delivery (every fit used the shipped seed 42). For the batch-held-out
+  networks it was run afterwards at the lead's request (addition E above). It remains not done for the ten-partition fits, the control
+  draws and the other models; the matched random-removal controls measure deletion variability, not seed variability.
 - No CPU refit of any retrained knock CNN (item 1 above); no control draws on partitions p1–p9 (the plan asks for the primary partition).

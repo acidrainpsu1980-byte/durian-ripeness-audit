@@ -5,6 +5,8 @@
   python src/revision1/label_policy/evaluate_lp.py lobo         (b) CDR-RO, F3, R6 leave-one-batch-out, refitted without each set
   python src/revision1/label_policy/evaluate_lp.py lobo_controls   addition to the plan (DEVIATIONS.md): the 20 matched random-removal
                                                                 draws of each set applied to the leave-one-batch-out arms
+  python src/revision1/label_policy/evaluate_lp.py lobo_seeds      addition to the plan (DEVIATIONS.md, E): seed variability of the
+                                                                leave-one-batch-out knock CNN (seeds 1-5 and the shipped seed 42)
 Inputs in $LP_OUT (default results/revision1/label_policy): fits/, fits_ctrl/ (classical_fits.py), cnn_recording_probs.parquet
 (cnn_label.py + cnn_pack.py, GPU), f3_sessions.parquet (f3_label.py), control_sessions.csv (prepare_lists.py).
 Output tables go to $LP_TABLES (default = $LP_OUT).
@@ -349,5 +351,80 @@ def lobo_controls():
     print(S.drop(columns=["n_draws", "draws_q25", "draws_q75"]).round(3).to_string(index=False))
 
 
+def lobo_seeds():
+    """Seed variability of the batch-held-out knock CNN (addition E of DEVIATIONS.md, requested by the lead on 30 November 2026 after the
+    planned results had been seen). The M0 network behind CDR-RO is refitted on GPU with seeds 1-5 in addition to the shipped seed 42,
+    with the unchanged training set and with each exclusion set removed from training. F3 and R6 have no seed (deterministic logistic
+    probes), so R6 - CDR-RO and F3 - CDR-RO vary with the CNN seed only. Contrasts: ev.paired (fruit-cluster bootstrap, 2,000, seed 42)."""
+    sys.path.insert(0, os.path.join(HERE, "..", "..", "foundation")); import round5 as r5
+    ev = r5.ev; B = r5.B; Q = lp.question_sets().set_index("session_id")
+    d, T, A, pop, lab, fb, ff = r5.context(); pop = np.asarray(pop)
+    y = T.loc[pop, "y"].values.astype(int); fruit = T.loc[pop, "fruit_id"].values.astype(int); bat = T.loc[pop, "Maturity_Stage"].values
+    R = pd.read_parquet(f"{OUT}/cnn_recording_probs.parquet"); R = R[(R.split == "lobo") & R.variant.isin(["none"] + SETS)].assign(seed=42)
+    R = pd.concat([R, pd.read_parquet(f"{OUT}/cnn_seed_recording_probs.parquet")], ignore_index=True)
+    F3 = pd.read_parquet(f"{OUT}/f3_sessions.parquet")
+    man = pd.read_csv("data/sound_recording_manifest.csv").set_index("file"); base = set(open("data/sound_exclude_wrong_session.txt").read().split())
+    R = R[~R.file.isin(base)].copy(); R["session_id"] = R.file.map(man.session_id); seeds = sorted(int(x) for x in R.seed.unique()); assert seeds == [1, 2, 3, 4, 5, 42], seeds
+    cpu = pd.read_parquet("results/v21/lobo_cnn_sessions.parquet"); cpu = cpu[cpu.variant == "M0"].set_index("session_id")
+    gate = lambda S_: 1 + S_.loc[pop, ["p_Ripe", "p_Overripe"]].values.argmax(1)
+    cdr = {(v, sd): gate(R[(R.variant == v) & (R.seed == sd)].groupby("session_id")[CLS].mean()) for v in ["none"] + SETS for sd in seeds}
+    cdr_cpu = gate(cpu); fus = {}
+    for v in ["none"] + SETS:
+        P6 = F3[F3.variant == v].assign(model="F3", split="lobo")
+        fus[v] = {"F3": 1 + P6[P6.role == "endpoint"].set_index("session_id").loc[pop, ["p_Ripe", "p_Overripe"]].values.argmax(1), "R6": r5._anchored(P6, "F3", pop, bat)[0]}
+    cells = [("all", "none", "all", "none", np.ones(len(pop), bool))]
+    for s in SETS:
+        inset = Q.loc[pop, f"q_{s}"].values
+        cells += [("all", s, "without", "none", ~inset), ("without", s, "without", s, ~inset), ("without", s, "all", s, np.ones(len(pop), bool))]
+    sc, con = [], []
+    for tr, s, score, v, k in cells:
+        for sd in seeds + ["cpu_shipped_42"]:
+            if sd == "cpu_shipped_42" and v != "none": continue
+            c = cdr_cpu if sd == "cpu_shipped_42" else cdr[(v, sd)]; plat = "cpu_shipped" if sd == "cpu_shipped_42" else "gpu"; sdn = 42 if sd == "cpu_shipped_42" else sd
+            for b in ["pooled"] + B:
+                kb = k & ((bat == b) if b != "pooled" else True)
+                sc.append(dict(train=tr, session_set=s, score=score, platform=plat, seed=sdn, batch=b, arm="CDR_RO", **ev.endpoint_scores(y[kb], c[kb])))
+            for cand in ["R6", "F3"]:
+                r = ev.paired(y[k], c[k], fus[v][cand][k], fruit[k])
+                con.append(dict(train=tr, session_set=s, score=score, platform=plat, seed=sdn, contrast=f"{cand} - CDR_RO", n_sessions=int(k.sum()),
+                                **{f"{cand_}_macro_f1_RO": ev.endpoint_scores(y[k], p[k])["macro_f1_RO"] for cand_, p in [("CDR_RO", c), (cand, fus[v][cand])]}, **r))
+    SC = pd.DataFrame(sc); CN = pd.DataFrame(con); summ = []; G = SC[SC.platform == "gpu"]
+    for (tr, s, score, b), g in G.groupby(["train", "session_set", "score", "batch"], sort=False):
+        x = g.set_index("seed").macro_f1_RO
+        summ.append(dict(train=tr, session_set=s, score=score, statistic="CDR_RO_macro_f1_RO", batch=b, n=int(g.n.iloc[0]), n_seeds=len(x), seed42=x[42], seeds_mean=x.mean(),
+                         seeds_sd=x.std(ddof=1), seeds_min=x.min(), seeds_max=x.max()))
+    for (tr, s, score, c), g in CN[CN.platform == "gpu"].groupby(["train", "session_set", "score", "contrast"], sort=False):
+        x = g.set_index("seed").d_f1_pp
+        summ.append(dict(train=tr, session_set=s, score=score, statistic=c.replace(" - ", "_minus_") + "_pp", batch="pooled", n=int(g.n_sessions.iloc[0]), n_seeds=len(x), seed42=x[42],
+                         seeds_mean=x.mean(), seeds_sd=x.std(ddof=1), seeds_min=x.min(), seeds_max=x.max(), seeds_positive=int((x > 0).sum()),
+                         seeds_ci_excludes_zero=int(((g.ci_f1_lo_pp > 0) | (g.ci_f1_hi_pp < 0)).sum()), seeds_ci_lower_above_zero=int((g.ci_f1_lo_pp > 0).sum())))
+    SM = pd.DataFrame(summ)
+    # fall of CDR-RO when a set is removed from training: same seed, same scored sessions (trained on all minus trained without)
+    fall = []; P = G[G.batch == "pooled"]; f1v = lambda tr, s, score: P[(P.train == tr) & (P.session_set == s) & (P.score == score)].set_index("seed").macro_f1_RO
+    for s in SETS:
+        for score in ["all", "without"]:
+            a = f1v("all", "none", "all") if score == "all" else f1v("all", s, "without"); w = f1v("without", s, score); dlt = 100 * (a - w.loc[a.index])
+            fall.append(dict(session_set=s, score=score, n=int(P[(P.train == "without") & (P.session_set == s) & (P.score == score)].n.iloc[0]), fall_pp_seed42=dlt[42],
+                             fall_pp_mean=dlt.mean(), fall_pp_sd=dlt.std(ddof=1), fall_pp_min=dlt.min(), fall_pp_max=dlt.max(), seeds_with_fall=int((dlt > 0).sum()), n_seeds=len(dlt),
+                             trained_all_mean=a.mean(), trained_all_sd=a.std(ddof=1), trained_all_min=a.min(), trained_all_max=a.max(), trained_without_mean=w.mean(),
+                             trained_without_sd=w.std(ddof=1), trained_without_min=w.min(), trained_without_max=w.max(),
+                             ranges_disjoint=bool(w.max() < a.min()), trained_without_seeds_below_trained_all_min=int((w < a.min()).sum()),
+                             fall_mean_over_trained_all_sd=float(dlt.mean() / (100 * a.std(ddof=1))) if a.std(ddof=1) > 0 else np.nan))
+    FL = pd.DataFrame(fall)
+    # agreement of the gated CDR-RO predictions between fits of the unchanged network (104 endpoint sessions)
+    fits = {"cpu_shipped_42": cdr_cpu, **{f"gpu_{sd}": cdr[("none", sd)] for sd in seeds}}; ag = []; names = list(fits)
+    for i, a_ in enumerate(names):
+        for b_ in names[i + 1:]:
+            ag.append(dict(fit_a=a_, fit_b=b_, kind="cpu_vs_gpu" if "cpu" in a_ else "gpu_vs_gpu", predictions_differing_of_104=int((fits[a_] != fits[b_]).sum()),
+                           differing_Immature=int(((fits[a_] != fits[b_]) & (bat == "Immature")).sum()), differing_Mature=int(((fits[a_] != fits[b_]) & (bat == "Mature")).sum()),
+                           differing_Overmature=int(((fits[a_] != fits[b_]) & (bat == "Overmature")).sum())))
+    AG = pd.DataFrame(ag)
+    os.makedirs(TAB, exist_ok=True); AG.to_csv(f"{TAB}/lobo_seed_agreement.csv", index=False)
+    SC.to_csv(f"{TAB}/lobo_seed_scores.csv", index=False); CN.to_csv(f"{TAB}/lobo_seed_contrasts.csv", index=False)
+    SM.to_csv(f"{TAB}/lobo_seed_summary.csv", index=False); FL.to_csv(f"{TAB}/lobo_seed_fall.csv", index=False)
+    print(SM[SM.batch == "pooled"].round(3).to_string(index=False)); print(FL.round(3).T.to_string()); print(AG.to_string(index=False))
+    print(SC[(SC.train == "all") & (SC.session_set == "none")].pivot_table(index=["platform", "seed"], columns="batch", values="macro_f1_RO").round(3).to_string())
+
+
 if __name__ == "__main__":
-    {"partitions": partitions, "controls": controls, "lobo": lobo, "lobo_controls": lobo_controls}[sys.argv[1]]()
+    {"partitions": partitions, "controls": controls, "lobo": lobo, "lobo_controls": lobo_controls, "lobo_seeds": lobo_seeds}[sys.argv[1]]()

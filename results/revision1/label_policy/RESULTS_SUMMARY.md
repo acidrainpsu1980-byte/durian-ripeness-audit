@@ -222,7 +222,80 @@ and R6 − CDR-RO from -2.1 to 23.5 pp (mean 8.8 pp). Against that reference dis
 CDR-RO is at or below 1, 0 and 0 of 20 draws, and the questionable-set R6 − CDR-RO is reached or exceeded by
 2, 4 and 0 of 20 draws (scored on all; 2, 0, 0 scored without). Removing the questionable
 sessions thus lowers the batch-held-out knock CNN at least as much as 19 or 20 of 20 matched random removals do; this analysis cannot say why,
-and it is one fit per configuration with one seed.
+and these are single fits with seed 42. Section 5b, added later, shows that the size of this fall is largely specific to seed 42.
+
+## 5b. Seed variability of the batch-held-out knock CNN (addition requested by the lead, 30 November 2026)
+
+**Post hoc addition, requested after the results of sections 3–5 had been seen** (it also bears on Reviewer 1, comment 3: what the CPU/GPU
+difference of the knock CNN implies for the reliability of reported differences). The M0 network behind CDR-RO was refitted on the GPU with
+seeds 1–5 in addition to the shipped seed 42, on the same data, with the unchanged training set and with each exclusion set removed from
+training (60 fits; `CNN_SEED` switch of `cnn_label.py`). With the default seed the script reproduces the earlier fits bit for bit
+(15 fits refitted with `CNN_SEED` unset: max abs diff = 0; 3 with `CNN_SEED=42`: 0; `cnn_seed_check.json`).
+F3 and R6 are deterministic logistic probes without a seed, so the contrasts vary with the CNN seed only. No other result of this
+directory was changed. Six seeds describe the spread only roughly.
+
+Table S1. Primary policy (all sessions in training), 104 endpoint sessions: CDR-RO per seed and batch, and the contrasts per seed with the
+registered fruit-cluster bootstrap interval and permutation p.
+
+| knock CNN | CDR-RO Immature (n = 34) | CDR-RO Mature (n = 41) | CDR-RO Overmature (n = 29) | CDR-RO pooled (n = 104) | R6 − CDR-RO, pp [95% CI]; p | F3 − CDR-RO, pp [95% CI]; p |
+|---|---|---|---|---|---|---|
+| CPU, seed 42 (registered) | 0.558 | 0.829 | 0.370 | 0.661 | 9.9 [-1.1, 20.2]; 0.077 | 3.2 [-7.2, 13.3]; 0.576 |
+| GPU, seed 42 (as in sections 3–5) | 0.669 | 0.772 | 0.370 | 0.692 | 6.8 [-3.8, 16.8]; 0.182 | 0.0 [-9.2, 9.4]; 0.905 |
+| GPU, seed 1 | 0.674 | 0.878 | 0.370 | 0.724 | 3.5 [-6.9, 14.4]; 0.502 | -3.2 [-13.3, 7.1]; 0.587 |
+| GPU, seed 2 | 0.704 | 0.632 | 0.370 | 0.663 | 9.7 [-0.4, 20.0]; 0.074 | 3.0 [-6.9, 12.4]; 0.551 |
+| GPU, seed 3 | 0.669 | 0.778 | 0.370 | 0.690 | 6.9 [-2.6, 16.2]; 0.131 | 0.2 [-8.8, 8.5]; 0.847 |
+| GPU, seed 4 | 0.621 | 0.828 | 0.370 | 0.712 | 4.8 [-4.9, 14.7]; 0.395 | -1.9 [-11.6, 7.5]; 0.681 |
+| GPU, seed 5 | 0.500 | 0.706 | 0.370 | 0.592 | 16.7 [6.2, 27.1]; 0.003 | 10.0 [-0.0, 19.6]; 0.051 |
+
+Table S2. CDR-RO (pooled macro-F1 over Ripe/Overripe) per seed, and the contrasts over the six GPU seeds. "CI above 0" = the lower limit of
+the fruit-cluster bootstrap 95% interval of that seed is above zero.
+
+| train / score | set | n | seed 42 | seed 1 | seed 2 | seed 3 | seed 4 | seed 5 | CDR-RO: mean (SD) [min, max] | R6 − CDR-RO, pp: mean (SD) [min, max] | seeds with R6 − CDR-RO CI above 0 | F3 − CDR-RO, pp: mean (SD) [min, max] | seeds with F3 − CDR-RO CI above 0 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| all / all (primary policy) | none | 104 | 0.692 | 0.724 | 0.663 | 0.690 | 0.712 | 0.592 | 0.679 (0.047) [0.592, 0.724] | 8.1 (4.7) [3.5, 16.7] | 1/6 | 1.3 (4.7) [-3.2, 10.0] | 0/6 |
+| all / without (score-only) | disputed (12) | 95 | 0.684 | 0.724 | 0.647 | 0.684 | 0.715 | 0.583 | 0.673 (0.052) [0.583, 0.724] | 8.4 (5.2) [3.3, 17.4] | 1/6 | 2.1 (5.2) [-3.0, 11.1] | 1/6 |
+| all / without (score-only) | + log-inconsistent (19) | 89 | 0.673 | 0.707 | 0.643 | 0.674 | 0.705 | 0.569 | 0.662 (0.051) [0.569, 0.707] | 9.9 (5.1) [5.4, 19.2] | 2/6 | 2.0 (5.1) [-2.5, 11.4] | 1/6 |
+| all / without (score-only) | + harvest signs (34) | 89 | 0.673 | 0.707 | 0.643 | 0.674 | 0.705 | 0.569 | 0.662 (0.051) [0.569, 0.707] | 9.9 (5.1) [5.4, 19.2] | 2/6 | 2.0 (5.1) [-2.5, 11.4] | 1/6 |
+| without / all | disputed (12) | 104 | 0.569 | 0.645 | 0.687 | 0.699 | 0.641 | 0.536 | 0.629 (0.064) [0.536, 0.699] | 11.1 (6.4) [4.2, 20.4] | 2/6 | 5.3 (6.4) [-1.6, 14.6] | 2/6 |
+| without / all | + log-inconsistent (19) | 104 | 0.590 | 0.656 | 0.569 | 0.569 | 0.621 | 0.643 | 0.608 (0.038) [0.569, 0.656] | 13.2 (3.8) [8.4, 17.1] | 4/6 | 3.2 (3.8) [-1.6, 7.1] | 0/6 |
+| without / all | + harvest signs (34) | 104 | 0.439 | 0.520 | 0.561 | 0.582 | 0.637 | 0.565 | 0.551 (0.067) [0.439, 0.637] | 19.0 (6.7) [10.4, 30.2] | 6/6 | 9.0 (6.7) [0.4, 20.2] | 2/6 |
+| without / without (retrained) | disputed (12) | 95 | 0.544 | 0.637 | 0.671 | 0.683 | 0.623 | 0.513 | 0.612 (0.069) [0.513, 0.683] | 12.4 (6.9) [5.2, 22.3] | 3/6 | 6.2 (6.9) [-1.0, 16.1] | 2/6 |
+| without / without (retrained) | + log-inconsistent (19) | 89 | 0.547 | 0.628 | 0.521 | 0.561 | 0.591 | 0.604 | 0.575 (0.040) [0.521, 0.628] | 15.2 (4.0) [9.9, 20.7] | 5/6 | 4.1 (4.0) [-1.2, 9.6] | 0/6 |
+| without / without (retrained) | + harvest signs (34) | 89 | 0.398 | 0.482 | 0.537 | 0.551 | 0.617 | 0.541 | 0.521 (0.074) [0.398, 0.617] | 20.7 (7.4) [11.1, 32.9] | 6/6 | 9.6 (7.4) [0.0, 21.9] | 2/6 |
+
+Table S3. Fall of CDR-RO when a set is removed from training (trained on all minus trained without; same seed, same scored sessions).
+
+| set removed from training | scored | fall at seed 42, pp | fall over 6 seeds, pp: mean (SD) [min, max] | seeds with a fall | CDR-RO trained on all: mean [min, max] | CDR-RO trained without: mean [min, max] | retrained seeds below the lowest trained-on-all seed | ranges disjoint |
+|---|---|---|---|---|---|---|---|---|
+| disputed (12) | all (n = 104) | 12.3 | 4.9 (5.6) [-2.4, 12.3] | 4/6 | 0.679 [0.592, 0.724] | 0.629 [0.536, 0.699] | 2/6 | no |
+| disputed (12) | without (n = 95) | 14.0 | 6.1 (6.1) [-2.4, 14.0] | 5/6 | 0.673 [0.583, 0.724] | 0.612 [0.513, 0.683] | 2/6 | no |
+| + log-inconsistent (19) | all (n = 104) | 10.2 | 7.1 (6.2) [-5.1, 12.1] | 5/6 | 0.679 [0.592, 0.724] | 0.608 [0.569, 0.656] | 3/6 | no |
+| + log-inconsistent (19) | without (n = 89) | 12.6 | 8.6 (6.2) [-3.5, 12.6] | 5/6 | 0.662 [0.569, 0.707] | 0.575 [0.521, 0.628] | 3/6 | no |
+| + harvest signs (34) | all (n = 104) | 25.3 | 12.8 (8.4) [2.7, 25.3] | 6/6 | 0.679 [0.592, 0.724] | 0.551 [0.439, 0.637] | 5/6 | no |
+| + harvest signs (34) | without (n = 89) | 27.5 | 14.1 (9.2) [2.8, 27.5] | 6/6 | 0.662 [0.569, 0.707] | 0.521 [0.398, 0.617] | 5/6 | no |
+
+Reading.
+- **Seed-to-seed spread under the primary policy.** Over the six GPU seeds CDR-RO is 0.679 on average (SD 0.047; range 0.592 to 0.724);
+  per batch the SD is 0.074 (Immature), 0.087 (Mature) and 0.000 (Overmature). The registered CPU value 0.661 is inside the range of the six GPU seeds (-0.4 SD from their mean);
+  the GPU seed-42 value 0.692 is inside the range of the six GPU seeds (+0.3 SD from their mean) and ranks 3 of 6 (1 = highest). The CPU/GPU difference of 3.1 pp at seed 42 is therefore
+  within the range that a change of seed alone produces on one platform (13.2 pp).
+  In gated predictions: the CPU fit and the GPU fit with the same seed 42 differ in 16 of 104 sessions; two GPU fits with different seeds differ in
+  12 to 29 sessions (median 17 over the 15 pairs; `lobo_seed_agreement.csv`). In the Overmature batch every fit has the same score (0.370).
+- **Contrasts under the primary policy.** R6 − CDR-RO is 8.1 pp on average over the seeds (SD 4.7; range 3.5 to 16.7; the interval of a single
+  seed lies above zero for 1/6 seeds); F3 − CDR-RO is 1.3 pp (SD 4.7; range -3.2 to 10.0; 0/6). The registered
+  values (9.9 and 3.2 pp, CPU reference) are single draws from a distribution of about this width: a difference against CDR-RO of a few points
+  cannot be distinguished from the choice of seed or platform of the reference network.
+- **Does the fall of CDR-RO exceed the seed-to-seed spread?** (scored on all 104 sessions unless stated; "yes" is written only if every
+  seed shows a fall on both scoring populations and the mean fall is at least twice the seed SD of the unchanged network — a criterion
+  chosen after the data had been seen, stated so that the verdict can be checked against Table S3)
+  - disputed (12): fall 12.3 pp at seed 42; over the six seeds 4.9 pp on average (SD 5.6; range -2.4 to 12.3; 4/6 seeds show a fall); retrained CDR-RO 0.629 [0.536, 0.699] against 0.679 [0.592, 0.724] with the unchanged training set (scored without the set: 6.1 pp on average, range -2.4 to 14.0, 5/6 seeds). Does the fall exceed the seed-to-seed spread? **No**: the mean fall is 1.0 times the seed SD of the unchanged network, the fall is absent at 2 of 6 seeds, the seed ranges overlap (2/6 retrained seeds below the lowest unchanged seed), and the seed-42 fall (12.3 pp) is the largest of the six (2.5 times the six-seed mean).
+  - + log-inconsistent (19): fall 10.2 pp at seed 42; over the six seeds 7.1 pp on average (SD 6.2; range -5.1 to 12.1; 5/6 seeds show a fall); retrained CDR-RO 0.608 [0.569, 0.656] against 0.679 [0.592, 0.724] with the unchanged training set (scored without the set: 8.6 pp on average, range -3.5 to 12.6, 5/6 seeds). Does the fall exceed the seed-to-seed spread? **No**: the mean fall is 1.5 times the seed SD of the unchanged network, the fall is absent at 1 of 6 seeds, the seed ranges overlap (3/6 retrained seeds below the lowest unchanged seed), and the seed-42 fall (10.2 pp) is the second largest of the six (1.4 times the six-seed mean).
+  - + harvest signs (34): fall 25.3 pp at seed 42; over the six seeds 12.8 pp on average (SD 8.4; range 2.7 to 25.3; 6/6 seeds show a fall); retrained CDR-RO 0.551 [0.439, 0.637] against 0.679 [0.592, 0.724] with the unchanged training set (scored without the set: 14.1 pp on average, range 2.8 to 27.5, 6/6 seeds). Does the fall exceed the seed-to-seed spread? **Yes, in direction and on average**: every seed shows a fall and the mean fall is 2.7 times the seed SD of the unchanged network, 5/6 retrained seeds lying below the lowest unchanged seed; the seed ranges still overlap. The size at seed 42 (25.3 pp) is the largest of the six and 2.0 times the six-seed mean.
+  In all three cases the seed-42 values of sections 3–5 (0.692 → 0.569 / 0.590 / 0.439) overstate the typical fall: the six-seed means are
+  0.679 → 0.629 / 0.608 / 0.551.
+- **Retrained contrasts.** R6 − CDR-RO with both arms trained and scored without the set is 12.4, 15.2 and 20.7 pp on average over the seeds
+  (ranges 5.2 to 22.3, 9.9 to 20.7, 11.1 to 32.9; interval above zero for 3/6, 5/6 and 6/6 seeds),
+  against 19.2, 18.0 and 32.9 pp at seed 42 (Table B1).
 
 ## 6. Wording rule (plan, RA3), applied literally
 
@@ -237,11 +310,11 @@ and it is one fit per configuration with one seed.
 
 ## 7. Limitations
 
-1. Post hoc and reviewer-requested; nothing here was registered before the data had been seen, and section 5 Table B2 and Table A3 were added
-   after the planned results had been seen (DEVIATIONS.md).
-2. One fit per configuration with one fixed seed (42). The control draws measure the effect of deleting data, not seed-to-seed variation;
-   the batch-held-out knock CNN changed 16 of 104 gated predictions between CPU and GPU with identical data and seed, so its seed-level variation may
-   be comparable to the deletion effects; it is not quantified here.
+1. Post hoc and reviewer-requested; nothing here was registered before the data had been seen, and section 5 Table B2, Table A3 and
+   section 5b were added after the planned results had been seen (DEVIATIONS.md).
+2. One fit per configuration with one fixed seed (42) in sections 3–5. The control draws measure the effect of deleting data, not
+   seed-to-seed variation. Seed variation was quantified afterwards for the batch-held-out knock CNN only (section 5b, six seeds); it is
+   not quantified for the ten-partition analysis, the control draws or any other model.
 3. The knock CNN was refitted on GPU; the paper's primary-partition CNN is a CPU fit. For p0 the two platforms agree within 0.32 pp on the
    retrained gain; no CPU refit exists for partitions 1–9, the control draws or the batch-held-out retrained cells.
 4. The corrected resampled interval is an approximation (it does not remove the dependence between overlapping training sets); the bootstrap

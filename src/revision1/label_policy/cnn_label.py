@@ -9,13 +9,16 @@ lists/<variant>.txt as written by prepare_lists.py):
     python cnn_label.py OUTDIR '<variant>|<partition>:outer:<k>' '<variant>|lobo:<batch>' ...
 Recordings in lists/<variant>.txt are never trained on; every knock of the test fold / held-out batch is predicted.
 Writes OUTDIR/<variant>/cnn_<partition>_outer_<k>.npy and OUTDIR/<variant>/cnn_lobo_<batch>.npy (knocks x 3, NaN outside the test set).
+CNN_SEED (default 42 = the seed of every fit of the paper and of RA3) sets the seed of initialisation, shuffling and augmentation. It is used
+only by the seed diagnostic of the batch-held-out networks (addition E in DEVIATIONS.md), with a separate OUTDIR per seed; with the
+default the fits are bit-identical to those made before the switch existed (cnn_seed_check.json).
 """
 import os, sys, time
 import numpy as np, pandas as pd, torch, torch.nn as nn, torch.nn.functional as F
 DEV = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 torch.backends.cudnn.benchmark = False; torch.backends.cudnn.deterministic = True
 torch.set_num_threads(int(os.environ.get("CNN_THREADS", "1")))
-EPOCHS = 20
+EPOCHS = 20; SEED = int(os.environ.get("CNN_SEED", "42"))
 MELS = np.load("mels.npy")
 knock = pd.read_parquet("features_sound_knocks.parquet")
 rec2 = pd.read_parquet("rec2_meta.parquet")
@@ -45,7 +48,7 @@ def augment(xb):
 
 
 def run_fit(tr, te):
-    torch.manual_seed(42); np.random.seed(42)
+    torch.manual_seed(SEED); np.random.seed(SEED)
     mu, sd = MELS[tr].mean(), MELS[tr].std()
     Xtr = torch.tensor((MELS[tr] - mu) / sd).unsqueeze(1).to(DEV); ytr = torch.tensor(yk[tr]).to(DEV)
     Xte = torch.tensor((MELS[te] - mu) / sd).unsqueeze(1).to(DEV)
@@ -70,7 +73,7 @@ yk = np.where(_new.notna(), _new.fillna(-1).values, knock.y.values).astype(int)
 fid = knock.file.map(rec2.set_index("file")["fruit_id"]).astype(float).astype(int).values
 batch_k = knock.Maturity_Stage.values
 out = sys.argv[1]
-print("device", DEV, "torch", torch.__version__, "knock labels changed", int((yk != knock.y.values).sum()), flush=True)
+print("device", DEV, "torch", torch.__version__, "seed", SEED, "knock labels changed", int((yk != knock.y.values).sum()), flush=True)
 _keep = {}
 for spec in sys.argv[2:]:
     variant, job = spec.split("|"); f = job.split(":")

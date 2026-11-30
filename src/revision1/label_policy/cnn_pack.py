@@ -29,7 +29,9 @@ for vdir in sorted(glob.glob(f"{out}/*")):
         g = t.groupby("file")[PC].mean(); g["n_knocks"] = t.groupby("file").size(); g = g.reset_index(); g.insert(0, "split", sp); g.insert(0, "variant", v)
         rows.append(g)
 os.makedirs(pack, exist_ok=True)
-R = pd.concat(rows, ignore_index=True); R.to_parquet(f"{pack}/cnn_recording_probs.parquet", index=False)
+R = pd.concat(rows, ignore_index=True)
+if os.environ.get("CNN_PACK_SEED"): R.insert(0, "seed", int(os.environ["CNN_PACK_SEED"]))     # seed diagnostic: one OUTDIR per seed
+R.to_parquet(f"{pack}/cnn_recording_probs.parquet", index=False)
 md5 = lambda f: hashlib.md5(open(f, "rb").read()).hexdigest()
 json.dump({"none_vs_shipped_gpu_knock_max_abs_diff": ident, "max": max(ident.values()) if ident else None, "n_fits_compared": len(ident),
            "input_md5": {f: md5(f) for f in ["mels.npy", "features_sound_knocks.parquet", "rec2_meta.parquet", "partitions.csv", "file_label_common.csv"]},

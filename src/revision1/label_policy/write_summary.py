@@ -96,6 +96,71 @@ for s in SETS:
 B3 = md(pd.DataFrame(rows))
 B2 = md(LP.rename(columns={"session_set": "set"}).assign(set=lambda d: d.set.map(NAME)))
 
+# ------------------------------------------------------------------ seed diagnostic (addition E, 30 November 2026)
+SS = pd.read_csv(f"{OUT}/lobo_seed_scores.csv"); SCN = pd.read_csv(f"{OUT}/lobo_seed_contrasts.csv"); SSM = pd.read_csv(f"{OUT}/lobo_seed_summary.csv"); SFL = pd.read_csv(f"{OUT}/lobo_seed_fall.csv")
+SCK = json.load(open(f"{OUT}/cnn_seed_check.json")); SEEDS = [42, 1, 2, 3, 4, 5]; SAG = pd.read_csv(f"{OUT}/lobo_seed_agreement.csv")
+_gg = SAG[SAG.kind == "gpu_vs_gpu"].predictions_differing_of_104; _cg = SAG[SAG.kind == "cpu_vs_gpu"].set_index("fit_b").predictions_differing_of_104
+def seed_row(tr, s, score, lab):
+    g = SS[(SS.train == tr) & (SS.session_set == s) & (SS.score == score) & (SS.platform == "gpu") & (SS.batch == "pooled")].set_index("seed")
+    m = lambda st: SSM[(SSM.train == tr) & (SSM.session_set == s) & (SSM.score == score) & (SSM.statistic == st) & (SSM.batch == "pooled")].iloc[0]
+    a, r6_, f3_ = m("CDR_RO_macro_f1_RO"), m("R6_minus_CDR_RO_pp"), m("F3_minus_CDR_RO_pp")
+    r = {"train / score": lab, "set": "none" if s == "none" else NAME[s], "n": int(a.n)}
+    for sd in SEEDS: r[f"seed {sd}"] = f3(g.loc[sd, "macro_f1_RO"])
+    r["CDR-RO: mean (SD) [min, max]"] = f"{a.seeds_mean:.3f} ({a.seeds_sd:.3f}) [{a.seeds_min:.3f}, {a.seeds_max:.3f}]"
+    r["R6 − CDR-RO, pp: mean (SD) [min, max]"] = f"{r6_.seeds_mean:.1f} ({r6_.seeds_sd:.1f}) [{r6_.seeds_min:.1f}, {r6_.seeds_max:.1f}]"
+    r["seeds with R6 − CDR-RO CI above 0"] = f"{int(r6_.seeds_ci_lower_above_zero)}/6"
+    r["F3 − CDR-RO, pp: mean (SD) [min, max]"] = f"{f3_.seeds_mean:.1f} ({f3_.seeds_sd:.1f}) [{f3_.seeds_min:.1f}, {f3_.seeds_max:.1f}]"
+    r["seeds with F3 − CDR-RO CI above 0"] = f"{int(f3_.seeds_ci_lower_above_zero)}/6"
+    return r
+rows = [seed_row("all", "none", "all", CELL[("all", "all")])]
+for s in SETS: rows.append(seed_row("all", s, "without", CELL[("all", "without")]))
+for s in SETS: rows.append(seed_row("without", s, "all", CELL[("without", "all")]))
+for s in SETS: rows.append(seed_row("without", s, "without", CELL[("without", "without")]))
+D1 = md(pd.DataFrame(rows))
+rows = []
+g0 = SS[(SS.train == "all") & (SS.session_set == "none")]; c0 = SCN[(SCN.train == "all") & (SCN.session_set == "none")]
+for plat, sd, lab in [("cpu_shipped", 42, "CPU, seed 42 (registered)")] + [("gpu", k, f"GPU, seed {k}" + (" (as in sections 3–5)" if k == 42 else "")) for k in SEEDS]:
+    x = g0[(g0.platform == plat) & (g0.seed == sd)].set_index("batch"); r = {"knock CNN": lab}
+    for b in ["Immature", "Mature", "Overmature", "pooled"]: r[f"CDR-RO {b}" + (f" (n = {int(x.loc[b, 'n'])})")] = f3(x.loc[b, "macro_f1_RO"])
+    for cnd in ["R6", "F3"]:
+        k = c0[(c0.platform == plat) & (c0.seed == sd) & (c0.contrast == f"{cnd} - CDR_RO")].iloc[0]
+        r[f"{cnd} − CDR-RO, pp [95% CI]; p"] = f"{k.d_f1_pp:.1f} {ci(k.ci_f1_lo_pp, k.ci_f1_hi_pp)}; {pv(k.p_perm)}"
+    rows.append(r)
+D2 = md(pd.DataFrame(rows))
+rows = []
+for _, r in SFL.iterrows():
+    rows.append({"set removed from training": NAME[r.session_set], "scored": f"{r.score} (n = {int(r.n)})", "fall at seed 42, pp": f1(r.fall_pp_seed42),
+                 "fall over 6 seeds, pp: mean (SD) [min, max]": f"{r.fall_pp_mean:.1f} ({r.fall_pp_sd:.1f}) [{r.fall_pp_min:.1f}, {r.fall_pp_max:.1f}]", "seeds with a fall": f"{int(r.seeds_with_fall)}/6",
+                 "CDR-RO trained on all: mean [min, max]": f"{r.trained_all_mean:.3f} [{r.trained_all_min:.3f}, {r.trained_all_max:.3f}]",
+                 "CDR-RO trained without: mean [min, max]": f"{r.trained_without_mean:.3f} [{r.trained_without_min:.3f}, {r.trained_without_max:.3f}]",
+                 "retrained seeds below the lowest trained-on-all seed": f"{int(r.trained_without_seeds_below_trained_all_min)}/6", "ranges disjoint": "yes" if r.ranges_disjoint else "no"})
+D3 = md(pd.DataFrame(rows))
+pm = SSM[(SSM.train == "all") & (SSM.session_set == "none") & (SSM.statistic == "CDR_RO_macro_f1_RO") & (SSM.batch == "pooled")].iloc[0]
+pr6 = SSM[(SSM.train == "all") & (SSM.session_set == "none") & (SSM.statistic == "R6_minus_CDR_RO_pp")].iloc[0]; pf3 = SSM[(SSM.train == "all") & (SSM.session_set == "none") & (SSM.statistic == "F3_minus_CDR_RO_pp")].iloc[0]
+cpu_v = g0[(g0.platform == "cpu_shipped") & (g0.batch == "pooled")].macro_f1_RO.iloc[0]; gpu42 = pm.seed42
+pos = lambda v: ("inside" if pm.seeds_min - 1e-12 <= v <= pm.seeds_max + 1e-12 else ("below" if v < pm.seeds_min else "above")) + f" the range of the six GPU seeds ({(v - pm.seeds_mean) / pm.seeds_sd:+.1f} SD from their mean)"
+gs_all = g0[(g0.platform == "gpu") & (g0.batch == "pooled")].macro_f1_RO.values
+rank42 = int((gs_all > gpu42 + 1e-12).sum()) + 1
+bsd = {b: SSM[(SSM.train == "all") & (SSM.session_set == "none") & (SSM.statistic == "CDR_RO_macro_f1_RO") & (SSM.batch == b)].iloc[0] for b in ["Immature", "Mature", "Overmature"]}
+def fall_sentence(s):
+    a = SFL[(SFL.session_set == s) & (SFL.score == "all")].iloc[0]; w = SFL[(SFL.session_set == s) & (SFL.score == "without")].iloc[0]
+    falls = SS[(SS.platform == "gpu") & (SS.batch == "pooled") & (SS.train == "all") & (SS.session_set == "none")].set_index("seed").macro_f1_RO - \
+        SS[(SS.platform == "gpu") & (SS.batch == "pooled") & (SS.train == "without") & (SS.session_set == s) & (SS.score == "all")].set_index("seed").macro_f1_RO
+    r42 = int((falls > falls[42] + 1e-12).sum()) + 1
+    yes = a.seeds_with_fall == 6 and w.seeds_with_fall == 6 and a.fall_mean_over_trained_all_sd >= 2 and w.fall_mean_over_trained_all_sd >= 2
+    if yes: verdict = (f"**Yes, in direction and on average**: every seed shows a fall and the mean fall is {a.fall_mean_over_trained_all_sd:.1f} times the seed SD of the unchanged network, "
+                       f"{int(a.trained_without_seeds_below_trained_all_min)}/6 retrained seeds lying below the lowest unchanged seed; "
+                       + ("the seed ranges do not overlap. " if a.ranges_disjoint else "the seed ranges still overlap. ")
+                       + f"The size at seed 42 ({a.fall_pp_seed42:.1f} pp) is the {['largest', 'second largest', 'third largest', 'fourth largest', 'fifth largest', 'smallest'][r42 - 1]} of the six and {a.fall_pp_seed42 / a.fall_pp_mean:.1f} times the six-seed mean")
+    else: verdict = (f"**No**: the mean fall is {a.fall_mean_over_trained_all_sd:.1f} times the seed SD of the unchanged network, the fall is absent at {6 - int(a.seeds_with_fall)} of 6 seeds, the seed ranges overlap "
+                     f"({int(a.trained_without_seeds_below_trained_all_min)}/6 retrained seeds below the lowest unchanged seed), and the seed-42 fall ({a.fall_pp_seed42:.1f} pp) is the "
+                     f"{['largest', 'second largest', 'third largest', 'fourth largest', 'fifth largest', 'smallest'][r42 - 1]} of the six ({a.fall_pp_seed42 / a.fall_pp_mean:.1f} times the six-seed mean)")
+    return (f"  - {NAME[s]}: fall {a.fall_pp_seed42:.1f} pp at seed 42; over the six seeds {a.fall_pp_mean:.1f} pp on average (SD {a.fall_pp_sd:.1f}; range {a.fall_pp_min:.1f} to {a.fall_pp_max:.1f}; "
+            f"{int(a.seeds_with_fall)}/6 seeds show a fall); retrained CDR-RO {a.trained_without_mean:.3f} [{a.trained_without_min:.3f}, {a.trained_without_max:.3f}] against {a.trained_all_mean:.3f} [{a.trained_all_min:.3f}, {a.trained_all_max:.3f}] "
+            f"with the unchanged training set (scored without the set: {w.fall_pp_mean:.1f} pp on average, range {w.fall_pp_min:.1f} to {w.fall_pp_max:.1f}, {int(w.seeds_with_fall)}/6 seeds). Does the fall exceed the seed-to-seed spread? {verdict}.")
+FALLTXT = "\n".join(fall_sentence(s) for s in SETS)
+rrs = [SSM[(SSM.train == "without") & (SSM.session_set == s) & (SSM.score == "without") & (SSM.statistic == "R6_minus_CDR_RO_pp")].iloc[0] for s in SETS]
+
 # ------------------------------------------------------------------ assertions behind the prose
 retr = [g(s, "without", "without") for s in SETS]; so = [g(s, "all", "without") for s in SETS]; prim = g(SETS[0], "all", "all")
 assert rule["sets_with_corrected_interval_excluding_zero_retrained_ten_gpu"] == 0 and rule["same_rule_with_p0cpu_manifest"] == 0 and not rule["retrained_gain_consistent_across_partitions"]
@@ -122,6 +187,54 @@ assert LS[(LS.session_set == "excl_harvest") & LS.arm.isin(["F3", "R6"])].drop(c
     LS[(LS.session_set == "excl_loginc") & LS.arm.isin(["F3", "R6"])].drop(columns="session_set").reset_index(drop=True))
 cls_identity = float(FI.max_abs_diff_vs_shipped.max())
 
+SEEDSEC = f"""## 5b. Seed variability of the batch-held-out knock CNN (addition requested by the lead, 30 November 2026)
+
+**Post hoc addition, requested after the results of sections 3–5 had been seen** (it also bears on Reviewer 1, comment 3: what the CPU/GPU
+difference of the knock CNN implies for the reliability of reported differences). The M0 network behind CDR-RO was refitted on the GPU with
+seeds 1–5 in addition to the shipped seed 42, on the same data, with the unchanged training set and with each exclusion set removed from
+training (60 fits; `CNN_SEED` switch of `cnn_label.py`). With the default seed the script reproduces the earlier fits bit for bit
+({SCK['default_seed_fits_compared_with_first_run']} fits refitted with `CNN_SEED` unset: max abs diff = {SCK['default_seed_max_abs_diff']:g}; {SCK['explicit_seed42_fits_compared']} with `CNN_SEED=42`: {SCK['explicit_seed42_max_abs_diff']:g}; `cnn_seed_check.json`).
+F3 and R6 are deterministic logistic probes without a seed, so the contrasts vary with the CNN seed only. No other result of this
+directory was changed. Six seeds describe the spread only roughly.
+
+Table S1. Primary policy (all sessions in training), 104 endpoint sessions: CDR-RO per seed and batch, and the contrasts per seed with the
+registered fruit-cluster bootstrap interval and permutation p.
+
+{D2}
+
+Table S2. CDR-RO (pooled macro-F1 over Ripe/Overripe) per seed, and the contrasts over the six GPU seeds. "CI above 0" = the lower limit of
+the fruit-cluster bootstrap 95% interval of that seed is above zero.
+
+{D1}
+
+Table S3. Fall of CDR-RO when a set is removed from training (trained on all minus trained without; same seed, same scored sessions).
+
+{D3}
+
+Reading.
+- **Seed-to-seed spread under the primary policy.** Over the six GPU seeds CDR-RO is {pm.seeds_mean:.3f} on average (SD {pm.seeds_sd:.3f}; range {pm.seeds_min:.3f} to {pm.seeds_max:.3f});
+  per batch the SD is {bsd['Immature'].seeds_sd:.3f} (Immature), {bsd['Mature'].seeds_sd:.3f} (Mature) and {bsd['Overmature'].seeds_sd:.3f} (Overmature). The registered CPU value {cpu_v:.3f} is {pos(cpu_v)};
+  the GPU seed-42 value {gpu42:.3f} is {pos(gpu42)} and ranks {rank42} of 6 (1 = highest). The CPU/GPU difference of {abs(100 * (gpu42 - cpu_v)):.1f} pp at seed 42 is therefore
+  {"within" if abs(gpu42 - cpu_v) <= (pm.seeds_max - pm.seeds_min) + 1e-12 else "larger than"} the range that a change of seed alone produces on one platform ({100 * (pm.seeds_max - pm.seeds_min):.1f} pp).
+  In gated predictions: the CPU fit and the GPU fit with the same seed 42 differ in {int(_cg['gpu_42'])} of 104 sessions; two GPU fits with different seeds differ in
+  {int(_gg.min())} to {int(_gg.max())} sessions (median {_gg.median():.0f} over the 15 pairs; `lobo_seed_agreement.csv`). In the Overmature batch every fit has the same score ({bsd['Overmature'].seeds_mean:.3f}).
+- **Contrasts under the primary policy.** R6 − CDR-RO is {pr6.seeds_mean:.1f} pp on average over the seeds (SD {pr6.seeds_sd:.1f}; range {pr6.seeds_min:.1f} to {pr6.seeds_max:.1f}; the interval of a single
+  seed lies above zero for {int(pr6.seeds_ci_lower_above_zero)}/6 seeds); F3 − CDR-RO is {pf3.seeds_mean:.1f} pp (SD {pf3.seeds_sd:.1f}; range {pf3.seeds_min:.1f} to {pf3.seeds_max:.1f}; {int(pf3.seeds_ci_lower_above_zero)}/6). The registered
+  values ({reg.d_f1_pp:.1f} and {f3reg.d_f1_pp:.1f} pp, CPU reference) are single draws from a distribution of about this width: a difference against CDR-RO of a few points
+  cannot be distinguished from the choice of seed or platform of the reference network.
+- **Does the fall of CDR-RO exceed the seed-to-seed spread?** (scored on all 104 sessions unless stated; "yes" is written only if every
+  seed shows a fall on both scoring populations and the mean fall is at least twice the seed SD of the unchanged network — a criterion
+  chosen after the data had been seen, stated so that the verdict can be checked against Table S3)
+{FALLTXT}
+  In all three cases the seed-42 values of sections 3–5 (0.692 → 0.569 / 0.590 / 0.439) overstate the typical fall: the six-seed means are
+  {SFL[(SFL.session_set == 'excl_disputed') & (SFL.score == 'all')].trained_all_mean.iloc[0]:.3f} → {SFL[(SFL.session_set == 'excl_disputed') & (SFL.score == 'all')].trained_without_mean.iloc[0]:.3f} / {SFL[(SFL.session_set == 'excl_loginc') & (SFL.score == 'all')].trained_without_mean.iloc[0]:.3f} / {SFL[(SFL.session_set == 'excl_harvest') & (SFL.score == 'all')].trained_without_mean.iloc[0]:.3f}.
+- **Retrained contrasts.** R6 − CDR-RO with both arms trained and scored without the set is {rrs[0].seeds_mean:.1f}, {rrs[1].seeds_mean:.1f} and {rrs[2].seeds_mean:.1f} pp on average over the seeds
+  (ranges {rrs[0].seeds_min:.1f} to {rrs[0].seeds_max:.1f}, {rrs[1].seeds_min:.1f} to {rrs[1].seeds_max:.1f}, {rrs[2].seeds_min:.1f} to {rrs[2].seeds_max:.1f}; interval above zero for {int(rrs[0].seeds_ci_lower_above_zero)}/6, {int(rrs[1].seeds_ci_lower_above_zero)}/6 and {int(rrs[2].seeds_ci_lower_above_zero)}/6 seeds),
+  against {rr[0].d_f1_pp:.1f}, {rr[1].d_f1_pp:.1f} and {rr[2].d_f1_pp:.1f} pp at seed 42 (Table B1).
+"""
+
+assert all(SFL[(SFL.score == "all")].fall_pp_seed42.values > SFL[(SFL.score == "all")].fall_pp_mean.values * 1.3)      # "overstate the typical fall", "largely specific to seed 42"
+assert SCK["default_seed_max_abs_diff"] == 0.0 and SCK["explicit_seed42_max_abs_diff"] == 0.0
 txt = f"""# RA3 — Label policy across partitions, batch-held-out arms and deletion controls (revision 1; Reviewer 4, comment 4)
 
 Plan: `docs/ANALYSIS_PLAN_revision1.md`, section RA3 (tag `prereg-revision1`). **Post hoc sensitivity analysis** requested by a reviewer; it
@@ -261,8 +374,9 @@ and R6 − CDR-RO from {min(lk(s, 'all', 'R6_minus_CDR_RO_pp').draws_min for s i
 CDR-RO is at or below {int(lk('excl_disputed', 'all', 'CDR_RO_macro_f1_RO').draws_at_or_below_questionable)}, {int(lk('excl_loginc', 'all', 'CDR_RO_macro_f1_RO').draws_at_or_below_questionable)} and {int(lk('excl_harvest', 'all', 'CDR_RO_macro_f1_RO').draws_at_or_below_questionable)} of 20 draws, and the questionable-set R6 − CDR-RO is reached or exceeded by
 {int(lk('excl_disputed', 'all', 'R6_minus_CDR_RO_pp').draws_at_or_above_questionable)}, {int(lk('excl_loginc', 'all', 'R6_minus_CDR_RO_pp').draws_at_or_above_questionable)} and {int(lk('excl_harvest', 'all', 'R6_minus_CDR_RO_pp').draws_at_or_above_questionable)} of 20 draws (scored on all; {int(lk('excl_disputed', 'without', 'R6_minus_CDR_RO_pp').draws_at_or_above_questionable)}, {int(lk('excl_loginc', 'without', 'R6_minus_CDR_RO_pp').draws_at_or_above_questionable)}, {int(lk('excl_harvest', 'without', 'R6_minus_CDR_RO_pp').draws_at_or_above_questionable)} scored without). Removing the questionable
 sessions thus lowers the batch-held-out knock CNN at least as much as 19 or 20 of 20 matched random removals do; this analysis cannot say why,
-and it is one fit per configuration with one seed.
+and these are single fits with seed 42. Section 5b, added later, shows that the size of this fall is largely specific to seed 42.
 
+{SEEDSEC}
 ## 6. Wording rule (plan, RA3), applied literally
 
 - The abstract states the fusion result "under the primary label policy". (Unconditional in the plan.)
@@ -276,11 +390,11 @@ and it is one fit per configuration with one seed.
 
 ## 7. Limitations
 
-1. Post hoc and reviewer-requested; nothing here was registered before the data had been seen, and section 5 Table B2 and Table A3 were added
-   after the planned results had been seen (DEVIATIONS.md).
-2. One fit per configuration with one fixed seed (42). The control draws measure the effect of deleting data, not seed-to-seed variation;
-   the batch-held-out knock CNN changed {LI['CDR_RO_gpu_none_vs_cpu_shipped_gated_predictions_changed_of_104']} of 104 gated predictions between CPU and GPU with identical data and seed, so its seed-level variation may
-   be comparable to the deletion effects; it is not quantified here.
+1. Post hoc and reviewer-requested; nothing here was registered before the data had been seen, and section 5 Table B2, Table A3 and
+   section 5b were added after the planned results had been seen (DEVIATIONS.md).
+2. One fit per configuration with one fixed seed (42) in sections 3–5. The control draws measure the effect of deleting data, not
+   seed-to-seed variation. Seed variation was quantified afterwards for the batch-held-out knock CNN only (section 5b, six seeds); it is
+   not quantified for the ten-partition analysis, the control draws or any other model.
 3. The knock CNN was refitted on GPU; the paper's primary-partition CNN is a CPU fit. For p0 the two platforms agree within {max(abs(p0g[s] - p0c[s]) for s in SETS):.2f} pp on the
    retrained gain; no CPU refit exists for partitions 1–9, the control draws or the batch-held-out retrained cells.
 4. The corrected resampled interval is an approximation (it does not remove the dependence between overlapping training sets); the bootstrap

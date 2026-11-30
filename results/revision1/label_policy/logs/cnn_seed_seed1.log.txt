@@ -1,0 +1,14 @@
+device cuda torch 2.14.1+cu130 seed 1 knock labels changed 522
+none|lobo:Immature: train 8424 test 5095 knock acc 0.648 17s
+none|lobo:Mature: train 8223 test 5626 knock acc 0.570 16s
+none|lobo:Overmature: train 8509 test 4988 knock acc 0.472 16s
+excl_disputed|lobo:Immature: train 8115 test 5095 knock acc 0.647 15s
+excl_disputed|lobo:Mature: train 7884 test 5626 knock acc 0.578 15s
+excl_disputed|lobo:Overmature: train 8239 test 4988 knock acc 0.413 16s
+excl_loginc|lobo:Immature: train 7759 test 5095 knock acc 0.638 15s
+excl_loginc|lobo:Mature: train 7793 test 5626 knock acc 0.580 15s
+excl_loginc|lobo:Overmature: train 7974 test 4988 knock acc 0.434 15s
+excl_harvest|lobo:Immature: train 6864 test 5095 knock acc 0.620 13s
+excl_harvest|lobo:Mature: train 6979 test 5626 knock acc 0.565 13s
+excl_harvest|lobo:Overmature: train 7893 test 4988 knock acc 0.433 15s
+DONE
