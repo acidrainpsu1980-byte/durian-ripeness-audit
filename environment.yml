@@ -1,30 +1,38 @@
-# Analysis environment of the paper (conda-forge builds; Python 3.12.16 was used).
-# Exact versions of all 97 installed packages: audit/requirements_lock_cpu.txt; GPU stack: audit/SOFTWARE.md.
+# Analysis environment of the paper: conda-forge builds on macOS arm64 (Python 3.12.16).
 # Create with:  conda env create -f environment.yml && conda activate durian
+# The numeric stack must come from conda-forge with OpenBLAS (OpenMP threading): the shipped results were computed with these builds,
+# and run_all.sh compares regenerated tables with the shipped ones at 1e-9. With the PyPI wheels of the same versions (Apple Accelerate
+# BLAS on macOS) the leave-one-batch-out table of stage 1 differed by up to 0.0125 in a test on 30 November 2026 (audit/SOFTWARE.md).
+# Exact builds of every package of the original environment (macOS arm64): audit/conda_lock_osx-arm64.txt
+#   (conda create -n durian --file audit/conda_lock_osx-arm64.txt); versions only: audit/requirements_lock_cpu.txt; GPU stack: audit/SOFTWARE.md.
 # libsndfile comes from conda-forge; src/sound/knock_features.py locates it in $CONDA_PREFIX/lib (no DYLD/LD variables needed).
 name: durian
 channels:
   - conda-forge
 dependencies:
-  - python=3.12
-  - ffmpeg            # decodes the iPhone .m4a knock recordings (librosa/soundfile fall back to it)
-  - libsndfile        # required by python-soundfile
+  - python=3.12.16
+  - numpy=2.5.4
+  - pandas=3.1.0
+  - scipy=1.18.1
+  - scikit-learn=1.9.1
+  - lightgbm=4.7.0
+  - joblib=1.6.0
+  - pyarrow=25.0.0
+  - matplotlib-base=3.11.2
+  - pytorch=2.14.1=cpu_generic*
+  - torchvision=0.29.1
+  - librosa=1.0.0
+  - pysoundfile=0.14.0
+  - numba=0.68.0
+  - opencv=5.0.0=headless*
+  - tifffile=2026.10.15
+  - pillow=13.0.0
+  - imagecodecs
+  - ffmpeg=9.0.2          # decodes the iPhone .m4a knock recordings
+  - libsndfile=1.2.2      # required by pysoundfile
+  - libblas=*=*openblas   # OpenBLAS, not Accelerate/MKL
+  - libopenblas=0.3.34=openmp*
+  - llvm-openmp=23.1.4
   - pip
   - pip:
-      - numpy==2.5.4
-      - pandas==3.1.0
-      - scipy==1.18.1
-      - scikit-learn==1.9.1
-      - lightgbm==4.7.0
-      - joblib==1.6.0
-      - pyarrow==25.0.0
-      - matplotlib==3.11.2
-      - torch==2.14.1
-      - torchvision==0.29.1
-      - librosa==1.0.0
-      - soundfile==0.14.0
-      - numba==0.68.0
-      - opencv-python-headless==5.0.0
       - scikit-image==0.26.0
-      - tifffile==2026.10.15
-      - pillow==13.0.0
