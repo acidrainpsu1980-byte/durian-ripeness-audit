@@ -1,0 +1,13 @@
+session_set,batch,endpoint_sessions,in_set,in_set_ripe,in_set_overripe,scored_without,scored_without_ripe,scored_without_overripe
+excl_disputed,Immature,34,3,0,3,31,23,8
+excl_disputed,Mature,41,2,0,2,39,21,18
+excl_disputed,Overmature,29,4,2,2,25,10,15
+excl_disputed,pooled,104,9,2,7,95,54,41
+excl_loginc,Immature,34,3,0,3,31,23,8
+excl_loginc,Mature,41,7,1,6,34,20,14
+excl_loginc,Overmature,29,5,2,3,24,10,14
+excl_loginc,pooled,104,15,3,12,89,53,36
+excl_harvest,Immature,34,3,0,3,31,23,8
+excl_harvest,Mature,41,7,1,6,34,20,14
+excl_harvest,Overmature,29,5,2,3,24,10,14
+excl_harvest,pooled,104,15,3,12,89,53,36

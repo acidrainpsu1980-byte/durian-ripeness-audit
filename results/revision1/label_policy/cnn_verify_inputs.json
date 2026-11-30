@@ -1,0 +1,13 @@
+{
+ "labels_equal_package": true,
+ "exclusion_list_equal_package": true,
+ "n_recordings": 538,
+ "n_excluded": 106,
+ "md5": {
+  "mels.npy": "d43408ac9d7c5d224a825ec5753efa19",
+  "features_sound_knocks.parquet": "b39febd51d041dac743aa0ffe8e32bc3",
+  "partitions.csv": "f46185e6aeda5a7e0381ba5a156a1097",
+  "rec2_meta.parquet": "58981a2a94f09244cfda117d5b85b3a4",
+  "file_label_common.csv": "811aca2deb36709678ca71d4f7a82cc6"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "identity": {
+  "registered_CDR_RO_macro_f1_RO_abs_diff": 0.0,
+  "registered_F3_macro_f1_RO_abs_diff": 0.0,
+  "registered_R6_macro_f1_RO_abs_diff": 0.0,
+  "registered_R6_vs_CDR_RO_contrast_max_abs_diff": 0.0,
+  "CDR_RO_gpu_none_vs_cpu_shipped_session_prob_max_abs_diff": 0.29318073811009526,
+  "CDR_RO_gpu_none_vs_cpu_shipped_gated_predictions_changed_of_104": 16
+ }
+}

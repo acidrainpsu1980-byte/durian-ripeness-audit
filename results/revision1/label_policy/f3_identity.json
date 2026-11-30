@@ -1,0 +1,7 @@
+{
+ "none_vs_round6_F3_lobo_max_abs_diff": 3.774758283725532e-15,
+ "rows_compared": 590,
+ "sklearn": "1.9.1",
+ "numpy": "2.5.4",
+ "pandas": "3.1.0"
+}

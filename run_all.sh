@@ -9,6 +9,7 @@
 #   LABELSENS=1  label-policy sensitivity with retraining, results/v20 (Table 11 right-hand columns, S23; LABELSENS_REFIT=1 refits)
 #   ANCHOR=1     the seven sequential adaptation rounds (results/v21, round2-round7), the post hoc diagnostics of rounds 5-7 and the
 #                power/harvest scenarios (docs/protocol) (~32 min; ANCHOR_CNN=1 retrains the 17 round-1 knock CNNs, ~2.5 h)
+#   REV1_LABEL=1 revision-1 label-policy sensitivity analysis (RA3), results/revision1/label_policy (~3 min; LP_REFIT=1 refits, ~25 min)
 set -euo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=${OMP_NUM_THREADS:-4}   # keep >= 4: with 1 thread three lbfgs logistic fits drift at the 1e-2 level
@@ -161,5 +162,11 @@ if [ "${ANCHOR:-0}" = "1" ]; then
   ROUND_V21=$O ROUND5_DIR=$O5 PROTOCOL_OUT=results_repro/protocol python src/protocol/power_analysis.py > /dev/null
   PROTOCOL_OUT=results_repro/protocol python src/protocol/harvest_scenarios.py > /dev/null
   $CMP docs/protocol results_repro/protocol power_analysis.csv power_halfwidth_scaling.csv harvest_variance_scenarios.csv
+fi
+if [ "${REV1_LABEL:-0}" = "1" ]; then
+  # Revision 1, RA3 (docs/ANALYSIS_PLAN_revision1.md): label policy across the ten partitions, the batch-held-out arms and the matched
+  # random-removal controls -> results_repro/revision1/label_policy (from the shipped predictions, ~3 min; LP_REFIT=1 refits the classical models)
+  echo "[REV1_LABEL] label policy (revision 1, RA3) -> results_repro/revision1/label_policy"
+  bash src/revision1/label_policy/run_label_policy.sh
 fi
 echo "done: all regenerated tables are identical to the shipped ones"
