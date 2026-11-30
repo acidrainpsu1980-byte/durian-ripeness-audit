@@ -1,0 +1,23 @@
+ok       control_sessions.csv                                         rows=  1300 max|diff|=0
+ok       cnn_lists_summary.csv                                        rows=    64 max|diff|=0
+2/2 tables identical
+classical refits: 200 files, max |diff| vs shipped = 0.0
+ok       partition_cells.csv                                          rows=   528 max|diff|=0
+ok       partition_fusion_minus_sound.csv                             rows=   132 max|diff|=0
+ok       across_partitions.csv                                        rows=    24 max|diff|=0
+ok       retraining_effect.csv                                        rows=     6 max|diff|=0
+ok       control_draws.csv                                            rows=    69 max|diff|=0
+ok       control_summary.csv                                          rows=     9 max|diff|=0
+ok       control_shipped_three_draws.csv                              rows=     5 max|diff|=0
+ok       lobo_scores.csv                                              rows=   168 max|diff|=0
+ok       lobo_contrasts.csv                                           rows=    48 max|diff|=0
+ok       lobo_population.csv                                          rows=    12 max|diff|=0
+ok       lobo_r6_shifts.csv                                           rows=    12 max|diff|=0
+ok       lobo_control_draws.csv                                       rows=   132 max|diff|=0
+ok       lobo_control_summary.csv                                     rows=    30 max|diff|=0
+13/13 tables identical
+RA3 label policy: regenerated tables identical to the shipped ones
+
+real	30m9.286s
+user	65m9.345s
+sys	1m24.463s

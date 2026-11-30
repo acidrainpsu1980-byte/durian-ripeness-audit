@@ -5,7 +5,7 @@ For every variant and every partition (five outer folds merged) or the three hel
 mean per recording (all recordings that have knocks; float64 mean of the float32 knock probabilities, as in the package).
 Writes PACKDIR/cnn_recording_probs.parquet (variant, split = p0..p9 | lobo, file, n_knocks, p_Unripe, p_Ripe, p_Overripe) and
 PACKDIR/cnn_identity.json: max |diff| between the 'none' refits and the shipped GPU fits (SHIPPED_GPU_DIR/cnn_<partition>_outer_<k>.npy
-= intermediate_v14/cnn of the package), knock level. Training/test knock counts of every fit are in the cnn_label.py logs.
+= intermediate_v14/cnn of the package), knock level. Training/test knock counts of every fit are in the cnn_label.py logs (shipped as logs/cnn_lane*.log.txt).
 """
 import os, sys, json, glob, hashlib
 import numpy as np, pandas as pd

@@ -1,0 +1,14 @@
+f3 written 2360 rows; identity max|diff| 3.8e-15
+      variant   held_out  n_train  n_train_removed  n_train_ripe  n_train_overripe     C  n_endpoint_test  n_endpoint_test_in_set
+         none   Immature       70                0            33                37 0.001               34                       0
+         none     Mature       63                0            35                28 0.010               41                       0
+         none Overmature       75                0            44                31 0.010               29                       0
+excl_disputed   Immature       64                6            31                33 0.010               34                       3
+excl_disputed     Mature       56                7            33                23 0.100               41                       2
+excl_disputed Overmature       70                5            44                26 0.100               29                       4
+  excl_loginc   Immature       58               12            30                28 0.001               34                       3
+  excl_loginc     Mature       55                8            33                22 0.100               41                       7
+  excl_loginc Overmature       65               10            43                22 0.100               29                       5
+ excl_harvest   Immature       58               12            30                28 0.001               34                       3
+ excl_harvest     Mature       55                8            33                22 0.100               41                       7
+ excl_harvest Overmature       65               10            43                22 0.100               29                       5

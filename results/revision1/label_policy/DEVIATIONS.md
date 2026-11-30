@@ -51,4 +51,12 @@ D. **`R6 − F3`** rows in `lobo_contrasts.csv` (the effect of the anchored shif
   job were kept and reproduced byte-identically by a second run. No fitting code was changed.
 - Clean reruns: all 692 knock-CNN fits were refitted in a fresh directory on the same host and compared with the first run
   (`cnn_rerun_check.json`); the F3 refits and the 200 classical refit files were rerun and every table regenerated in a fresh directory
-  (`logs/run_label_policy_refit.log`).
+  (`logs/run_label_policy_refit.log.txt`).
+
+## Not done
+
+- **Seed variability of the knock CNN.** Every fit uses the shipped seed (42). A seed-variability diagnostic for the batch-held-out
+  networks (the unchanged and the three retrained M0 networks refitted with further seeds) was considered after part (b), because the
+  CPU-versus-GPU difference of the unchanged network (16 of 104 gated predictions) suggests that the reference is sensitive to numerical
+  detail; it was not run. The matched random-removal controls measure deletion variability, not seed variability (limitation 2 of the summary).
+- No CPU refit of any retrained knock CNN (item 1 above); no control draws on partitions p1–p9 (the plan asks for the primary partition).

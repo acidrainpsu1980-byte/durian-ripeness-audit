@@ -41,9 +41,9 @@ all ten partitions and reports the shipped CPU fit of p0 beside them. Seeds: eve
 | F3 refit with no exclusion vs `results/round6/probe_sessions_with_intake.parquet` (F3, leave-one-batch-out, 590 rows) | max abs diff = 3.8e-15 |
 | registered scores of CDR-RO, F3, R6 and the registered contrast R6 − CDR-RO (`results/round6`) recomputed | max abs diff = 0 and 0 |
 | knock-CNN inputs on the GPU host: labels and the 106-recording exclusion list rebuilt from the package data | equal (`cnn_verify_inputs.json`); log-mel array verified functionally by the bit-identical refits above |
-| clean rerun of the knock-CNN fits | see DEVIATIONS.md |
+| clean rerun of all 692 knock-CNN fits in a fresh directory (same host) | 692 arrays, max abs diff = 0; recording probabilities max abs diff = 0 |
 | clean rerun of the F3 refits (none + 3 sets) | output file byte-identical |
-| clean rerun of the 200 classical refit files and of every table (`LP_REFIT=1 run_label_policy.sh`, fresh directory) | max abs diff = 0; all tables identical (`logs/run_label_policy_refit.log`) |
+| clean rerun of the 200 classical refit files and of every table (`LP_REFIT=1 run_label_policy.sh`, fresh directory) | max abs diff = 0; all tables identical (`logs/run_label_policy_refit.log.txt`) |
 
 **Platform difference of the knock CNN (stated as required).** Primary partition, retrained cell, fusion − sound: GPU refit
 3.84 / 4.98 / 4.96 pp; shipped CPU fit 3.87 / 5.29 / 4.66 pp

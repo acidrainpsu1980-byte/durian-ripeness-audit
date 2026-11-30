@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Revision 1, RA3 (label policy): regenerate every table of results/revision1/label_policy/ and compare with the shipped tables.
-# Default: evaluation from the shipped predictions (classical fits, GPU knock-CNN recording probabilities, F3 session probabilities); ~3 min.
-#   LP_REFIT=1  also refits the thermal SVM-RBF and the RGB probe (10 partitions x 4 training sets + 60 control draws; ~25 min on
+# Default: evaluation from the shipped predictions (classical fits, GPU knock-CNN recording probabilities, F3 session probabilities); under 1 min.
+#   LP_REFIT=1  also refits the thermal SVM-RBF and the RGB probe (10 partitions x 4 training sets + 60 control draws; ~30 min on
 #               4 cores) and compares them with the shipped fits (max |diff| must be 0 on the platform of the shipped fits).
 # The knock-CNN refits (692 GPU fits: cnn_label.py + cnn_pack.py) and the F3 refits (f3_label.py, frozen round-5 embeddings) are
 # not rerun here; see results/revision1/label_policy/RESULTS_SUMMARY.md, "What was run and where".

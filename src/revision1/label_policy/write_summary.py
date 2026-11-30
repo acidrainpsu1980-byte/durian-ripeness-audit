@@ -167,7 +167,7 @@ all ten partitions and reports the shipped CPU fit of p0 beside them. Seeds: eve
 | knock-CNN inputs on the GPU host: labels and the 106-recording exclusion list rebuilt from the package data | equal (`cnn_verify_inputs.json`); log-mel array verified functionally by the bit-identical refits above |
 {"| clean rerun of all 692 knock-CNN fits in a fresh directory (same host) | " + str(RR['knock_arrays_compared']) + " arrays, max abs diff = " + format(RR['knock_max_abs_diff'], 'g') + "; recording probabilities max abs diff = " + format(RR['recording_max_abs_diff'], 'g') + " |" if RR else "| clean rerun of the knock-CNN fits | see DEVIATIONS.md |"}
 | clean rerun of the F3 refits (none + 3 sets) | output file byte-identical |
-| clean rerun of the 200 classical refit files and of every table (`LP_REFIT=1 run_label_policy.sh`, fresh directory) | max abs diff = 0; all tables identical (`logs/run_label_policy_refit.log`) |
+| clean rerun of the 200 classical refit files and of every table (`LP_REFIT=1 run_label_policy.sh`, fresh directory) | max abs diff = 0; all tables identical (`logs/run_label_policy_refit.log.txt`) |
 
 **Platform difference of the knock CNN (stated as required).** Primary partition, retrained cell, fusion − sound: GPU refit
 {p0g['excl_disputed']:.2f} / {p0g['excl_loginc']:.2f} / {p0g['excl_harvest']:.2f} pp; shipped CPU fit {p0c['excl_disputed']:.2f} / {p0c['excl_loginc']:.2f} / {p0c['excl_harvest']:.2f} pp
