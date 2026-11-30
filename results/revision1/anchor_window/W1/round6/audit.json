@@ -1,0 +1,89 @@
+{
+ "audit": {
+  "round6_uses_storage_or_weight": false,
+  "endpoint_identity_max_abs_diff_vs_round5": {
+   "A1": 1.1102230246251565e-16,
+   "A5": 1.1102230246251565e-16,
+   "V-thermal-DINO": 1.1102230246251565e-16,
+   "V-ms-DINO": 1.5265566588595902e-16,
+   "V-rgb-DINO": 0.0,
+   "F3": 2.7755575615628914e-16
+  },
+  "p0": "not evaluated for anchored arms (plan Section 4)"
+ },
+ "shifts": {
+  "R6": {
+   "Immature": {
+    "shift_logit": -1.052801892058684,
+    "n_intake_test": 59,
+    "n_intake_train": 90
+   },
+   "Mature": {
+    "shift_logit": 1.2531775355961372,
+    "n_intake_test": 54,
+    "n_intake_train": 95
+   },
+   "Overmature": {
+    "shift_logit": -0.8481078059219165,
+    "n_intake_test": 36,
+    "n_intake_train": 113
+   }
+  },
+  "A1-anch": {
+   "Immature": {
+    "shift_logit": 0.27417563421937974,
+    "n_intake_test": 59,
+    "n_intake_train": 90
+   },
+   "Mature": {
+    "shift_logit": 2.2673526416235887,
+    "n_intake_test": 54,
+    "n_intake_train": 95
+   },
+   "Overmature": {
+    "shift_logit": 0.40576008937236235,
+    "n_intake_test": 36,
+    "n_intake_train": 113
+   }
+  },
+  "A5-anch": {
+   "Immature": {
+    "shift_logit": -2.324499978153024,
+    "n_intake_test": 59,
+    "n_intake_train": 90
+   },
+   "Mature": {
+    "shift_logit": -0.4209386607971923,
+    "n_intake_test": 54,
+    "n_intake_train": 95
+   },
+   "Overmature": {
+    "shift_logit": 0.06255998411380015,
+    "n_intake_test": 36,
+    "n_intake_train": 113
+   }
+  },
+  "F1-anch": {
+   "Immature": {
+    "shift_logit": -1.119404031247082,
+    "n_intake_test": 59,
+    "n_intake_train": 90
+   },
+   "Mature": {
+    "shift_logit": -0.29287328869345974,
+    "n_intake_test": 54,
+    "n_intake_train": 95
+   },
+   "Overmature": {
+    "shift_logit": -0.4286280591560122,
+    "n_intake_test": 36,
+    "n_intake_train": 113
+   }
+  }
+ },
+ "wording_conditions": {
+  "shift_correction_recovers_overmature": false
+ },
+ "population": 104,
+ "primary_beneficial": false
+}

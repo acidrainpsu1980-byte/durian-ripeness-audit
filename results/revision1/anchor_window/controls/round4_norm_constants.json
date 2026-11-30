@@ -1,0 +1,38 @@
+{
+ "W0|lobo:Immature": {
+  "n_train_endpoint_knocks": 3390,
+  "n_train_baseline_knocks": 4920,
+  "mel_mean": -30.745397567749023,
+  "mel_std": 15.41628646850586
+ },
+ "W0|lobo:Mature": {
+  "n_train_endpoint_knocks": 2472,
+  "n_train_baseline_knocks": 5637,
+  "mel_mean": -27.97135353088379,
+  "mel_std": 16.70195198059082
+ },
+ "W0|lobo:Overmature": {
+  "n_train_endpoint_knocks": 3866,
+  "n_train_baseline_knocks": 4643,
+  "mel_mean": -28.586156845092773,
+  "mel_std": 17.131248474121094
+ },
+ "W1|lobo:Immature": {
+  "n_train_endpoint_knocks": 3390,
+  "n_train_baseline_knocks": 4102,
+  "mel_mean": -30.661745071411133,
+  "mel_std": 15.417588233947754
+ },
+ "W1|lobo:Mature": {
+  "n_train_endpoint_knocks": 2472,
+  "n_train_baseline_knocks": 4819,
+  "mel_mean": -27.57416343688965,
+  "mel_std": 16.79697608947754
+ },
+ "W1|lobo:Overmature": {
+  "n_train_endpoint_knocks": 3866,
+  "n_train_baseline_knocks": 4643,
+  "mel_mean": -28.586156845092773,
+  "mel_std": 17.131248474121094
+ }
+}

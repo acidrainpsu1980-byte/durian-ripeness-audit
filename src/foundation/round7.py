@@ -205,7 +205,9 @@ def evaluate7():
     preds["R6"], sh = r5._anchored(P6, "F3", pop, bat); score["R6"] = score["F3"] + np.array([sh[b]["shift_logit"] for b in bat])
     S6 = pd.read_csv(f"{R6}/scores.csv").query("split == 'lobo' and batch == 'pooled'").set_index("model").macro_f1_RO
     for m, v in [("CDR_RO", 0.661), ("K1", 0.567), ("F3", 0.692), ("R6", 0.759)]:
-        s = ev.endpoint_scores(y, preds[m])["macro_f1_RO"]; assert abs(s - S6[m]) < 1e-9 and round(s, 3) == v, (m, s)
+        s = ev.endpoint_scores(y, preds[m])["macro_f1_RO"]; assert abs(s - S6[m]) < 1e-9, (m, s)
+        # the registered values; ROUND7_REF_VALUES=free (revision 1: refitted references or anchor window W1) skips only this comparison
+        assert os.environ.get("ROUND7_REF_VALUES", "registered") == "free" or round(s, 3) == v, (m, s)
     P5 = pd.read_parquet(f"{R5}/probe_sessions.parquet"); g = P5[(P5.model == "F3") & (P5.split == "p0")].set_index("session_id")
     preds0["F3"] = 1 + g.loc[pop, ["p_Ripe", "p_Overripe"]].values.argmax(1)
     S5 = pd.read_csv(f"{R5}/scores.csv").query("split == 'p0' and batch == 'pooled'").set_index("model").macro_f1_RO

@@ -1,0 +1,89 @@
+round,arm,batch,endpoint_sessions,predictions_changed,changed_sessions,true_labels_of_changed,W0_correct_among_changed,W1_correct_among_changed
+1,knock CNN M0,Immature,34,0,,,0,0
+1,knock CNN M0,Mature,41,0,,,0,0
+1,knock CNN M0,Overmature,31,0,,,0,0
+1,knock CNN M0,all,106,0,,,0,0
+1,knock CNN M1,Immature,34,9,14_2025-09-12;18_2025-09-17;20_2025-09-12;30_2025-09-15;51_2025-09-12;53_2025-09-12;55_2025-09-12;58_2025-09-12;63_2025-09-15,Ripe;Overripe;Overripe;Ripe;Ripe;Ripe;Ripe;Overripe;Ripe,2,3
+1,knock CNN M1,Mature,41,5,102_2025-09-25;114_2025-09-25;125_2025-09-25;76_2025-09-24;93_2025-09-25,Overripe;Overripe;Overripe;Overripe;Overripe,0,5
+1,knock CNN M1,Overmature,31,0,,,0,0
+1,knock CNN M1,all,106,14,102_2025-09-25;114_2025-09-25;125_2025-09-25;14_2025-09-12;18_2025-09-17;20_2025-09-12;30_2025-09-15;51_2025-09-12;53_2025-09-12;55_2025-09-12;58_2025-09-12;63_2025-09-15;76_2025-09-24;93_2025-09-25,Overripe;Overripe;Overripe;Ripe;Overripe;Overripe;Ripe;Ripe;Ripe;Ripe;Overripe;Ripe;Overripe;Overripe,2,8
+1,knock CNN M2,Immature,34,0,,,0,0
+1,knock CNN M2,Mature,41,0,,,0,0
+1,knock CNN M2,Overmature,31,0,,,0,0
+1,knock CNN M2,all,106,0,,,0,0
+1,knock CNN M3,Immature,34,1,54_2025-09-12,Overripe,0,0
+1,knock CNN M3,Mature,41,0,,,0,0
+1,knock CNN M3,Overmature,31,1,179_2025-10-06,Ripe,0,0
+1,knock CNN M3,all,106,2,179_2025-10-06;54_2025-09-12,Ripe;Overripe,0,0
+1,knock CNN M4,Immature,34,0,,,0,0
+1,knock CNN M4,Mature,41,0,,,0,0
+1,knock CNN M4,Overmature,31,0,,,0,0
+1,knock CNN M4,all,106,0,,,0,0
+1,knock CNN M5,Immature,34,0,,,0,0
+1,knock CNN M5,Mature,41,0,,,0,0
+1,knock CNN M5,Overmature,31,0,,,0,0
+1,knock CNN M5,all,106,0,,,0,0
+1,knock CNN M6,Immature,34,0,,,0,0
+1,knock CNN M6,Mature,41,0,,,0,0
+1,knock CNN M6,Overmature,31,0,,,0,0
+1,knock CNN M6,all,106,0,,,0,0
+4,round-4 current,Immature,34,9,18_2025-09-17;31_2025-09-15;38_2025-09-17;41_2025-09-17;51_2025-09-12;62_2025-09-12;63_2025-09-15;8_2025-09-12;9_2025-09-12,Overripe;Ripe;Ripe;Ripe;Ripe;Ripe;Ripe;Ripe;Ripe,6,3
+4,round-4 current,Mature,41,6,104_2025-09-25;105_2025-10-03;115_2025-09-23;121_2025-09-25;96_2025-09-23;99_2025-10-02,Overripe;Overripe;Ripe;Ripe;Ripe;Overripe,4,2
+4,round-4 current,Overmature,29,0,,,0,0
+4,round-4 current,all,104,15,104_2025-09-25;105_2025-10-03;115_2025-09-23;121_2025-09-25;18_2025-09-17;31_2025-09-15;38_2025-09-17;41_2025-09-17;51_2025-09-12;62_2025-09-12;63_2025-09-15;8_2025-09-12;96_2025-09-23;99_2025-10-02;9_2025-09-12,Overripe;Overripe;Ripe;Ripe;Overripe;Ripe;Ripe;Ripe;Ripe;Ripe;Ripe;Ripe;Ripe;Overripe;Ripe,10,5
+4,round-4 baseline,Immature,34,7,10_2025-09-12;13_2025-09-12;29_2025-09-12;31_2025-09-15;32_2025-09-12;33_2025-09-12;9_2025-09-12,Ripe;Ripe;Ripe;Ripe;Ripe;Ripe;Ripe,7,0
+4,round-4 baseline,Mature,41,8,104_2025-09-25;105_2025-10-03;117_2025-09-23;123_2025-09-25;125_2025-09-25;72_2025-09-23;83_2025-09-26;93_2025-09-25,Overripe;Overripe;Ripe;Overripe;Overripe;Ripe;Overripe;Overripe,6,2
+4,round-4 baseline,Overmature,29,0,,,0,0
+4,round-4 baseline,all,104,15,104_2025-09-25;105_2025-10-03;10_2025-09-12;117_2025-09-23;123_2025-09-25;125_2025-09-25;13_2025-09-12;29_2025-09-12;31_2025-09-15;32_2025-09-12;33_2025-09-12;72_2025-09-23;83_2025-09-26;93_2025-09-25;9_2025-09-12,Overripe;Overripe;Ripe;Ripe;Overripe;Overripe;Ripe;Ripe;Ripe;Ripe;Ripe;Ripe;Overripe;Overripe;Ripe,13,2
+4,round-4 concat,Immature,34,2,14_2025-09-12;41_2025-09-17,Ripe;Ripe,1,1
+4,round-4 concat,Mature,41,3,105_2025-10-03;121_2025-09-25;124_2025-09-25,Overripe;Ripe;Overripe,2,1
+4,round-4 concat,Overmature,29,0,,,0,0
+4,round-4 concat,all,104,5,105_2025-10-03;121_2025-09-25;124_2025-09-25;14_2025-09-12;41_2025-09-17,Overripe;Ripe;Overripe;Ripe;Ripe,3,2
+4,round-4 paired,Immature,34,3,13_2025-09-12;21_2025-09-15;29_2025-09-12,Ripe;Ripe;Ripe,2,1
+4,round-4 paired,Mature,41,4,103_2025-09-26;114_2025-09-25;116_2025-09-23;75_2025-09-23,Overripe;Overripe;Ripe;Ripe,2,2
+4,round-4 paired,Overmature,29,0,,,0,0
+4,round-4 paired,all,104,7,103_2025-09-26;114_2025-09-25;116_2025-09-23;13_2025-09-12;21_2025-09-15;29_2025-09-12;75_2025-09-23,Overripe;Overripe;Ripe;Ripe;Ripe;Ripe;Ripe,4,3
+4,round-4 change,Immature,34,3,29_2025-09-12;31_2025-09-15;33_2025-09-12,Ripe;Ripe;Ripe,3,0
+4,round-4 change,Mature,41,7,114_2025-09-25;123_2025-09-25;124_2025-09-25;126_2025-09-25;79_2025-09-26;84_2025-09-27;92_2025-09-23,Overripe;Overripe;Overripe;Ripe;Overripe;Overripe;Ripe,5,2
+4,round-4 change,Overmature,29,0,,,0,0
+4,round-4 change,all,104,10,114_2025-09-25;123_2025-09-25;124_2025-09-25;126_2025-09-25;29_2025-09-12;31_2025-09-15;33_2025-09-12;79_2025-09-26;84_2025-09-27;92_2025-09-23,Overripe;Overripe;Overripe;Ripe;Ripe;Ripe;Ripe;Overripe;Overripe;Ripe,8,2
+4,round-4 shuffle,Immature,34,16,12_2025-09-12;16_2025-09-15;21_2025-09-15;29_2025-09-12;33_2025-09-12;36_2025-09-17;37_2025-09-17;40_2025-09-17;51_2025-09-12;53_2025-09-12;54_2025-09-12;57_2025-09-12;58_2025-09-12;61_2025-09-15;8_2025-09-12;9_2025-09-12,Ripe;Overripe;Ripe;Ripe;Ripe;Overripe;Overripe;Overripe;Ripe;Ripe;Overripe;Overripe;Overripe;Overripe;Ripe;Ripe,7,9
+4,round-4 shuffle,Mature,41,11,101_2025-09-23;117_2025-09-23;120_2025-09-25;122_2025-09-25;71_2025-09-23;77_2025-09-23;82_2025-09-27;84_2025-09-27;94_2025-09-23;96_2025-09-23;99_2025-10-02,Ripe;Ripe;Overripe;Overripe;Ripe;Ripe;Overripe;Overripe;Ripe;Ripe;Overripe,5,6
+4,round-4 shuffle,Overmature,29,1,186_2025-10-07,Overripe,1,0
+4,round-4 shuffle,all,104,28,101_2025-09-23;117_2025-09-23;120_2025-09-25;122_2025-09-25;12_2025-09-12;16_2025-09-15;186_2025-10-07;21_2025-09-15;29_2025-09-12;33_2025-09-12;36_2025-09-17;37_2025-09-17;40_2025-09-17;51_2025-09-12;53_2025-09-12;54_2025-09-12;57_2025-09-12;58_2025-09-12;61_2025-09-15;71_2025-09-23;77_2025-09-23;82_2025-09-27;84_2025-09-27;8_2025-09-12;94_2025-09-23;96_2025-09-23;99_2025-10-02;9_2025-09-12,Ripe;Ripe;Overripe;Overripe;Ripe;Overripe;Overripe;Ripe;Ripe;Ripe;Overripe;Overripe;Overripe;Ripe;Ripe;Overripe;Overripe;Overripe;Overripe;Ripe;Ripe;Overripe;Overripe;Ripe;Ripe;Ripe;Overripe;Ripe,13,15
+6,R6,Immature,34,0,,,0,0
+6,R6,Mature,41,2,81_2025-09-26;97_2025-09-23,Overripe;Ripe,1,1
+6,R6,Overmature,29,0,,,0,0
+6,R6,all,104,2,81_2025-09-26;97_2025-09-23,Overripe;Ripe,1,1
+6,A1-anch,Immature,34,0,,,0,0
+6,A1-anch,Mature,41,0,,,0,0
+6,A1-anch,Overmature,29,0,,,0,0
+6,A1-anch,all,104,0,,,0,0
+6,A5-anch,Immature,34,0,,,0,0
+6,A5-anch,Mature,41,0,,,0,0
+6,A5-anch,Overmature,29,0,,,0,0
+6,A5-anch,all,104,0,,,0,0
+6,F1-anch,Immature,34,0,,,0,0
+6,F1-anch,Mature,41,1,81_2025-09-26,Overripe,1,0
+6,F1-anch,Overmature,29,0,,,0,0
+6,F1-anch,all,104,1,81_2025-09-26,Overripe,1,0
+7,R7,Immature,34,0,,,0,0
+7,R7,Mature,41,0,,,0,0
+7,R7,Overmature,29,0,,,0,0
+7,R7,all,104,0,,,0,0
+7,R7-nc,Immature,34,0,,,0,0
+7,R7-nc,Mature,41,0,,,0,0
+7,R7-nc,Overmature,29,0,,,0,0
+7,R7-nc,all,104,0,,,0,0
+7,R7-ce,Immature,34,1,16_2025-09-15,Overripe,0,1
+7,R7-ce,Mature,41,0,,,0,0
+7,R7-ce,Overmature,29,0,,,0,0
+7,R7-ce,all,104,1,16_2025-09-15,Overripe,0,1
+7,R7-A,Immature,34,0,,,0,0
+7,R7-A,Mature,41,0,,,0,0
+7,R7-A,Overmature,29,0,,,0,0
+7,R7-A,all,104,0,,,0,0
+7,R7-noRGB,Immature,34,0,,,0,0
+7,R7-noRGB,Mature,41,0,,,0,0
+7,R7-noRGB,Overmature,29,0,,,0,0
+7,R7-noRGB,all,104,0,,,0,0

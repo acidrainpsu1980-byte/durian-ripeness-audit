@@ -1,0 +1,13 @@
+round,condition,registered,W0,W1,changed_W1_vs_W0,changed_W1_vs_registered
+4,fruit_specific_condition_met,False,False,False,False,False
+5,fine_tuning_helps,True,True,True,False,False
+5,transfers_better_than_task_cnn,False,False,False,False,False
+5,within_fruit_change,False,False,False,False,False
+6,primary_beneficial,False,False,False,False,False
+6,shift_correction_recovers_overmature,False,False,False,False,False
+7,components_not_separable_at_n104,True,True,True,False,False
+7,intake_centring_is_the_active_component,False,False,False,False,False
+7,primary_beneficial,False,False,False,False,False
+7,ranking_head_is_the_active_component,False,False,False,False,False
+7,threshold_transfers_without_post_hoc_shift,False,False,False,False,False
+7,within_batch_ranking_training_does_not_cost_ranking,False,False,False,False,False

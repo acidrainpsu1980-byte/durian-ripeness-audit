@@ -19,7 +19,13 @@ torch.set_num_threads(int(os.environ.get("CNN_THREADS", "3")))
 REPO = os.path.abspath(sys.argv[1]); OUTDIR = os.path.abspath(sys.argv[2]); JOBS = sys.argv[3:]; os.makedirs(OUTDIR, exist_ok=True)
 HEAD = os.environ["PAIRED_HEAD"]; assert HEAD in ("current", "baseline", "concat", "paired", "change")
 SHUFFLE = os.environ.get("PAIRED_SHUFFLE", "") == "1"
+# revision 1: CNN_DEVICE=cuda trains on the GPU with deterministic cuDNN; default cpu (every .to(DEV)/.cpu() is then a no-op = shipped fit)
+DEV = torch.device(os.environ.get("CNN_DEVICE", "cpu"))
+if DEV.type == "cuda":                       # deterministic cuDNN and full float32 (TF32 off), so that a CPU re-application agrees to ~1e-5
+    torch.backends.cudnn.benchmark = False; torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.allow_tf32 = False; torch.backends.cuda.matmul.allow_tf32 = False
 EPOCHS = 20
+SEED = int(os.environ.get("CNN_SEED", "42"))      # revision 1: seed replicates of the refit-variability control; default 42 = shipped
 
 MELS = np.load("handoff/mels.npy"); knock = pd.read_parquet("features_sound_knocks.parquet"); assert len(knock) == len(MELS)
 rec2 = pd.read_parquet("handoff/rec2_meta.parquet")
@@ -30,10 +36,12 @@ EXCL = set(open("handoff/exclude_recordings.txt").read().split()); keep = ~knock
 man = pd.read_csv(f"{REPO}/data/sound_recording_manifest.csv").set_index("file")
 sess = knock.file.map(man.session_id); assert sess.notna()[keep].all()
 fruit = sess.str.split("_").str[0].astype(float).values
-A = pd.read_csv(f"{REPO}/results/v21/anchor_sessions.csv"); anc_sess = set(A.session_id[A.anchor])
+A = pd.read_csv(os.environ.get("ROUND_V21", f"{REPO}/results/v21") + "/anchor_sessions.csv"); anc_sess = set(A.session_id[A.anchor])
 is_base = keep & sess.isin(anc_sess).values                                   # intake (baseline) knocks, label-free rule
 fr_with_base = set(fruit[is_base])
 is_ep = keep & ~sess.isin(anc_sess).values & np.isin(fruit, list(fr_with_base))  # endpoint knocks with a baseline
+# revision 1 (RA1): a fruit with an uncertain-date session has no intake session and no baseline, so no such knock is an endpoint knock
+if "status" in A: assert not (is_ep & sess.isin(set(A.session_id[A.status == "uncertain"])).values).any()
 batch = knock.Maturity_Stage.values
 DONOR = {f: f for f in fr_with_base}
 if SHUFFLE:                                              # fixed derangement within (harvest batch, primary fruit fold)
@@ -78,15 +86,15 @@ def augment(xb):                                                               #
 
 
 def run(tr_fruit_mask, te_fruit_mask, job):
-    torch.manual_seed(42); np.random.seed(42); rng = np.random.default_rng(42)
+    torch.manual_seed(SEED); np.random.seed(SEED); rng = np.random.default_rng(SEED)
     tr = np.flatnonzero(is_ep & tr_fruit_mask & np.isin(yk, [1, 2])); te = np.flatnonzero(is_ep & te_fruit_mask)
     base_tr = np.flatnonzero(is_base & tr_fruit_mask)
     pool = pd.Series(base_tr).groupby(fruit[base_tr]).apply(np.array).to_dict()
     assert all(DONOR[f] in pool for f in np.unique(fruit[tr]))
     ref = np.concatenate([tr, base_tr]); mu, sd = MELS[ref].mean(), MELS[ref].std()
-    X = lambda idx: torch.tensor((MELS[idx] - mu) / sd).unsqueeze(1)
-    ytr = torch.tensor(yk[tr] - 1); cw = torch.tensor(len(tr) / (2 * np.bincount(yk[tr] - 1, minlength=2)), dtype=torch.float32)
-    net = Model(); opt = torch.optim.AdamW(net.parameters(), lr=2e-3, weight_decay=1e-3)
+    X = lambda idx: torch.tensor((MELS[idx] - mu) / sd).unsqueeze(1).to(DEV)
+    ytr = torch.tensor(yk[tr] - 1).to(DEV); cw = torch.tensor(len(tr) / (2 * np.bincount(yk[tr] - 1, minlength=2)), dtype=torch.float32).to(DEV)
+    net = Model().to(DEV); opt = torch.optim.AdamW(net.parameters(), lr=2e-3, weight_decay=1e-3)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=3e-3, total_steps=EPOCHS * ((len(tr) + 127) // 128))
     for ep in range(EPOCHS):
         net.train(); perm = torch.randperm(len(tr))
@@ -106,7 +114,7 @@ def run(tr_fruit_mask, te_fruit_mask, job):
             b = base_te[fruit[base_te] == DONOR[f]]; Z0[f] = torch.cat([net.enc(X(b[j:j+512])) for j in range(0, len(b), 512)]).mean(0)
         for j in range(0, len(te), 512):
             k = te[j:j+512]; zt = net.enc(X(k)); z0 = torch.stack([Z0[f] for f in fruit[k]])
-            p = F.softmax(net.head(zt, z0), 1).numpy(); P[k, 0] = 0.0; P[k, 1:] = p
+            p = F.softmax(net.head(zt, z0), 1).cpu().numpy(); P[k, 0] = 0.0; P[k, 1:] = p
     if os.environ.get("PAIRED_SAVE_WEIGHTS"):
         torch.save({"state_dict": net.state_dict(), "mel_mean": float(mu), "mel_std": float(sd), "head": HEAD, "job": job}, f"{OUTDIR}/paired_{job}.pt")
     return P, len(tr), len(te), len(base_tr)

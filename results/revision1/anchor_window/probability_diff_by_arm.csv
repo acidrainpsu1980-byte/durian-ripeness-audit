@@ -1,0 +1,627 @@
+source,arm,rows_compared,rows_only_in_first,rows_only_in_second,max_abs_diff,comparison
+round1 lobo_classical_sessions,physics|M0,269,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,physics|M1,269,0,0,0.19914740576202938,W1 vs W0
+round1 lobo_classical_sessions,physics|M2,269,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,physics|M3,269,0,0,0.05525347060236696,W1 vs W0
+round1 lobo_classical_sessions,physics|M4,269,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,rgb|M0,312,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,rgb|M1,312,0,0,0.18375175883121675,W1 vs W0
+round1 lobo_classical_sessions,rgb|M2,312,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,rgb|M3,312,0,0,0.038611708955202384,W1 vs W0
+round1 lobo_classical_sessions,rgb|M4,312,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,sound_lr|M0,269,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,sound_lr|M1,269,0,0,0.2104132721737928,W1 vs W0
+round1 lobo_classical_sessions,sound_lr|M2,269,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,sound_lr|M3,269,0,0,0.04140263383928078,W1 vs W0
+round1 lobo_classical_sessions,sound_lr|M4,269,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,thermal|M0,275,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,thermal|M1,275,0,0,0.33685500534229773,W1 vs W0
+round1 lobo_classical_sessions,thermal|M2,275,0,0,0.0,W1 vs W0
+round1 lobo_classical_sessions,thermal|M3,275,0,0,0.14198915900517034,W1 vs W0
+round1 lobo_classical_sessions,thermal|M4,275,0,0,0.0,W1 vs W0
+round1 lobo_cnn_sessions,sound_cnn|M0,269,0,0,0.0,W1 vs W0
+round1 lobo_cnn_sessions,sound_cnn|M1,269,0,0,0.3326849639415741,W1 vs W0
+round1 lobo_cnn_sessions,sound_cnn|M2,269,0,0,0.0,W1 vs W0
+round1 lobo_cnn_sessions,sound_cnn|M3,269,0,0,0.06497865915298462,W1 vs W0
+round1 lobo_cnn_sessions,sound_cnn|M4,269,0,0,0.0,W1 vs W0
+round1 lobo_cnn_sessions,sound_cnn|M5,269,0,0,0.07543501257896423,W1 vs W0
+round1 lobo_cnn_sessions,sound_cnn|M6,269,0,0,0.0,W1 vs W0
+round1 lobo_baselines_sessions,phys_fdom|M0,269,0,0,0.0,W1 vs W0
+round1 lobo_baselines_sessions,phys_fdom|M1,269,0,0,0.05648328864505603,W1 vs W0
+round1 lobo_baselines_sessions,phys_fdom|M2,269,0,0,0.0,W1 vs W0
+round1 lobo_baselines_sessions,phys_fdom|M3,269,0,0,0.05643983852195367,W1 vs W0
+round1 lobo_baselines_sessions,phys_fdom|M4,269,0,0,0.0,W1 vs W0
+round1 lobo_baselines_sessions,phys_pcm|M0,269,0,0,0.0,W1 vs W0
+round1 lobo_baselines_sessions,phys_pcm|M1,269,0,0,0.09291206261832341,W1 vs W0
+round1 lobo_baselines_sessions,phys_pcm|M2,269,0,0,0.0,W1 vs W0
+round1 lobo_baselines_sessions,phys_pcm|M3,269,0,0,0.039621359076462304,W1 vs W0
+round1 lobo_baselines_sessions,phys_pcm|M4,269,0,0,0.0,W1 vs W0
+round1 lobo_baselines_sessions,phys_weight|M0,269,0,0,0.0,W1 vs W0
+round1 lobo_baselines_sessions,phys_weight|M1,269,0,0,0.028477858646306198,W1 vs W0
+round1 lobo_baselines_sessions,phys_weight|M2,269,0,0,0.0,W1 vs W0
+round1 lobo_baselines_sessions,phys_weight|M3,269,0,0,0.0018208979884709042,W1 vs W0
+round1 lobo_baselines_sessions,phys_weight|M4,269,0,0,0.0,W1 vs W0
+round1 within_batch,physics|M0,2690,0,0,0.0,W1 vs W0
+round1 within_batch,physics|M1,2690,0,0,0.4567775724487238,W1 vs W0
+round1 within_batch,thermal|M0,2750,0,0,0.0,W1 vs W0
+round1 within_batch,thermal|M1,2750,0,0,0.5363927916875533,W1 vs W0
+round1 within_batch,rgb|M0,3120,0,0,0.0,W1 vs W0
+round1 within_batch,rgb|M1,3120,0,0,0.4463404111777321,W1 vs W0
+round1 knock CNN (knock probabilities),M0/cnn_common_lobo_Immature,5095,0,0,0.0,W1 vs W0
+round1 knock CNN (knock probabilities),M0/cnn_common_lobo_Mature,5626,0,0,0.0,W1 vs W0
+round1 knock CNN (knock probabilities),M0/cnn_common_lobo_Overmature,4988,0,0,0.0,W1 vs W0
+round1 knock CNN (knock probabilities),M1/cnn_common_lobo_Immature,5095,0,0,0.9248901605606079,W1 vs W0
+round1 knock CNN (knock probabilities),M1/cnn_common_lobo_Mature,5626,0,0,0.9440353512763977,W1 vs W0
+round1 knock CNN (knock probabilities),M1/cnn_common_lobo_Overmature,4988,0,0,0.3268824815750122,W1 vs W0
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_0,3582,0,0,0.9201424717903137,W1 vs W0
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_1,3162,0,0,0.8758092522621155,W1 vs W0
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_2,3162,0,0,0.8819304704666138,W1 vs W0
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_3,3095,0,0,0.9093641042709351,W1 vs W0
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_4,2708,0,0,0.9466431140899658,W1 vs W0
+round1 knock CNN (knock probabilities),M2/cnn_common_lobo_Immature,5095,0,0,0.0,W1 vs W0
+round1 knock CNN (knock probabilities),M2/cnn_common_lobo_Mature,5626,0,0,0.0,W1 vs W0
+round1 knock CNN (knock probabilities),M2/cnn_common_lobo_Overmature,4988,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),bin|Immature|Mature,95,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),bin|Immature|Overmature,80,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),bin|Mature|Immature,94,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),bin|Mature|Overmature,80,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),bin|Overmature|Immature,94,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),bin|Overmature|Mature,95,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),bin|lobo|Immature,94,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),bin|lobo|Mature,95,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),bin|lobo|Overmature,80,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),tri|Immature|Mature,95,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),tri|Immature|Overmature,80,0,0,0.06234866380691528,W1 vs W0
+round2 cnn_sessions (AdaBN),tri|Mature|Immature,94,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),tri|Mature|Overmature,80,0,0,0.07650426030158997,W1 vs W0
+round2 cnn_sessions (AdaBN),tri|Overmature|Immature,94,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),tri|Overmature|Mature,95,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),tri|lobo|Immature,94,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),tri|lobo|Mature,95,0,0,0.0,W1 vs W0
+round2 cnn_sessions (AdaBN),tri|lobo|Overmature,80,0,0,0.07543501257896423,W1 vs W0
+round2 inner_classical,phys_pcm|Immature|Mature,95,0,0,0.0,W1 vs W0
+round2 inner_classical,phys_pcm|Immature|Overmature,80,0,0,0.0,W1 vs W0
+round2 inner_classical,phys_pcm|Mature|Immature,94,0,0,0.0,W1 vs W0
+round2 inner_classical,phys_pcm|Mature|Overmature,80,0,0,0.0,W1 vs W0
+round2 inner_classical,phys_pcm|Overmature|Immature,94,0,0,0.0,W1 vs W0
+round2 inner_classical,phys_pcm|Overmature|Mature,95,0,0,0.0,W1 vs W0
+round2 inner_classical,rgb|Immature|Mature,96,0,0,0.0,W1 vs W0
+round2 inner_classical,rgb|Immature|Overmature,81,0,0,0.0,W1 vs W0
+round2 inner_classical,rgb|Mature|Immature,135,0,0,0.0,W1 vs W0
+round2 inner_classical,rgb|Mature|Overmature,81,0,0,0.0,W1 vs W0
+round2 inner_classical,rgb|Overmature|Immature,135,0,0,0.0,W1 vs W0
+round2 inner_classical,rgb|Overmature|Mature,96,0,0,0.0,W1 vs W0
+round2 inner_classical,thermal|Immature|Mature,96,0,0,0.0,W1 vs W0
+round2 inner_classical,thermal|Immature|Overmature,81,0,0,0.0,W1 vs W0
+round2 inner_classical,thermal|Mature|Immature,98,0,0,0.0,W1 vs W0
+round2 inner_classical,thermal|Mature|Overmature,81,0,0,0.0,W1 vs W0
+round2 inner_classical,thermal|Overmature|Immature,98,0,0,0.0,W1 vs W0
+round2 inner_classical,thermal|Overmature|Mature,96,0,0,0.0,W1 vs W0
+round4 knock CNN (knock probabilities),baseline/paired_lobo_Immature,1474,0,0,0.40448421239852905,W1 vs W0
+round4 knock CNN (knock probabilities),baseline/paired_lobo_Mature,2392,0,0,0.12190556526184082,W1 vs W0
+round4 knock CNN (knock probabilities),baseline/paired_lobo_Overmature,998,0,0,0.0,W1 vs W0
+round4 knock CNN (knock probabilities),baseline/paired_outer_0,1107,0,0,0.2591736316680908,W1 vs W0
+round4 knock CNN (knock probabilities),baseline/paired_outer_1,884,0,0,0.1653560996055603,W1 vs W0
+round4 knock CNN (knock probabilities),baseline/paired_outer_2,1048,0,0,0.1723758727312088,W1 vs W0
+round4 knock CNN (knock probabilities),baseline/paired_outer_3,1031,0,0,0.19241571426391602,W1 vs W0
+round4 knock CNN (knock probabilities),baseline/paired_outer_4,794,0,0,0.2448103427886963,W1 vs W0
+round4 knock CNN (knock probabilities),change/paired_lobo_Immature,1474,0,0,0.6897667050361633,W1 vs W0
+round4 knock CNN (knock probabilities),change/paired_lobo_Mature,2392,0,0,0.7225232720375061,W1 vs W0
+round4 knock CNN (knock probabilities),change/paired_lobo_Overmature,998,0,0,0.0,W1 vs W0
+round4 knock CNN (knock probabilities),change/paired_outer_0,1107,0,0,0.8481018543243408,W1 vs W0
+round4 knock CNN (knock probabilities),change/paired_outer_1,884,0,0,0.6509705781936646,W1 vs W0
+round4 knock CNN (knock probabilities),change/paired_outer_2,1048,0,0,0.7804417610168457,W1 vs W0
+round4 knock CNN (knock probabilities),change/paired_outer_3,1031,0,0,0.6771405339241028,W1 vs W0
+round4 knock CNN (knock probabilities),change/paired_outer_4,794,0,0,0.7987043261528015,W1 vs W0
+round4 knock CNN (knock probabilities),concat/paired_lobo_Immature,1474,0,0,0.6695085763931274,W1 vs W0
+round4 knock CNN (knock probabilities),concat/paired_lobo_Mature,2392,0,0,0.5087065696716309,W1 vs W0
+round4 knock CNN (knock probabilities),concat/paired_lobo_Overmature,998,0,0,0.0,W1 vs W0
+round4 knock CNN (knock probabilities),concat/paired_outer_0,1107,0,0,0.7380419969558716,W1 vs W0
+round4 knock CNN (knock probabilities),concat/paired_outer_1,884,0,0,0.6282004714012146,W1 vs W0
+round4 knock CNN (knock probabilities),concat/paired_outer_2,1048,0,0,0.6038085222244263,W1 vs W0
+round4 knock CNN (knock probabilities),concat/paired_outer_3,1031,0,0,0.5796343088150024,W1 vs W0
+round4 knock CNN (knock probabilities),concat/paired_outer_4,794,0,0,0.6413222551345825,W1 vs W0
+round4 knock CNN (knock probabilities),current/paired_lobo_Immature,1474,0,0,0.9158033728599548,W1 vs W0
+round4 knock CNN (knock probabilities),current/paired_lobo_Mature,2392,0,0,0.809992790222168,W1 vs W0
+round4 knock CNN (knock probabilities),current/paired_lobo_Overmature,998,0,0,0.0,W1 vs W0
+round4 knock CNN (knock probabilities),current/paired_outer_0,1107,0,0,0.8783921599388123,W1 vs W0
+round4 knock CNN (knock probabilities),current/paired_outer_1,884,0,0,0.7873550057411194,W1 vs W0
+round4 knock CNN (knock probabilities),current/paired_outer_2,1048,0,0,0.9079067707061768,W1 vs W0
+round4 knock CNN (knock probabilities),current/paired_outer_3,1031,0,0,0.9006207585334778,W1 vs W0
+round4 knock CNN (knock probabilities),current/paired_outer_4,794,0,0,0.7792835235595703,W1 vs W0
+round4 knock CNN (knock probabilities),paired/paired_lobo_Immature,1474,0,0,0.7955092191696167,W1 vs W0
+round4 knock CNN (knock probabilities),paired/paired_lobo_Mature,2392,0,0,0.626410961151123,W1 vs W0
+round4 knock CNN (knock probabilities),paired/paired_lobo_Overmature,998,0,0,0.0,W1 vs W0
+round4 knock CNN (knock probabilities),paired/paired_outer_0,1107,0,0,0.7420237064361572,W1 vs W0
+round4 knock CNN (knock probabilities),paired/paired_outer_1,884,0,0,0.7201124429702759,W1 vs W0
+round4 knock CNN (knock probabilities),paired/paired_outer_2,1048,0,0,0.7184475660324097,W1 vs W0
+round4 knock CNN (knock probabilities),paired/paired_outer_3,1031,0,0,0.6139020323753357,W1 vs W0
+round4 knock CNN (knock probabilities),paired/paired_outer_4,794,0,0,0.647365927696228,W1 vs W0
+round4 knock CNN (knock probabilities),shuffle/paired_lobo_Immature,1474,0,0,0.8912968635559082,W1 vs W0
+round4 knock CNN (knock probabilities),shuffle/paired_lobo_Mature,2392,0,0,0.7606306076049805,W1 vs W0
+round4 knock CNN (knock probabilities),shuffle/paired_lobo_Overmature,998,0,0,0.2879628837108612,W1 vs W0
+round4 knock CNN (knock probabilities),shuffle/paired_outer_0,1107,0,0,0.9220516681671143,W1 vs W0
+round4 knock CNN (knock probabilities),shuffle/paired_outer_1,884,0,0,0.7578989863395691,W1 vs W0
+round4 knock CNN (knock probabilities),shuffle/paired_outer_2,1048,0,0,0.8867501616477966,W1 vs W0
+round4 knock CNN (knock probabilities),shuffle/paired_outer_3,1031,0,0,0.7326452732086182,W1 vs W0
+round4 knock CNN (knock probabilities),shuffle/paired_outer_4,794,0,0,0.771061897277832,W1 vs W0
+round4 classical,L1|lobo,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p0,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p1,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p2,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p3,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p4,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p5,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p6,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p7,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p8,105,0,0,0.0,W1 vs W0
+round4 classical,L1|p9,105,0,0,0.0,W1 vs W0
+round4 classical,L2|lobo,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p0,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p1,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p2,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p3,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p4,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p5,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p6,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p7,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p8,105,0,0,0.0,W1 vs W0
+round4 classical,L2|p9,105,0,0,0.0,W1 vs W0
+round4 classical,L3|lobo,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p0,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p1,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p2,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p3,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p4,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p5,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p6,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p7,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p8,105,0,0,0.0,W1 vs W0
+round4 classical,L3|p9,105,0,0,0.0,W1 vs W0
+round4 classical,L4|lobo,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p0,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p1,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p2,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p3,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p4,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p5,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p6,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p7,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p8,105,0,0,0.0,W1 vs W0
+round4 classical,L4|p9,105,0,0,0.0,W1 vs W0
+round4 classical,L5|lobo,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p0,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p1,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p2,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p3,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p4,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p5,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p6,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p7,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p8,105,0,0,0.0,W1 vs W0
+round4 classical,L5|p9,105,0,0,0.0,W1 vs W0
+round4 classical,T1|lobo,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p0,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p1,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p2,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p3,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p4,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p5,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p6,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p7,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p8,105,0,0,0.0,W1 vs W0
+round4 classical,T1|p9,105,0,0,0.0,W1 vs W0
+round5 probes,A1|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A1|p0,105,0,0,0.0,W1 vs W0
+round5 probes,A1b|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A1b|p0,105,0,0,0.0,W1 vs W0
+round5 probes,A1c|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A1c|p0,105,0,0,0.0,W1 vs W0
+round5 probes,A1p|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A1p|p0,105,0,0,0.0,W1 vs W0
+round5 probes,A1s|lobo,105,0,0,0.6615943622133288,W1 vs W0
+round5 probes,A1s|p0,105,0,0,0.7377746439806301,W1 vs W0
+round5 probes,A1w|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A1w|p0,105,0,0,0.0,W1 vs W0
+round5 probes,A2|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A2|p0,105,0,0,0.0,W1 vs W0
+round5 probes,A3|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A3|p0,105,0,0,0.0,W1 vs W0
+round5 probes,A4|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A4|p0,105,0,0,0.0,W1 vs W0
+round5 probes,A5|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A5|p0,105,0,0,0.0,W1 vs W0
+round5 probes,A6|lobo,105,0,0,0.0,W1 vs W0
+round5 probes,A6|p0,105,0,0,0.0,W1 vs W0
+round5 probes,F3|lobo,104,0,0,0.0,W1 vs W0
+round5 probes,F3|p0,104,0,0,0.0,W1 vs W0
+round5 probes,V-ms-CLIP|lobo,151,0,0,0.0,W1 vs W0
+round5 probes,V-ms-CLIP|p0,151,0,0,0.0,W1 vs W0
+round5 probes,V-ms-DINO|lobo,151,0,0,0.0,W1 vs W0
+round5 probes,V-ms-DINO|p0,151,0,0,0.0,W1 vs W0
+round5 probes,V-ms-SIGLIP|lobo,151,0,0,0.0,W1 vs W0
+round5 probes,V-ms-SIGLIP|p0,151,0,0,0.0,W1 vs W0
+round5 probes,V-rgb-CLIP|lobo,148,0,0,0.0,W1 vs W0
+round5 probes,V-rgb-CLIP|p0,148,0,0,0.0,W1 vs W0
+round5 probes,V-rgb-DINO|lobo,148,0,0,0.0,W1 vs W0
+round5 probes,V-rgb-DINO|p0,148,0,0,0.0,W1 vs W0
+round5 probes,V-rgb-SIGLIP|lobo,148,0,0,0.0,W1 vs W0
+round5 probes,V-rgb-SIGLIP|p0,148,0,0,0.0,W1 vs W0
+round5 probes,V-thermal-CLIP|lobo,111,0,0,0.0,W1 vs W0
+round5 probes,V-thermal-CLIP|p0,111,0,0,0.0,W1 vs W0
+round5 probes,V-thermal-DINO|lobo,111,0,0,0.0,W1 vs W0
+round5 probes,V-thermal-DINO|p0,111,0,0,0.0,W1 vs W0
+round5 probes,V-thermal-SIGLIP|lobo,111,0,0,0.0,W1 vs W0
+round5 probes,V-thermal-SIGLIP|p0,111,0,0,0.0,W1 vs W0
+round5 probes,V-thermal_mm-DINO|lobo,111,0,0,0.0,W1 vs W0
+round5 probes,V-thermal_mm-DINO|p0,111,0,0,0.0,W1 vs W0
+round6 probes with intake rows,A1|lobo|endpoint,105,0,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,A1|lobo|intake_test,149,13,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,A1|lobo|intake_train,298,26,0,5.551115123125783e-17,W1 vs W0
+round6 probes with intake rows,A1|p0|endpoint,105,0,0,3.3306690738754696e-16,W1 vs W0
+round6 probes with intake rows,A1|p0|intake_test,149,13,0,0.0,W1 vs W0
+round6 probes with intake rows,A1|p0|intake_train,596,52,0,5.551115123125783e-17,W1 vs W0
+round6 probes with intake rows,A5|lobo|endpoint,105,0,0,0.0,W1 vs W0
+round6 probes with intake rows,A5|lobo|intake_test,149,13,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,A5|lobo|intake_train,298,26,0,0.0,W1 vs W0
+round6 probes with intake rows,A5|p0|endpoint,105,0,0,3.3306690738754696e-16,W1 vs W0
+round6 probes with intake rows,A5|p0|intake_test,149,13,0,0.0,W1 vs W0
+round6 probes with intake rows,A5|p0|intake_train,596,52,0,2.7755575615628914e-16,W1 vs W0
+round6 probes with intake rows,F3|lobo|endpoint,104,0,0,2.7755575615628914e-16,W1 vs W0
+round6 probes with intake rows,F3|lobo|intake_test,149,13,0,2.7755575615628914e-16,W1 vs W0
+round6 probes with intake rows,F3|lobo|intake_train,298,26,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,F3|p0|endpoint,104,0,0,6.661338147750939e-16,W1 vs W0
+round6 probes with intake rows,F3|p0|intake_test,149,13,0,2.220446049250313e-16,W1 vs W0
+round6 probes with intake rows,F3|p0|intake_train,596,52,0,1.5543122344752192e-15,W1 vs W0
+round6 probes with intake rows,V-ms-DINO|lobo|endpoint,151,0,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,V-ms-DINO|lobo|intake_test,149,13,0,2.220446049250313e-16,W1 vs W0
+round6 probes with intake rows,V-ms-DINO|lobo|intake_train,298,26,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,V-ms-DINO|p0|endpoint,151,0,0,2.220446049250313e-16,W1 vs W0
+round6 probes with intake rows,V-ms-DINO|p0|intake_test,149,13,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,V-ms-DINO|p0|intake_train,596,52,0,5.551115123125783e-17,W1 vs W0
+round6 probes with intake rows,V-rgb-DINO|lobo|endpoint,148,0,0,0.0,W1 vs W0
+round6 probes with intake rows,V-rgb-DINO|lobo|intake_test,149,13,0,3.469446951953614e-17,W1 vs W0
+round6 probes with intake rows,V-rgb-DINO|lobo|intake_train,298,26,0,2.220446049250313e-16,W1 vs W0
+round6 probes with intake rows,V-rgb-DINO|p0|endpoint,148,0,0,0.0,W1 vs W0
+round6 probes with intake rows,V-rgb-DINO|p0|intake_test,149,13,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,V-rgb-DINO|p0|intake_train,596,52,0,2.220446049250313e-16,W1 vs W0
+round6 probes with intake rows,V-thermal-DINO|lobo|endpoint,111,0,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,V-thermal-DINO|lobo|intake_test,149,13,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,V-thermal-DINO|lobo|intake_train,298,26,0,2.220446049250313e-16,W1 vs W0
+round6 probes with intake rows,V-thermal-DINO|p0|endpoint,111,0,0,1.1102230246251565e-16,W1 vs W0
+round6 probes with intake rows,V-thermal-DINO|p0|intake_test,149,13,0,2.220446049250313e-16,W1 vs W0
+round6 probes with intake rows,V-thermal-DINO|p0|intake_train,596,52,0,2.220446049250313e-16,W1 vs W0
+round7 RtA scores and thresholds,R7|lobo|endpoint,104,0,0,1.544887958515042e-05,W1 vs W0
+round7 RtA scores and thresholds,R7|lobo|intake_test,149,13,0,1.68557590636862e-05,W1 vs W0
+round7 RtA scores and thresholds,R7|lobo|intake_train,298,26,0,2.5460657679586508e-05,W1 vs W0
+round7 RtA scores and thresholds,R7|p0|endpoint,104,0,0,0.14886054983077895,W1 vs W0
+round7 RtA scores and thresholds,R7|p0|intake_test,149,13,0,0.13391353929936498,W1 vs W0
+round7 RtA scores and thresholds,R7|p0|intake_train,596,52,0,0.16042370432057676,W1 vs W0
+round7 RtA scores and thresholds,R7-A|lobo|endpoint,104,0,0,0.050395444038566536,W1 vs W0
+round7 RtA scores and thresholds,R7-A|lobo|intake_test,149,13,0,0.0668106079702937,W1 vs W0
+round7 RtA scores and thresholds,R7-A|lobo|intake_train,298,26,0,0.055013054439151186,W1 vs W0
+round7 RtA scores and thresholds,R7-ce|lobo|endpoint,104,0,0,0.19090807875335147,W1 vs W0
+round7 RtA scores and thresholds,R7-ce|lobo|intake_test,149,13,0,0.17558352995511273,W1 vs W0
+round7 RtA scores and thresholds,R7-ce|lobo|intake_train,298,26,0,0.21919604942030713,W1 vs W0
+round7 RtA scores and thresholds,R7-ce|p0|endpoint,104,0,0,3.2012978418670595,W1 vs W0
+round7 RtA scores and thresholds,R7-ce|p0|intake_test,149,13,0,4.4142632767235,W1 vs W0
+round7 RtA scores and thresholds,R7-ce|p0|intake_train,596,52,0,4.607789654067589,W1 vs W0
+round7 RtA scores and thresholds,R7-nc|lobo|endpoint,104,0,0,6.938893903907228e-18,W1 vs W0
+round7 RtA scores and thresholds,R7-nc|lobo|intake_test,149,13,0,4.5102810375396984e-17,W1 vs W0
+round7 RtA scores and thresholds,R7-nc|lobo|intake_train,298,26,0,2.220446049250313e-16,W1 vs W0
+round7 RtA scores and thresholds,R7-noRGB|lobo|endpoint,104,0,0,0.07248084298843951,W1 vs W0
+round7 RtA scores and thresholds,R7-noRGB|lobo|intake_test,149,13,0,0.06028596623939505,W1 vs W0
+round7 RtA scores and thresholds,R7-noRGB|lobo|intake_train,298,26,0,0.07023447538965456,W1 vs W0
+round1 lobo_classical_sessions,physics|M0,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,physics|M1,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,physics|M2,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,physics|M3,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,physics|M4,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,rgb|M0,312,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,rgb|M1,312,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,rgb|M2,312,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,rgb|M3,312,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,rgb|M4,312,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,sound_lr|M0,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,sound_lr|M1,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,sound_lr|M2,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,sound_lr|M3,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,sound_lr|M4,269,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,thermal|M0,275,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,thermal|M1,275,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,thermal|M2,275,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,thermal|M3,275,0,0,0.0,W0 vs registered
+round1 lobo_classical_sessions,thermal|M4,275,0,0,0.0,W0 vs registered
+round1 lobo_cnn_sessions,sound_cnn|M0,269,0,0,0.0,W0 vs registered
+round1 lobo_cnn_sessions,sound_cnn|M1,269,0,0,0.3354398310184479,W0 vs registered
+round1 lobo_cnn_sessions,sound_cnn|M2,269,0,0,0.0,W0 vs registered
+round1 lobo_cnn_sessions,sound_cnn|M3,269,0,0,6.258487701416016e-07,W0 vs registered
+round1 lobo_cnn_sessions,sound_cnn|M4,269,0,0,7.748603820800781e-07,W0 vs registered
+round1 lobo_cnn_sessions,sound_cnn|M5,269,0,0,8.344650268554688e-07,W0 vs registered
+round1 lobo_cnn_sessions,sound_cnn|M6,269,0,0,7.152557373046875e-07,W0 vs registered
+round1 lobo_baselines_sessions,phys_fdom|M0,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_fdom|M1,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_fdom|M2,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_fdom|M3,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_fdom|M4,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_pcm|M0,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_pcm|M1,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_pcm|M2,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_pcm|M3,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_pcm|M4,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_weight|M0,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_weight|M1,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_weight|M2,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_weight|M3,269,0,0,0.0,W0 vs registered
+round1 lobo_baselines_sessions,phys_weight|M4,269,0,0,0.0,W0 vs registered
+round1 within_batch,physics|M0,2690,0,0,0.0,W0 vs registered
+round1 within_batch,physics|M1,2690,0,0,0.0,W0 vs registered
+round1 within_batch,thermal|M0,2750,0,0,0.0,W0 vs registered
+round1 within_batch,thermal|M1,2750,0,0,0.0,W0 vs registered
+round1 within_batch,rgb|M0,3120,0,0,0.0,W0 vs registered
+round1 within_batch,rgb|M1,3120,0,0,0.0,W0 vs registered
+round1 knock CNN (knock probabilities),M0/cnn_common_lobo_Immature,5095,0,0,0.0,W0 vs registered
+round1 knock CNN (knock probabilities),M0/cnn_common_lobo_Mature,5626,0,0,0.0,W0 vs registered
+round1 knock CNN (knock probabilities),M0/cnn_common_lobo_Overmature,4988,0,0,0.0,W0 vs registered
+round1 knock CNN (knock probabilities),M1/cnn_common_lobo_Immature,5095,0,0,0.8923620581626892,W0 vs registered
+round1 knock CNN (knock probabilities),M1/cnn_common_lobo_Mature,5626,0,0,0.9639495611190796,W0 vs registered
+round1 knock CNN (knock probabilities),M1/cnn_common_lobo_Overmature,4988,0,0,0.8411272764205933,W0 vs registered
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_0,3582,0,0,0.9250179529190063,W0 vs registered
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_1,3162,0,0,0.9409175515174866,W0 vs registered
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_2,3162,0,0,0.8372979164123535,W0 vs registered
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_3,3095,0,0,0.9038887619972229,W0 vs registered
+round1 knock CNN (knock probabilities),M1_outer/cnn_common_outer_4,2708,0,0,0.897226870059967,W0 vs registered
+round1 knock CNN (knock probabilities),M2/cnn_common_lobo_Immature,5095,0,0,0.0,W0 vs registered
+round1 knock CNN (knock probabilities),M2/cnn_common_lobo_Mature,5626,0,0,0.0,W0 vs registered
+round1 knock CNN (knock probabilities),M2/cnn_common_lobo_Overmature,4988,0,0,0.0,W0 vs registered
+round2 cnn_sessions (AdaBN),bin|Immature|Mature,95,0,0,2.980232238769531e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),bin|Immature|Overmature,80,0,0,2.980232238769531e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),bin|Mature|Immature,94,0,0,7.599592208862305e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),bin|Mature|Overmature,80,0,0,4.470348358154297e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),bin|Overmature|Immature,94,0,0,2.980232238769531e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),bin|Overmature|Mature,95,0,0,3.5762786865234375e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),bin|lobo|Immature,94,0,0,7.748603820800781e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),bin|lobo|Mature,95,0,0,3.5762786865234375e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),bin|lobo|Overmature,80,0,0,4.172325134277344e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),tri|Immature|Mature,95,0,0,5.960464477539062e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),tri|Immature|Overmature,80,0,0,7.152557373046875e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),tri|Mature|Immature,94,0,0,5.364418029785156e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),tri|Mature|Overmature,80,0,0,3.5762786865234375e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),tri|Overmature|Immature,94,0,0,7.152557373046875e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),tri|Overmature|Mature,95,0,0,4.172325134277344e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),tri|lobo|Immature,94,0,0,7.450580596923828e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),tri|lobo|Mature,95,0,0,8.344650268554688e-07,W0 vs registered
+round2 cnn_sessions (AdaBN),tri|lobo|Overmature,80,0,0,6.556510925292969e-07,W0 vs registered
+round2 inner_classical,phys_pcm|Immature|Mature,95,0,0,0.0,W0 vs registered
+round2 inner_classical,phys_pcm|Immature|Overmature,80,0,0,0.0,W0 vs registered
+round2 inner_classical,phys_pcm|Mature|Immature,94,0,0,0.0,W0 vs registered
+round2 inner_classical,phys_pcm|Mature|Overmature,80,0,0,0.0,W0 vs registered
+round2 inner_classical,phys_pcm|Overmature|Immature,94,0,0,0.0,W0 vs registered
+round2 inner_classical,phys_pcm|Overmature|Mature,95,0,0,0.0,W0 vs registered
+round2 inner_classical,rgb|Immature|Mature,96,0,0,0.0,W0 vs registered
+round2 inner_classical,rgb|Immature|Overmature,81,0,0,0.0,W0 vs registered
+round2 inner_classical,rgb|Mature|Immature,135,0,0,0.0,W0 vs registered
+round2 inner_classical,rgb|Mature|Overmature,81,0,0,0.0,W0 vs registered
+round2 inner_classical,rgb|Overmature|Immature,135,0,0,0.0,W0 vs registered
+round2 inner_classical,rgb|Overmature|Mature,96,0,0,0.0,W0 vs registered
+round2 inner_classical,thermal|Immature|Mature,96,0,0,0.0,W0 vs registered
+round2 inner_classical,thermal|Immature|Overmature,81,0,0,0.0,W0 vs registered
+round2 inner_classical,thermal|Mature|Immature,98,0,0,0.0,W0 vs registered
+round2 inner_classical,thermal|Mature|Overmature,81,0,0,0.0,W0 vs registered
+round2 inner_classical,thermal|Overmature|Immature,98,0,0,0.0,W0 vs registered
+round2 inner_classical,thermal|Overmature|Mature,96,0,0,0.0,W0 vs registered
+round4 knock CNN (knock probabilities),baseline/paired_lobo_Immature,1474,0,0,0.5641546249389648,W0 vs registered
+round4 knock CNN (knock probabilities),baseline/paired_lobo_Mature,2392,0,0,0.23382052779197693,W0 vs registered
+round4 knock CNN (knock probabilities),baseline/paired_lobo_Overmature,998,0,0,0.40190982818603516,W0 vs registered
+round4 knock CNN (knock probabilities),baseline/paired_outer_0,1107,0,0,0.2582671642303467,W0 vs registered
+round4 knock CNN (knock probabilities),baseline/paired_outer_1,884,0,0,0.16349688172340393,W0 vs registered
+round4 knock CNN (knock probabilities),baseline/paired_outer_2,1048,0,0,0.1942426562309265,W0 vs registered
+round4 knock CNN (knock probabilities),baseline/paired_outer_3,1031,0,0,0.1953498125076294,W0 vs registered
+round4 knock CNN (knock probabilities),baseline/paired_outer_4,794,0,0,0.17890459299087524,W0 vs registered
+round4 knock CNN (knock probabilities),change/paired_lobo_Immature,1474,0,0,0.7898677587509155,W0 vs registered
+round4 knock CNN (knock probabilities),change/paired_lobo_Mature,2392,0,0,0.7111890316009521,W0 vs registered
+round4 knock CNN (knock probabilities),change/paired_lobo_Overmature,998,0,0,0.7188867330551147,W0 vs registered
+round4 knock CNN (knock probabilities),change/paired_outer_0,1107,0,0,0.7666284441947937,W0 vs registered
+round4 knock CNN (knock probabilities),change/paired_outer_1,884,0,0,0.6677238941192627,W0 vs registered
+round4 knock CNN (knock probabilities),change/paired_outer_2,1048,0,0,0.7344279289245605,W0 vs registered
+round4 knock CNN (knock probabilities),change/paired_outer_3,1031,0,0,0.7509703636169434,W0 vs registered
+round4 knock CNN (knock probabilities),change/paired_outer_4,794,0,0,0.8004661202430725,W0 vs registered
+round4 knock CNN (knock probabilities),concat/paired_lobo_Immature,1474,0,0,0.7994555830955505,W0 vs registered
+round4 knock CNN (knock probabilities),concat/paired_lobo_Mature,2392,0,0,0.5729839205741882,W0 vs registered
+round4 knock CNN (knock probabilities),concat/paired_lobo_Overmature,998,0,0,0.8014556169509888,W0 vs registered
+round4 knock CNN (knock probabilities),concat/paired_outer_0,1107,0,0,0.7403689622879028,W0 vs registered
+round4 knock CNN (knock probabilities),concat/paired_outer_1,884,0,0,0.6282030344009399,W0 vs registered
+round4 knock CNN (knock probabilities),concat/paired_outer_2,1048,0,0,0.610185980796814,W0 vs registered
+round4 knock CNN (knock probabilities),concat/paired_outer_3,1031,0,0,0.6501349210739136,W0 vs registered
+round4 knock CNN (knock probabilities),concat/paired_outer_4,794,0,0,0.8181853294372559,W0 vs registered
+round4 knock CNN (knock probabilities),current/paired_lobo_Immature,1474,0,0,0.9542213678359985,W0 vs registered
+round4 knock CNN (knock probabilities),current/paired_lobo_Mature,2392,0,0,0.7897387742996216,W0 vs registered
+round4 knock CNN (knock probabilities),current/paired_lobo_Overmature,998,0,0,0.8996124267578125,W0 vs registered
+round4 knock CNN (knock probabilities),current/paired_outer_0,1107,0,0,0.8756679892539978,W0 vs registered
+round4 knock CNN (knock probabilities),current/paired_outer_1,884,0,0,0.7124706506729126,W0 vs registered
+round4 knock CNN (knock probabilities),current/paired_outer_2,1048,0,0,0.8525194525718689,W0 vs registered
+round4 knock CNN (knock probabilities),current/paired_outer_3,1031,0,0,0.8921937942504883,W0 vs registered
+round4 knock CNN (knock probabilities),current/paired_outer_4,794,0,0,0.8380353450775146,W0 vs registered
+round4 knock CNN (knock probabilities),paired/paired_lobo_Immature,1474,0,0,0.8682147264480591,W0 vs registered
+round4 knock CNN (knock probabilities),paired/paired_lobo_Mature,2392,0,0,0.7091833353042603,W0 vs registered
+round4 knock CNN (knock probabilities),paired/paired_lobo_Overmature,998,0,0,0.8003422021865845,W0 vs registered
+round4 knock CNN (knock probabilities),paired/paired_outer_0,1107,0,0,0.7800789475440979,W0 vs registered
+round4 knock CNN (knock probabilities),paired/paired_outer_1,884,0,0,0.7723531723022461,W0 vs registered
+round4 knock CNN (knock probabilities),paired/paired_outer_2,1048,0,0,0.6397355794906616,W0 vs registered
+round4 knock CNN (knock probabilities),paired/paired_outer_3,1031,0,0,0.7849389910697937,W0 vs registered
+round4 knock CNN (knock probabilities),paired/paired_outer_4,794,0,0,0.709884762763977,W0 vs registered
+round4 knock CNN (knock probabilities),shuffle/paired_lobo_Immature,1474,0,0,0.8189009428024292,W0 vs registered
+round4 knock CNN (knock probabilities),shuffle/paired_lobo_Mature,2392,0,0,0.7205014228820801,W0 vs registered
+round4 knock CNN (knock probabilities),shuffle/paired_lobo_Overmature,998,0,0,0.8377078175544739,W0 vs registered
+round4 knock CNN (knock probabilities),shuffle/paired_outer_0,1107,0,0,0.6570222973823547,W0 vs registered
+round4 knock CNN (knock probabilities),shuffle/paired_outer_1,884,0,0,0.7360329627990723,W0 vs registered
+round4 knock CNN (knock probabilities),shuffle/paired_outer_2,1048,0,0,0.8107017278671265,W0 vs registered
+round4 knock CNN (knock probabilities),shuffle/paired_outer_3,1031,0,0,0.761012852191925,W0 vs registered
+round4 knock CNN (knock probabilities),shuffle/paired_outer_4,794,0,0,0.7301778793334961,W0 vs registered
+round4 classical,L1|lobo,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p0,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p1,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p2,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p3,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p4,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p5,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p6,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p7,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p8,105,0,0,0.0,W0 vs registered
+round4 classical,L1|p9,105,0,0,0.0,W0 vs registered
+round4 classical,L2|lobo,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p0,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p1,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p2,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p3,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p4,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p5,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p6,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p7,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p8,105,0,0,0.0,W0 vs registered
+round4 classical,L2|p9,105,0,0,0.0,W0 vs registered
+round4 classical,L3|lobo,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p0,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p1,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p2,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p3,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p4,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p5,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p6,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p7,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p8,105,0,0,0.0,W0 vs registered
+round4 classical,L3|p9,105,0,0,0.0,W0 vs registered
+round4 classical,L4|lobo,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p0,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p1,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p2,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p3,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p4,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p5,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p6,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p7,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p8,105,0,0,0.0,W0 vs registered
+round4 classical,L4|p9,105,0,0,0.0,W0 vs registered
+round4 classical,L5|lobo,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p0,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p1,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p2,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p3,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p4,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p5,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p6,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p7,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p8,105,0,0,0.0,W0 vs registered
+round4 classical,L5|p9,105,0,0,0.0,W0 vs registered
+round4 classical,T1|lobo,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p0,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p1,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p2,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p3,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p4,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p5,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p6,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p7,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p8,105,0,0,0.0,W0 vs registered
+round4 classical,T1|p9,105,0,0,0.0,W0 vs registered
+round5 probes,A1|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A1|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A1b|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A1b|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A1c|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A1c|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A1p|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A1p|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A1s|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A1s|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A1w|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A1w|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A2|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A2|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A3|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A3|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A4|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A4|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A5|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A5|p0,105,0,0,0.0,W0 vs registered
+round5 probes,A6|lobo,105,0,0,0.0,W0 vs registered
+round5 probes,A6|p0,105,0,0,0.0,W0 vs registered
+round5 probes,F3|lobo,104,0,0,0.0,W0 vs registered
+round5 probes,F3|p0,104,0,0,0.0,W0 vs registered
+round5 probes,V-ms-CLIP|lobo,151,0,0,0.0,W0 vs registered
+round5 probes,V-ms-CLIP|p0,151,0,0,0.0,W0 vs registered
+round5 probes,V-ms-DINO|lobo,151,0,0,0.0,W0 vs registered
+round5 probes,V-ms-DINO|p0,151,0,0,0.0,W0 vs registered
+round5 probes,V-ms-SIGLIP|lobo,151,0,0,0.0,W0 vs registered
+round5 probes,V-ms-SIGLIP|p0,151,0,0,0.0,W0 vs registered
+round5 probes,V-rgb-CLIP|lobo,148,0,0,0.0,W0 vs registered
+round5 probes,V-rgb-CLIP|p0,148,0,0,0.0,W0 vs registered
+round5 probes,V-rgb-DINO|lobo,148,0,0,0.0,W0 vs registered
+round5 probes,V-rgb-DINO|p0,148,0,0,0.0,W0 vs registered
+round5 probes,V-rgb-SIGLIP|lobo,148,0,0,0.0,W0 vs registered
+round5 probes,V-rgb-SIGLIP|p0,148,0,0,0.0,W0 vs registered
+round5 probes,V-thermal-CLIP|lobo,111,0,0,0.0,W0 vs registered
+round5 probes,V-thermal-CLIP|p0,111,0,0,0.0,W0 vs registered
+round5 probes,V-thermal-DINO|lobo,111,0,0,0.0,W0 vs registered
+round5 probes,V-thermal-DINO|p0,111,0,0,0.0,W0 vs registered
+round5 probes,V-thermal-SIGLIP|lobo,111,0,0,0.0,W0 vs registered
+round5 probes,V-thermal-SIGLIP|p0,111,0,0,0.0,W0 vs registered
+round5 probes,V-thermal_mm-DINO|lobo,111,0,0,0.0,W0 vs registered
+round5 probes,V-thermal_mm-DINO|p0,111,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A1|lobo|endpoint,105,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A1|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A1|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A1|p0|endpoint,105,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A1|p0|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A1|p0|intake_train,648,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A5|lobo|endpoint,105,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A5|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A5|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A5|p0|endpoint,105,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A5|p0|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,A5|p0|intake_train,648,0,0,0.0,W0 vs registered
+round6 probes with intake rows,F3|lobo|endpoint,104,0,0,0.0,W0 vs registered
+round6 probes with intake rows,F3|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,F3|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round6 probes with intake rows,F3|p0|endpoint,104,0,0,0.0,W0 vs registered
+round6 probes with intake rows,F3|p0|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,F3|p0|intake_train,648,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-ms-DINO|lobo|endpoint,151,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-ms-DINO|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-ms-DINO|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-ms-DINO|p0|endpoint,151,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-ms-DINO|p0|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-ms-DINO|p0|intake_train,648,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-rgb-DINO|lobo|endpoint,148,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-rgb-DINO|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-rgb-DINO|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-rgb-DINO|p0|endpoint,148,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-rgb-DINO|p0|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-rgb-DINO|p0|intake_train,648,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-thermal-DINO|lobo|endpoint,111,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-thermal-DINO|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-thermal-DINO|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-thermal-DINO|p0|endpoint,111,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-thermal-DINO|p0|intake_test,162,0,0,0.0,W0 vs registered
+round6 probes with intake rows,V-thermal-DINO|p0|intake_train,648,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7|lobo|endpoint,104,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7|p0|endpoint,104,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7|p0|intake_test,162,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7|p0|intake_train,648,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-A|lobo|endpoint,104,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-A|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-A|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-ce|lobo|endpoint,104,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-ce|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-ce|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-ce|p0|endpoint,104,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-ce|p0|intake_test,162,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-ce|p0|intake_train,648,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-nc|lobo|endpoint,104,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-nc|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-nc|lobo|intake_train,324,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-noRGB|lobo|endpoint,104,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-noRGB|lobo|intake_test,162,0,0,0.0,W0 vs registered
+round7 RtA scores and thresholds,R7-noRGB|lobo|intake_train,324,0,0,0.0,W0 vs registered

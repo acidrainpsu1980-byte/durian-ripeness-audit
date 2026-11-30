@@ -6,7 +6,7 @@ usage (repo root): python src/anchor_physics/round3.py [selftest|evaluate]
 import os, sys, json, re
 import numpy as np, pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, ".."))
-import evaluate as ev, round2 as r2
+import evaluate as ev, round2 as r2, anchor_window as aw
 V21 = os.environ.get("ROUND_V21", "results/v21"); R2 = os.environ.get("ROUND2_DIR", "results/round2"); R3 = os.environ.get("ROUND3_DIR", "results/round3")   # v2.0: path overrides
 PC = ev.PC; B = ev.BATCHES; CANDS = ["C2", "C4", "D1", "D2", "D3", "D4"]
 
@@ -47,26 +47,28 @@ def selftest():
 
 def evaluate():
     T = pd.read_csv("results/session_table.csv", low_memory=False); T = T[T.n_modalities == 4].sort_values("session_id").set_index("session_id")
-    A = pd.read_csv(f"{V21}/anchor_sessions.csv").set_index("session_id"); T["anchor"] = A.loc[T.index, "anchor"].astype(bool)
+    A = aw.read(f"{V21}/anchor_sessions.csv").set_index("session_id"); T["anchor"] = A.loc[T.index, "anchor"].astype(bool)
+    T["ep"] = A.loc[T.index, "endpoint"].astype(bool)          # revision 1 (RA1): endpoint = neither anchor nor uncertain (W0: == ~anchor)
     CN = pd.read_parquet(f"{R2}/cnn_sessions.parquet"); IC = pd.read_parquet(f"{R2}/inner_classical_sessions.parquet")
     OC = pd.concat([pd.read_parquet(f"{V21}/lobo_classical_sessions.parquet"), pd.read_parquet(f"{V21}/lobo_baselines_sessions.parquet")]); OC = OC[OC.variant == "M0"]
-    EPT = T[~T.anchor]
+    EPT = T[T.ep]
 
     def pi_o(batches):                                   # Overripe share among the training batches' endpoint sessions (training labels)
         e = EPT[EPT.Maturity_Stage.isin(batches)]; assert set(e.y.astype(int)) <= {1, 2}; return float((e.y.astype(int) == 2).mean())
 
     def preds(train, test, train_batches):
-        sid = T.index[T.Maturity_Stage == test]; anc = T.loc[sid, "anchor"].values
+        sid = T.index[T.Maturity_Stage == test]; anc = T.loc[sid, "anchor"].values; epm = T.loc[sid, "ep"].values
         tri = CN[(CN.base == "tri") & (CN.train == train) & (CN.test == test)].set_index("session_id").loc[sid, PC].values
         if train == "lobo": pcm = OC[OC.model == "phys_pcm"].set_index("session_id").loc[sid, PC].values
         else: pcm = IC[(IC.model == "phys_pcm") & (IC.train == train) & (IC.test == test)].set_index("session_id").loc[sid, PC].values
         q2 = r2.ro(tri); q4 = (r2.ro(tri) + r2.ro(pcm)) / 2
-        R, pri = rules(q2[~anc], q4[~anc], pi_o(train_batches), sid[~anc])
+        R, pri = rules(q2[epm], q4[epm], pi_o(train_batches), sid[epm])
         full = {}
-        for k, v in R.items(): p = np.zeros(len(sid), int); p[~anc] = v; full[k] = p
+        for k, v in R.items(): p = np.zeros(len(sid), int); p[epm] = v; full[k] = p
         # control: C2 and C4 equal the round-2 candidate predictions computed from the same inputs
         th = np.full_like(tri, 1 / 3); c = r2.candidates(tri, tri, th, th, pcm, anc)
-        assert (c["C2"] == full["C2"]).all() and (c["C4"] == full["C4"]).all()
+        m = anc | epm                                        # uncertain sessions (W1) are outside both rules
+        assert (c["C2"][m] == full["C2"][m]).all() and (c["C4"][m] == full["C4"][m]).all()
         return sid, full, pri
 
     outer = {k: pd.Series(-1, index=T.index) for k in CANDS}; priors = []
@@ -78,7 +80,7 @@ def evaluate():
     for b in B:
         src = [x for x in B if x != b]; ys, ps = [], {k: [] for k in CANDS}
         for tr, te in [(src[0], src[1]), (src[1], src[0])]:
-            sid, pr, pri = preds(tr, te, [tr]); ep = ~T.loc[sid, "anchor"].values; ys.append(T.loc[sid, "y"].values[ep].astype(int))
+            sid, pr, pri = preds(tr, te, [tr]); ep = T.loc[sid, "ep"].values; ys.append(T.loc[sid, "y"].values[ep].astype(int))
             priors.append(dict(held_out=b, split=f"inner {tr}>{te}", pi_o_source=pi_o([tr]), **pri))
             for k in CANDS:
                 ps[k].append(pr[k][ep]); inner_rows.append(dict(held_out=b, inner_train=tr, inner_test=te, candidate=k, **ev.endpoint_scores(ys[-1], pr[k][ep])))
@@ -91,7 +93,7 @@ def evaluate():
     pd.DataFrame(sel_rows).to_csv(f"{R3}/selection.csv", index=False); pd.DataFrame(inner_rows).to_csv(f"{R3}/inner_scores.csv", index=False)
     pd.DataFrame(priors).to_csv(f"{R3}/priors.csv", index=False)
 
-    ep = ~T.anchor.values; y = T.y.values.astype(int); fruit = T.fruit_id.values.astype(int); bat = T.Maturity_Stage.values
+    ep = T.ep.values; y = T.y.values.astype(int); fruit = T.fruit_id.values.astype(int); bat = T.Maturity_Stage.values
     L1 = pd.read_parquet(f"{V21}/lobo_cnn_sessions.parquet"); M0 = L1[L1.variant == "M0"].set_index("session_id").loc[T.index, PC].values
     cdr = r2.gate(M0, T.anchor.values)
     sel2 = pd.read_csv(f"{R2}/selection.csv").set_index("held_out").selected; p2 = pd.Series(-1, index=T.index)

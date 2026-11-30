@@ -1,0 +1,9 @@
+scope,batch,sessions,anchors_W0,intake_W1,uncertain_W1,endpoints_W0_complement,endpoints_W1,anchor_fruits_W0,intake_fruits_W1,anchor_captures_thermal_W0,anchor_captures_multispectral_W0,anchor_captures_rgb_W0,anchor_knock_recordings_W0,anchor_knocks_W0,anchor_captures_thermal_W1,anchor_captures_multispectral_W1,anchor_captures_rgb_W1,anchor_knock_recordings_W1,anchor_knocks_W1
+all 315 sessions,Immature,138,59,59,0,79,79,59,59,349,524,473,97,2680,349,524,473,97,2680
+all 315 sessions,Mature,96,54,54,0,42,42,54,54,335,386,329,69,1963,335,386,329,69,1963
+all 315 sessions,Overmature,81,49,36,13,32,32,49,36,292,322,293,95,2957,214,241,215,69,2139
+all 315 sessions,all,315,162,149,13,153,153,162,149,976,1232,1095,261,7600,898,1151,1017,235,6782
+268 evaluation sessions (four sensors),Immature,93,59,59,0,34,34,59,59,349,524,473,97,2680,349,524,473,97,2680
+268 evaluation sessions (four sensors),Mature,95,54,54,0,41,41,54,54,335,386,329,69,1963,335,386,329,69,1963
+268 evaluation sessions (four sensors),Overmature,80,49,36,13,31,31,49,36,292,322,293,95,2957,214,241,215,69,2139
+268 evaluation sessions (four sensors),all,268,162,149,13,106,106,162,149,976,1232,1095,261,7600,898,1151,1017,235,6782

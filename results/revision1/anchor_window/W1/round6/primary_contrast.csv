@@ -1,0 +1,2 @@
+d_f1_pp,ci_f1_lo_pp,ci_f1_hi_pp,p_perm,d_acc_pp,ci_acc_lo_pp,ci_acc_hi_pp,p_mcnemar_clustered,d_false_unripe_pp,ci_fu_lo_pp,ci_fu_hi_pp,sessions_changed,contrast,candidate,reference,p_holm,beneficial
+9.907088422591093,-0.6568270315456598,20.226340436029425,0.07614619269036549,8.653846153846153,-1.9230769230769231,18.446601941747574,0.1171850871981381,0.0,0.0,0.0,33,R6,R6,CDR_RO,0.07614619269036549,False

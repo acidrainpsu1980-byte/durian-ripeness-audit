@@ -1,0 +1,17 @@
+{
+ "description": "GPU determinism: the same fit run twice with CNN_DEVICE=cuda (deterministic cuDNN, TF32 off), host outputs ~/durian_rev1/anchor/test_det; recreated on the Mac from those outputs.",
+ "M1_lobo_Immature": {
+  "file_a": "test_det/m1_1/cnn_common_lobo_Immature.npy",
+  "file_b": "test_det/m1_2/cnn_common_lobo_Immature.npy",
+  "bit_identical": true,
+  "max_abs_diff": 0.0,
+  "n_rows_scored": 5095
+ },
+ "K4_paired_lobo_Overmature": {
+  "file_a": "test_det/k4_1/paired_lobo_Overmature.npy",
+  "file_b": "test_det/k4_2/paired_lobo_Overmature.npy",
+  "bit_identical": true,
+  "max_abs_diff": 0.0,
+  "n_rows_scored": 998
+ }
+}

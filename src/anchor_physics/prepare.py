@@ -5,6 +5,10 @@ usage (repo root, DURIAN_DATA_ROOT=<folder with dataset_clean_sound.zip>):
   python src/anchor_physics/prepare.py physics OUT      # OUT/physics_knocks.parquet, OUT/physics_recordings.parquet
 Anchor rule (plan §1): the earliest capture session of each fruit, if it lies within 4 days of the fruit's recorded harvest date.
 Labels are not read by the anchor rule (they are joined afterwards only to report the composition).
+Revision 1 (docs/ANALYSIS_PLAN_revision1.md, RA1): the registered implementation (W0, the default) applies only the upper bound
+(days_from_recorded_harvest <= 4). DURIAN_ANCHOR_WINDOW=W1 applies the intended window 0 <= days <= 4 and gives sessions captured
+before the logged harvest date the status `uncertain` (neither anchor nor endpoint): anchor_sessions.csv then carries a `status`
+column (intake | endpoint | uncertain) and OUT/uncertain_recordings.txt lists their knock recordings (see anchor_window.py).
 Physics features (plan §2), per knock from the same 150 ms window as the paper: dominant frequency (largest peak, 100-2000 Hz), first
 prominent peak (lowest peak with prominence >= 10 dB, 100-2000 Hz), spectral centroid, 20 dB decay time, 1/Q = half-power bandwidth /
 f_dom; per recording the median over knocks and the knock count; S = f_dom^2 * m^(2/3) with m = harvest weight (kg). End-of-storage
@@ -13,7 +17,8 @@ weight, weight loss and storage time are not read.
 import os, sys, zipfile
 import numpy as np, pandas as pd
 from scipy.signal import find_peaks
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "sound"))
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "sound")); sys.path.insert(0, HERE)
+import anchor_window as aw
 
 FMIN, FMAX, PROM_DB, NFFT = 100.0, 2000.0, 10.0, 8192
 
@@ -23,14 +28,18 @@ def anchors(out):
     S = pd.read_csv("audit/sessions.csv")[["session_id", "fruit_id", "date", "days_from_recorded_harvest", "in_evaluation_268"]]
     S["date"] = pd.to_datetime(S.date)
     first = S.groupby("fruit_id").date.transform("min")
-    S["anchor"] = (S.date == first) & (S.days_from_recorded_harvest <= 4)
+    W = aw.window(); S["anchor"], unc = aw.rule(S.date == first, S.days_from_recorded_harvest, W)
     # composition (labels joined only for reporting)
     lab = pd.read_csv("data/session_labels_common.csv").set_index("session_id").label_common
     S["label_common"] = S.session_id.map(lab)
+    if W == "W1": S["status"] = np.where(S.anchor, "intake", np.where(unc, "uncertain", "endpoint"))
     S.to_csv(f"{out}/anchor_sessions.csv", index=False)
     man = pd.read_csv("data/sound_recording_manifest.csv")
     files = sorted(man.file[man.session_id.isin(S.session_id[S.anchor])])
     open(f"{out}/anchor_recordings.txt", "w").write("\n".join(files) + "\n")
+    if W == "W1":
+        open(f"{out}/uncertain_recordings.txt", "w").write("\n".join(sorted(man.file[man.session_id.isin(S.session_id[unc])])) + "\n")
+        print("window W1: uncertain sessions", int(unc.sum()))
     E = S[S.in_evaluation_268.astype(bool)]
     print(pd.crosstab(E.anchor, E.label_common)); print("anchor recordings", len(files))
 

@@ -10,6 +10,7 @@
 #   ANCHOR=1     the seven sequential adaptation rounds (results/v21, round2-round7), the post hoc diagnostics of rounds 5-7 and the
 #                power/harvest scenarios (docs/protocol) (~32 min; ANCHOR_CNN=1 retrains the 17 round-1 knock CNNs, ~2.5 h)
 #   REV1_LABEL=1 revision-1 label-policy sensitivity analysis (RA3), results/revision1/label_policy (under 1 min; LP_REFIT=1 refits, ~30 min)
+#   REV1_ANCHOR=1 revision-1 anchor-window sensitivity analysis (RA1), results/revision1/anchor_window, from the shipped GPU-host fits (~50 min)
 set -euo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=${OMP_NUM_THREADS:-4}   # keep >= 4: with 1 thread three lbfgs logistic fits drift at the 1e-2 level
@@ -187,5 +188,13 @@ if [ "${REVISION1:-0}" = "1" ] || [ "${REV1_LABEL:-0}" = "1" ]; then
   # random-removal controls -> results_repro/revision1/label_policy (from the shipped predictions, under 1 min; LP_REFIT=1 refits the classical models, ~30 min)
   echo "[REV1_LABEL] label policy (revision 1, RA3) -> results_repro/revision1/label_policy"
   bash src/revision1/label_policy/run_label_policy.sh
+fi
+if [ "${REVISION1:-0}" = "1" ] || [ "${REV1_ANCHOR:-0}" = "1" ]; then
+  # Revision 1, RA1 (docs/ANALYSIS_PLAN_revision1.md): temporal window of the intake anchor (W0 registered, W1 strict 0..4 with the
+  # uncertain-date sessions isolated). Rounds 1-7 under both windows from the knock-CNN and embedding-probe fits made on the GPU host
+  # (results/revision1/anchor_window/host_fits, seed_fits; src/revision1/anchor_window/host_fit.sh); first checks that W0 with the
+  # shipped inputs reproduces results/v21, round2-round7, then regenerates every table and compares with the shipped ones (~50 min)
+  echo "[REV1_ANCHOR] anchor window (revision 1, RA1) -> results_repro/revision1/anchor_window"
+  bash src/revision1/anchor_window/run_anchor_window.sh results_repro/revision1/anchor_window results/revision1/anchor_window
 fi
 echo "done: all regenerated tables are identical to the shipped ones"

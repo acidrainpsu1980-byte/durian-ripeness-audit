@@ -15,7 +15,7 @@ import numpy as np, pandas as pd
 from sklearn.metrics import f1_score, accuracy_score, recall_score
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "nested_selection")); sys.path.insert(0, os.path.join(HERE, "..", "label_sensitivity"))
-import stats4
+import stats4, anchor_window as aw
 PC = ["p_Unripe", "p_Ripe", "p_Overripe"]; BATCHES = ["Immature", "Mature", "Overmature"]
 N_BOOT, N_PERM, SEED = 2000, 20000, 42
 PRIMARY = [("PA1", ("sound_cnn", "M1"), ("sound_cnn", "M0")), ("PA2", ("tsr_mean", "M1"), ("tsr_mean", "M0")),
@@ -114,8 +114,9 @@ def leakage_audit(out):
         _, cols, _ = bl.load(m); bad = [c for c in cols if forbidden.search(c)]; res[f"features_{m}"] = dict(n=len(cols), cols=cols, forbidden=bad); assert not bad
     _, cols, _ = lc.load("physics"); assert cols == ["f_dom", "f_first", "centroid", "decay20", "inv_q", "stiffness", "device_iphone"]
     S = pd.read_csv("audit/sessions.csv")[["session_id", "fruit_id", "date", "days_from_recorded_harvest"]]; S["date"] = pd.to_datetime(S.date)
-    a = (S.date == S.groupby("fruit_id").date.transform("min")) & (S.days_from_recorded_harvest <= 4)
     A = pd.read_csv(f"{out}/anchor_sessions.csv").set_index("session_id")
+    a = (S.date == S.groupby("fruit_id").date.transform("min")) & (S.days_from_recorded_harvest <= 4)
+    if aw.file_window(A) == "W1": a &= S.days_from_recorded_harvest >= 0          # revision 1 (RA1): strict window 0..4
     res["anchor_rule_rederived_label_free"] = bool((A.loc[S.session_id, "anchor"].values == a.values).all()); assert res["anchor_rule_rederived_label_free"]
     src = open("src/common_label/cnn_common.py").read(); blk = src[src.index('_norm = os.environ.get("CNN_NORM"'):src.index("dev_k = knock.device")]
     res["cnn_norm_block_uses_labels"] = bool(re.search(r"\byk\b|label|\.y\b", blk)); assert not res["cnn_norm_block_uses_labels"]
@@ -131,9 +132,10 @@ if __name__ == "__main__":
     OUT = sys.argv[1]
     T = pd.read_csv("results/session_table.csv", low_memory=False); T = T[T.n_modalities == 4].sort_values("session_id")
     sid = T.session_id.values; y = T.y.values.astype(int); fruit = T.fruit_id.values.astype(int); batch = T.Maturity_Stage.values
-    A = pd.read_csv(f"{OUT}/anchor_sessions.csv").set_index("session_id"); anchor = A.loc[sid, "anchor"].values.astype(bool)
-    assert len(sid) == 268 and anchor.sum() == 162 and (~anchor).sum() == 106
-    ep = ~anchor
+    A = aw.read(f"{OUT}/anchor_sessions.csv").set_index("session_id"); anchor = A.loc[sid, "anchor"].values
+    # revision 1 (RA1): endpoints are the sessions that are neither anchors nor uncertain (W0: no uncertain session, ep == ~anchor)
+    ep = A.loc[sid, "endpoint"].values; unc = A.loc[sid, "uncertain"].values
+    assert len(sid) == 268 and anchor.sum() + unc.sum() == 162 and ep.sum() == 106 and (aw.file_window(A) == "W1" or not unc.any())
     P = load_probs(OUT, sid); pr = predictions(P, anchor)
 
     # scores
@@ -143,10 +145,10 @@ if __name__ == "__main__":
         for b in BATCHES:
             k = ep & (batch == b); rows.append(dict(model=m, variant=v, scope="endpoint", batch=b, **endpoint_scores(y[k], p[k])))
         q = p.copy(); q[anchor] = 0
-        for scope, pp in [("all_model_scored", p), ("all_capture_day_anchors", q)]:
-            rows.append(dict(model=m, variant=v, scope=scope, batch="pooled", **all_scores(y, pp)))
+        for scope, pp in [("all_model_scored", p), ("all_capture_day_anchors", q)]:        # all-session scopes: sessions with a known status (W1: 255; W0: all 268)
+            rows.append(dict(model=m, variant=v, scope=scope, batch="pooled", **all_scores(y[~unc], pp[~unc])))
             for b in BATCHES:
-                k = batch == b; r = all_scores(y[k], pp[k]); r["majority_rate"] = float(np.bincount(y[k]).max() / k.sum())
+                k = ~unc & (batch == b); r = all_scores(y[k], pp[k]); r["majority_rate"] = float(np.bincount(y[k]).max() / k.sum())
                 rows.append(dict(model=m, variant=v, scope=scope, batch=b, **r))
     SC = pd.DataFrame(rows); SC.to_csv(f"{OUT}/scores.csv", index=False)
 

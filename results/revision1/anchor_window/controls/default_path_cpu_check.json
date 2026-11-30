@@ -1,0 +1,17 @@
+{
+ "description": "host CPU (CUDA_VISIBLE_DEVICES empty), default settings (CNN_DEVICE unset, CNN_SEED unset): original (kit_final/orig_src, = v2.3.2) vs patched cnn_common.py / paired_cnn.py; one fit each. Recreated on the Mac from the host outputs ~/durian_rev1/anchor/test_cpu (the JSON written on the host was lost).",
+ "cnn_common_bt_Immature2Mature": {
+  "file_a": "test_cpu/cc_orig/cnn_common_bt_Immature2Mature.npy",
+  "file_b": "test_cpu/cc_patched/cnn_common_bt_Immature2Mature.npy",
+  "bit_identical": true,
+  "max_abs_diff": 0.0,
+  "n_rows_scored": 5626
+ },
+ "paired_cnn_paired_lobo_Mature": {
+  "file_a": "test_cpu/k4_orig/paired_lobo_Mature.npy",
+  "file_b": "test_cpu/k4_patched/paired_lobo_Mature.npy",
+  "bit_identical": true,
+  "max_abs_diff": 0.0,
+  "n_rows_scored": 2392
+ }
+}

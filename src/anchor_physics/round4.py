@@ -10,7 +10,7 @@ import numpy as np, pandas as pd
 from sklearn.model_selection import GroupKFold, GridSearchCV
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "label_sensitivity")); sys.path.insert(0, os.path.join(HERE, "..", "nested_selection"))
-import lobo_classical as lc, evaluate as ev
+import lobo_classical as lc, evaluate as ev, anchor_window as aw
 V21 = os.environ.get("ROUND_V21", "results/v21"); R4 = os.environ.get("ROUND4_DIR", "results/round4"); lc.OUT = V21
 PC = ev.PC; B = ev.BATCHES; KS = {"K1": "current", "K2": "baseline", "K3": "concat", "K4": "paired", "K5": "change", "K6": "shuffle"}
 PHYS = ["f_dom", "f_first", "centroid", "decay20", "inv_q", "stiffness"]; MFCC = [f"mfcc{i:02d}_mean__mean" for i in range(1, 14)]
@@ -31,6 +31,9 @@ def recordings():
     F = PHYS + MFCC; base = d[d.intake].groupby("fruit_id")[F].mean()
     for c in F: d[c + "_0"] = d.fruit_id.map(base[c])
     d["has_base"] = d.fruit_id.isin(base.index)
+    # revision 1 (RA1): a fruit with an uncertain-date session has no intake session, hence no baseline, so the sets `~intake & has_base`
+    # used in rounds 4-7 contain no uncertain session (W0: no session is uncertain)
+    assert not (d.session_id.isin(set(aw.read(f"{V21}/anchor_sessions.csv").query("uncertain").session_id)) & d.has_base).any()
     A2 = A[A.anchor].copy(); A2["date"] = pd.to_datetime(A2.date); intake_date = A2.groupby("fruit_id").date.min()   # T1 only
     d["elapsed_days"] = (pd.to_datetime(d.session_id.str.split("_").str[1]) - d.fruit_id.map(intake_date)).dt.days.astype(float)
     d["d_log_fdom"] = np.log(d.f_dom / d.f_dom_0); d["d_log_ffirst"] = np.log(d.f_first / d.f_first_0)
@@ -83,8 +86,8 @@ def knock_sessions(npy_paths):
 def evaluate():
     d, F = recordings()
     T = pd.read_csv("results/session_table.csv", low_memory=False); T = T[T.n_modalities == 4].set_index("session_id")
-    A = pd.read_csv(f"{V21}/anchor_sessions.csv").set_index("session_id")
-    pop = sorted(set(d.session_id[~d.intake & d.has_base]) & set(T.index[~A.loc[T.index, "anchor"].astype(bool)]))
+    A = aw.read(f"{V21}/anchor_sessions.csv").set_index("session_id")
+    pop = sorted(set(d.session_id[~d.intake & d.has_base]) & set(T.index[A.loc[T.index, "endpoint"].astype(bool)]))
     assert len(pop) == 104, len(pop)
     y = T.loc[pop, "y"].values.astype(int); assert set(y) <= {1, 2}
     fruit = T.loc[pop, "fruit_id"].values.astype(int); bat = T.loc[pop, "Maturity_Stage"].values; fold = T.loc[pop, "fold_fruit"].values.astype(int)

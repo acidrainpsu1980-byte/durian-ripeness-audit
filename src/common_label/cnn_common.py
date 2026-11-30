@@ -19,7 +19,14 @@ Writes handoff/cnn_pair_<a><b>.npy  (n_knocks x 3, NaN outside folds a, b).
 import os, sys, json, time, itertools
 import numpy as np, pandas as pd, torch, torch.nn as nn, torch.nn.functional as F
 torch.set_num_threads(int(os.environ.get("CNN_THREADS", "6")))
+# revision 1: CNN_DEVICE=cuda trains on the GPU with deterministic cuDNN (as nested_selection/cnn_part.py). Default cpu: every
+# .to(DEV)/.cpu() below is then a no-op and the fit is the shipped CPU fit (same operations, same RNG stream).
+DEV = torch.device(os.environ.get("CNN_DEVICE", "cpu"))
+if DEV.type == "cuda":                       # deterministic cuDNN and full float32 (TF32 off), so that a CPU re-application agrees to ~1e-5
+    torch.backends.cudnn.benchmark = False; torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.allow_tf32 = False; torch.backends.cuda.matmul.allow_tf32 = False
 EPOCHS = 20
+SEED = int(os.environ.get("CNN_SEED", "42"))      # revision 1: seed replicates of the refit-variability control; default 42 = shipped
 MELS = np.load("handoff/mels.npy")
 knock = pd.read_parquet("features_sound_knocks.parquet")
 rec2 = pd.read_parquet("handoff/rec2_meta.parquet")
@@ -50,28 +57,28 @@ def augment(xb):
 
 
 def run_fit(tr, te):
-    torch.manual_seed(42); np.random.seed(42)
+    torch.manual_seed(SEED); np.random.seed(SEED)
     mu, sd = MELS[tr].mean(), MELS[tr].std()
-    Xtr = torch.tensor((MELS[tr] - mu) / sd).unsqueeze(1); ytr = torch.tensor(yk[tr])
-    Xte = torch.tensor((MELS[te] - mu) / sd).unsqueeze(1)
+    Xtr = torch.tensor((MELS[tr] - mu) / sd).unsqueeze(1).to(DEV); ytr = torch.tensor(yk[tr]).to(DEV)
+    Xte = torch.tensor((MELS[te] - mu) / sd).unsqueeze(1).to(DEV)
     K = 2 if BINARY else 3                                  # round 2 (docs/ANALYSIS_PLAN_round2.md, C3): Ripe-vs-Overripe network
-    if BINARY: ytr = torch.tensor(yk[tr] - 1)
-    cw = torch.tensor(len(ytr) / (K * np.bincount(yk[tr] - (1 if BINARY else 0), minlength=K)), dtype=torch.float32)
-    net = Net(K); opt = torch.optim.AdamW(net.parameters(), lr=2e-3, weight_decay=1e-3)
+    if BINARY: ytr = torch.tensor(yk[tr] - 1).to(DEV)
+    cw = torch.tensor(len(ytr) / (K * np.bincount(yk[tr] - (1 if BINARY else 0), minlength=K)), dtype=torch.float32).to(DEV)
+    net = Net(K).to(DEV); opt = torch.optim.AdamW(net.parameters(), lr=2e-3, weight_decay=1e-3)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=3e-3, total_steps=EPOCHS * ((len(tr) + 127) // 128))
     for ep in range(EPOCHS):
         net.train(); perm = torch.randperm(len(tr))
         for i in range(0, len(tr), 128):
-            idx = perm[i:i+128]
+            idx = perm[i:i+128].to(DEV)
             loss = F.cross_entropy(net(augment(Xtr[idx])), ytr[idx], weight=cw, label_smoothing=0.05)
             opt.zero_grad(); loss.backward(); opt.step(); sched.step()
     net.eval(); P = []
     with torch.no_grad():
-        for i in range(0, len(te), 512): P.append(F.softmax(net(Xte[i:i+512]), 1).numpy())
+        for i in range(0, len(te), 512): P.append(F.softmax(net(Xte[i:i+512]), 1).cpu().numpy())
     if os.environ.get("CNN_SAVE_WEIGHTS"):            # v1.8: optional export of the fitted network (does not touch the RNG)
         _d = os.environ["CNN_SAVE_WEIGHTS"]; os.makedirs(_d, exist_ok=True)
         torch.save({"state_dict": {k: v.detach().cpu() for k, v in net.state_dict().items()}, "mel_mean": float(mu), "mel_std": float(sd),
-                    "epochs": EPOCHS, "seed": 42, "job": JOB, "classes": ["Ripe", "Overripe"] if BINARY else ["Unripe", "Ripe", "Overripe"]}, f"{_d}/{JOB}.pt")
+                    "epochs": EPOCHS, "seed": SEED, "job": JOB, "classes": ["Ripe", "Overripe"] if BINARY else ["Unripe", "Ripe", "Overripe"]}, f"{_d}/{JOB}.pt")
     P = np.concatenate(P)
     return np.concatenate([np.zeros((len(P), 1), P.dtype), P], 1) if BINARY else P
 

@@ -34,6 +34,11 @@ EXCL = set(open("handoff/exclude_recordings.txt").read().split())
 keep = ~knock.file.isin(EXCL).values; batch_k = knock.Maturity_Stage.values
 anchor_files = set(open(f"{OUT}/anchor_recordings.txt").read().split())
 anc = keep & knock.file.isin(anchor_files).values
+# revision 1 (RA1): knocks of uncertain-date sessions (OUT/uncertain_recordings.txt, written under DURIAN_ANCHOR_WINDOW=W1 only);
+# they are never anchor knocks and are excluded from endpoint-knock sets (round2_cnn.py). Without the file: none (shipped behaviour).
+_uf = f"{OUT}/uncertain_recordings.txt"
+unc = knock.file.isin(set(open(_uf).read().split()) if os.path.exists(_uf) else set()).values
+assert not (anc & unc).any()
 _fy = pd.read_csv("handoff/file_label_common.csv").set_index("file").iloc[:, 0]; _new = knock.file.map(_fy)
 yk = np.where(_new.notna(), _new.fillna(-1).values, knock.y.values).astype(int)          # as in cnn_common.py
 

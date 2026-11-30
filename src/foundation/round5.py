@@ -42,8 +42,8 @@ def _load(prefix, feat):
 def context():
     d, _ = r4.recordings()
     T = pd.read_csv("results/session_table.csv", low_memory=False); T = T[T.n_modalities == 4].set_index("session_id")
-    A = pd.read_csv(f"{V21}/anchor_sessions.csv").set_index("session_id")
-    pop = sorted(set(d.session_id[~d.intake & d.has_base]) & set(T.index[~A.loc[T.index, "anchor"].astype(bool)]))
+    A = r4.aw.read(f"{V21}/anchor_sessions.csv").set_index("session_id")     # revision 1 (RA1): adds bool columns uncertain, endpoint
+    pop = sorted(set(d.session_id[~d.intake & d.has_base]) & set(T.index[A.loc[T.index, "endpoint"].astype(bool)]))
     assert len(pop) == 104, len(pop)
     lab = pd.read_csv("data/session_labels_common.csv").set_index("session_id").label_common
     cf = pd.read_csv("data/durian_mm_capture_folds.csv"); fb = cf.groupby("fruit_id").Maturity_Stage.first(); ff = cf.groupby("fruit_id").fold_fruit.first()

@@ -9,7 +9,7 @@ import os, sys, json, re
 import numpy as np, pandas as pd
 from sklearn.model_selection import GroupKFold, GridSearchCV
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, ".."))
-import lobo_classical as lc, baselines as bl, evaluate as ev
+import lobo_classical as lc, baselines as bl, evaluate as ev, anchor_window as aw
 V21 = os.environ.get("ROUND_V21", "results/v21"); R2 = os.environ.get("ROUND2_DIR", "results/round2"); lc.OUT = V21   # v2.0: path overrides for run_all.sh
 PC = ev.PC; B = ev.BATCHES; CANDS = ["C1", "C2", "C3", "C4", "C5"]
 
@@ -52,8 +52,9 @@ def candidates(cnn_tri, cnn_bin, thermal, rgb, pcm, anchor):
 
 def evaluate():
     T = pd.read_csv("results/session_table.csv", low_memory=False); T = T[T.n_modalities == 4].sort_values("session_id").set_index("session_id")
-    A = pd.read_csv(f"{V21}/anchor_sessions.csv").set_index("session_id")
-    T["anchor"] = A.loc[T.index, "anchor"].astype(bool); assert T.anchor.sum() == 162
+    A = aw.read(f"{V21}/anchor_sessions.csv").set_index("session_id")
+    T["anchor"] = A.loc[T.index, "anchor"].astype(bool); T["ep"] = A.loc[T.index, "endpoint"].astype(bool)   # revision 1 (RA1): ep excludes uncertain sessions
+    assert T.anchor.sum() + A.loc[T.index, "uncertain"].sum() == 162 and T.ep.sum() == 106
     CN = pd.read_parquet(f"{R2}/cnn_sessions.parquet"); IC = pd.read_parquet(f"{R2}/inner_classical_sessions.parquet")
     OC = pd.concat([pd.read_parquet(f"{V21}/lobo_classical_sessions.parquet"), pd.read_parquet(f"{V21}/lobo_baselines_sessions.parquet")])
     OC = OC[OC.variant == "M0"]
@@ -77,7 +78,7 @@ def evaluate():
     for b in B:
         src = [x for x in B if x != b]; ys, ps = [], {k: [] for k in CANDS}
         for tr, te in [(src[0], src[1]), (src[1], src[0])]:
-            sid, pr = probs(tr, te); ep = ~T.loc[sid, "anchor"].values; ys.append(T.loc[sid, "y"].values[ep].astype(int))
+            sid, pr = probs(tr, te); ep = T.loc[sid, "ep"].values; ys.append(T.loc[sid, "y"].values[ep].astype(int))
             for k in CANDS: ps[k].append(pr[k][ep])
             for k in CANDS:
                 inner_rows.append(dict(held_out=b, inner_train=tr, inner_test=te, candidate=k, **ev.endpoint_scores(ys[-1], pr[k][ep])))
@@ -93,7 +94,7 @@ def evaluate():
     L1 = pd.read_parquet(f"{V21}/lobo_cnn_sessions.parquet"); M0 = L1[L1.variant == "M0"].set_index("session_id").loc[T.index, PC].values
     cdr = gate(M0, T.anchor.values)
     S1 = pd.read_csv(f"{V21}/scores.csv"); r1 = S1[(S1.model == "sound_cnn") & (S1.variant == "CDR_RO") & (S1.scope == "endpoint") & (S1.batch == "pooled")].macro_f1_RO.iloc[0]
-    ep = ~T.anchor.values; y = T.y.values.astype(int); fruit = T.fruit_id.values.astype(int); bat = T.Maturity_Stage.values
+    ep = T.ep.values; y = T.y.values.astype(int); fruit = T.fruit_id.values.astype(int); bat = T.Maturity_Stage.values
     assert abs(ev.endpoint_scores(y[ep], cdr[ep])["macro_f1_RO"] - r1) < 1e-12                     # control: CDR-RO reproduced
     L5 = L1[L1.variant == "M5"].set_index("session_id").loc[T.index, PC].values
     assert (outer["C1"].values == L5.argmax(1)).all()                                               # control: C1 outer = M5
@@ -105,7 +106,8 @@ def evaluate():
         rows.append(dict(rule=name, batch="pooled", **ev.endpoint_scores(y[ep], p[ep])))
         for b in B:
             k = ep & (bat == b); rows.append(dict(rule=name, batch=b, **ev.endpoint_scores(y[k], p[k])))
-        rows.append(dict(rule=name, batch="all_268", **ev.all_scores(y, p)))
+        kn = T.anchor.values | ep                             # sessions with a known status (W1: the 13 uncertain-date sessions are left out; W0: all 268)
+        rows.append(dict(rule=name, batch="all_268", **ev.all_scores(y[kn], p[kn])))
     pd.DataFrame(rows).to_csv(f"{R2}/scores.csv", index=False)
 
     prim = []

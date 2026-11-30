@@ -1,0 +1,17 @@
+population,window,batch,sessions,fruits,unripe,ripe,overripe,identical_session_set_W0_W1,uncertain_sessions_inside
+106,W0,Immature,34,34,0,23,11,True,0
+106,W0,Mature,41,41,0,21,20,True,0
+106,W0,Overmature,31,30,0,13,18,True,0
+106,W0,all,106,105,0,57,49,True,0
+106,W1,Immature,34,34,0,23,11,True,0
+106,W1,Mature,41,41,0,21,20,True,0
+106,W1,Overmature,31,30,0,13,18,True,0
+106,W1,all,106,105,0,57,49,True,0
+104,W0,Immature,34,34,0,23,11,True,0
+104,W0,Mature,41,41,0,21,20,True,0
+104,W0,Overmature,29,28,0,12,17,True,0
+104,W0,all,104,103,0,56,48,True,0
+104,W1,Immature,34,34,0,23,11,True,0
+104,W1,Mature,41,41,0,21,20,True,0
+104,W1,Overmature,29,28,0,12,17,True,0
+104,W1,all,104,103,0,56,48,True,0

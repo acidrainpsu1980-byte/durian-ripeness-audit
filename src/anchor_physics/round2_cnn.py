@@ -13,6 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 REPO = os.path.abspath(sys.argv[1]); os.environ.setdefault("ANCHOR_OUT", f"{REPO}/results/v21")
 import cnn_adapt as ca                                  # Net, adabn, to_sessions, knock table, keep and anchor masks
 R2 = f"{REPO}/results/round2"; B = ca.BATCHES
+R2_OUT = os.path.abspath(os.environ.get("ROUND2_DIR", R2))     # revision 1: output override (the networks are read from R2)
 
 
 def load(path):
@@ -35,7 +36,7 @@ for base in ["tri", "bin"]:
                 ref = ca.anc & (ca.batch_k == test)
             else:
                 path = f"{R2}/cnn/bin_lobo_weights/cnn_common_lobo_{test}.pt" if train == "lobo" else f"{R2}/cnn/bin_bt_weights/cnn_common_bt_{train}2{test}.pt"
-                ref = ca.keep & ~ca.anc & (ca.batch_k == test)
+                ref = ca.keep & ~ca.anc & ~ca.unc & (ca.batch_k == test)     # revision 1 (RA1): uncertain-date knocks are not endpoint knocks
             net, mu, sd, nc = load(path); assert nc == (3 if base == "tri" else 2)
             te = np.flatnonzero(ca.batch_k == test); ref = np.flatnonzero(ref)
             P = np.full((len(ca.knock), 3), np.nan, np.float32); P[te] = predict(ca.adabn(net, ref, mu, sd), te, mu, sd, nc)
@@ -46,4 +47,4 @@ S = pd.concat(rows, ignore_index=True)
 M5 = pd.read_parquet(f"{ca.OUT}/lobo_cnn_sessions.parquet"); M5 = M5[M5.variant == "M5"].set_index("session_id")[ca.PC]
 t = S[(S.base == "tri") & (S.train == "lobo")].set_index("session_id")[ca.PC]
 d = float(np.abs(t.values - M5.loc[t.index].values).max()); print("control C1 outer vs round-1 M5 max|diff|", d); assert d < 1e-6
-S.to_parquet(f"{R2}/cnn_sessions.parquet", index=False)
+os.makedirs(R2_OUT, exist_ok=True); S.to_parquet(f"{R2_OUT}/cnn_sessions.parquet", index=False)

@@ -1,0 +1,14 @@
+session_id,fruit_id,batch,date,days_from_recorded_harvest,in_evaluation_268,label_common,status,anchor_W0,anchor_W1,n_sessions_of_fruit,first_session_of_fruit,label_basis,Actual_Ripening_Status,Actual_Ripening_Days,Actual_Days_Capsule_Splitting,n_thermal,n_multispectral,n_sound,n_rgb,sound_session_evidence,verified_knock_recordings,verified_knocks
+148_2025-09-24,148,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Unripe,,,6,6,2,6,verified_same_day,2,66
+149_2025-09-24,149,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Unripe,,,6,6,2,6,verified_same_day,2,66
+150_2025-09-24,150,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Unripe,,,6,6,2,6,verified_same_day,2,72
+152_2025-09-24,152,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Unripe,,,6,6,2,6,verified_same_day,2,66
+155_2025-09-24,155,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Ripe,0.0,,6,6,2,6,verified_same_day,2,61
+169_2025-09-24,169,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Unripe,,,6,6,2,6,verified_same_day,2,54
+170_2025-09-24,170,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Unripe,,,6,6,2,6,verified_same_day,2,60
+171_2025-09-24,171,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Unripe,,,6,7,2,6,verified_same_day,2,60
+173_2025-09-24,173,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Unripe,,,6,7,2,6,verified_same_day,2,60
+175_2025-09-24,175,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Unripe,,,6,6,2,6,verified_same_day,2,60
+177_2025-09-24,177,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Ripe,0.0,,6,6,2,6,verified_same_day,2,66
+178_2025-09-24,178,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Ripe,0.0,,6,7,2,6,verified_same_day,2,66
+183_2025-09-24,183,Overmature,2025-09-24,-5,True,Unripe,uncertain,True,False,1,True,unanimous file-name label across sensors,Overripe,,10.0,6,6,2,6,verified_same_day,2,61

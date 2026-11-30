@@ -1,0 +1,66 @@
+{
+ "rule": "'Unchanged' is written only if no registered decision changes and every primary contrast moves by less than 1 pp (W1 against W0, same code, same platform, same run)",
+ "registered_decisions_changed_W1_vs_W0": 0,
+ "registered_decisions_changed_W1_vs_registered": 0,
+ "max_abs_move_of_a_primary_contrast_W1_vs_W0_pp": 3.5714951906155923,
+ "primary_contrasts_moving_1pp_or_more": [
+  {
+   "round": 1,
+   "contrast": "PA1",
+   "d_f1_pp_registered": -2.784,
+   "d_f1_pp_W0": -11.725,
+   "d_f1_pp_W1": -10.402,
+   "delta_W1_minus_W0_pp": 1.323
+  },
+  {
+   "round": 1,
+   "contrast": "PC1",
+   "d_f1_pp_registered": -4.184,
+   "d_f1_pp_W0": -4.184,
+   "d_f1_pp_W1": -2.184,
+   "delta_W1_minus_W0_pp": 2.0
+  },
+  {
+   "round": 4,
+   "contrast": "P1",
+   "d_f1_pp_registered": -1.963,
+   "d_f1_pp_W0": -11.486,
+   "d_f1_pp_W1": -7.915,
+   "delta_W1_minus_W0_pp": 3.571
+  },
+  {
+   "round": 4,
+   "contrast": "P2",
+   "d_f1_pp_registered": -11.282,
+   "d_f1_pp_W0": -8.376,
+   "d_f1_pp_W1": -9.422,
+   "delta_W1_minus_W0_pp": -1.046
+  }
+ ],
+ "wording_conditions_changed_W1_vs_W0": [],
+ "unchanged_may_be_written": false,
+ "endpoint_populations_identical": true,
+ "uncertain_sessions": 13,
+ "anchors_W0_all_sessions": 162,
+ "intake_W1_all_sessions": 149,
+ "scripts_reading_the_anchor_table": [
+  "src/anchor_physics/anchor_sens.py",
+  "src/anchor_physics/anchor_window.py",
+  "src/anchor_physics/baselines.py",
+  "src/anchor_physics/cnn_adapt.py",
+  "src/anchor_physics/evaluate.py",
+  "src/anchor_physics/lobo_classical.py",
+  "src/anchor_physics/paired_cnn.py",
+  "src/anchor_physics/prepare.py",
+  "src/anchor_physics/round2.py",
+  "src/anchor_physics/round3.py",
+  "src/anchor_physics/round4.py",
+  "src/anchor_physics/within_batch.py",
+  "src/common_label/cnn_common.py",
+  "src/foundation/beats_ft.py",
+  "src/foundation/round5.py"
+ ],
+ "a1ft_index_sets_identical_W0_W1": true,
+ "arms_expected_identical_and_found_identical": 23,
+ "arm_families_traced": 46
+}
