@@ -1,0 +1,13 @@
+variant,held_out,shift_logit,n_intake_test,n_intake_train
+none,Immature,-1.0113889859414722,59,103
+none,Mature,1.0853205631803338,54,108
+none,Overmature,-0.7358724001647845,49,113
+excl_disputed,Immature,-1.8214033725348628,59,103
+excl_disputed,Mature,1.2175474070749166,54,108
+excl_disputed,Overmature,-0.8018518017890912,49,113
+excl_loginc,Immature,-1.3330528652918483,59,103
+excl_loginc,Mature,1.214617552436235,54,108
+excl_loginc,Overmature,-0.34918273144467715,49,113
+excl_harvest,Immature,-1.3330528652918483,59,103
+excl_harvest,Mature,1.214617552436235,54,108
+excl_harvest,Overmature,-0.34918273144467715,49,113

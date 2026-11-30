@@ -1,0 +1,28 @@
+{
+ "default_seed_fits_compared_with_first_run": 15,
+ "default_seed_max_abs_diff": 0.0,
+ "default_seed_files": [
+  "ctrl_excl_loginc_d07/cnn_p0_outer_4.npy",
+  "excl_disputed/cnn_lobo_Immature.npy",
+  "excl_disputed/cnn_lobo_Mature.npy",
+  "excl_disputed/cnn_lobo_Overmature.npy",
+  "excl_harvest/cnn_lobo_Immature.npy",
+  "excl_harvest/cnn_lobo_Mature.npy",
+  "excl_harvest/cnn_lobo_Overmature.npy",
+  "excl_harvest/cnn_p3_outer_2.npy",
+  "excl_loginc/cnn_lobo_Immature.npy",
+  "excl_loginc/cnn_lobo_Mature.npy",
+  "excl_loginc/cnn_lobo_Overmature.npy",
+  "none/cnn_lobo_Immature.npy",
+  "none/cnn_lobo_Mature.npy",
+  "none/cnn_lobo_Overmature.npy",
+  "none/cnn_p0_outer_0.npy"
+ ],
+ "explicit_seed42_fits_compared": 3,
+ "explicit_seed42_max_abs_diff": 0.0,
+ "seed1_vs_seed42_none_lobo_Immature_max_abs_diff": 0.9075241088867188,
+ "seed_rows": 10760,
+ "seed_groups": 20,
+ "cnn_label_md5": "7d76d22dba53b025202b8ed3b2d9fba6",
+ "cnn_label_v1_md5": "588b4812d413478b57a358c378b45476"
+}

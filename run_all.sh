@@ -9,6 +9,7 @@
 #   LABELSENS=1  label-policy sensitivity with retraining, results/v20 (Table 11 right-hand columns, S23; LABELSENS_REFIT=1 refits)
 #   ANCHOR=1     the seven sequential adaptation rounds (results/v21, round2-round7), the post hoc diagnostics of rounds 5-7 and the
 #                power/harvest scenarios (docs/protocol) (~32 min; ANCHOR_CNN=1 retrains the 17 round-1 knock CNNs, ~2.5 h)
+#   REV1_LABEL=1 revision-1 label-policy sensitivity analysis (RA3), results/revision1/label_policy (under 1 min; LP_REFIT=1 refits, ~30 min)
 set -euo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=${OMP_NUM_THREADS:-4}   # keep >= 4: with 1 thread three lbfgs logistic fits drift at the 1e-2 level
@@ -162,6 +163,12 @@ if [ "${ANCHOR:-0}" = "1" ]; then
   PROTOCOL_OUT=results_repro/protocol python src/protocol/harvest_scenarios.py > /dev/null
   $CMP docs/protocol results_repro/protocol power_analysis.csv power_halfwidth_scaling.csv harvest_variance_scenarios.csv
 fi
+if [ "${REVISION1:-0}" = "1" ] || [ "${REV1_ORACLE:-0}" = "1" ]; then
+  # revision 1, RA2 (docs/ANALYSIS_PLAN_revision1.md; results/revision1/oracle_threshold): empirical optimal batch-specific
+  # thresholds (batchwise and joint), bootstrap with re-optimization (~3 min); compares with the shipped tables
+  echo "[revision 1, RA2] empirical optimal thresholds -> results_repro/revision1/oracle_threshold"
+  bash src/revision1/run_oracle.sh results_repro/revision1/oracle_threshold
+fi
 if [ "${REVISION1:-0}" = "1" ] || [ "${REV1_POWER:-0}" = "1" ]; then
   # revision 1, RA4 (docs/ANALYSIS_PLAN_revision1.md; results/revision1/power): no machine-specific path in src/, run_all.sh, Makefile
   # (the scan fails on one); the planning script runs with every read outside the repository refused and regenerates the shipped
@@ -174,5 +181,11 @@ if [ "${REVISION1:-0}" = "1" ] || [ "${REV1_POWER:-0}" = "1" ]; then
   REV1_POWER_OUT=$OP python src/revision1/power_figure.py > /dev/null
   $CMP results/revision1/power $OP contrast_check.csv halfwidth_scaling.csv scaling_constants.csv simulation_candidates.csv \
        power_simulation.csv power_simulation_replicates.parquet planning_numbers.csv power_at_tabulated_sizes.csv shipped_vs_new_simulation.csv
+fi
+if [ "${REVISION1:-0}" = "1" ] || [ "${REV1_LABEL:-0}" = "1" ]; then
+  # Revision 1, RA3 (docs/ANALYSIS_PLAN_revision1.md): label policy across the ten partitions, the batch-held-out arms and the matched
+  # random-removal controls -> results_repro/revision1/label_policy (from the shipped predictions, under 1 min; LP_REFIT=1 refits the classical models, ~30 min)
+  echo "[REV1_LABEL] label policy (revision 1, RA3) -> results_repro/revision1/label_policy"
+  bash src/revision1/label_policy/run_label_policy.sh
 fi
 echo "done: all regenerated tables are identical to the shipped ones"
