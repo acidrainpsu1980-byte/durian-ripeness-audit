@@ -162,4 +162,17 @@ if [ "${ANCHOR:-0}" = "1" ]; then
   PROTOCOL_OUT=results_repro/protocol python src/protocol/harvest_scenarios.py > /dev/null
   $CMP docs/protocol results_repro/protocol power_analysis.csv power_halfwidth_scaling.csv harvest_variance_scenarios.csv
 fi
+if [ "${REVISION1:-0}" = "1" ] || [ "${REV1_POWER:-0}" = "1" ]; then
+  # revision 1, RA4 (docs/ANALYSIS_PLAN_revision1.md; results/revision1/power): no machine-specific path in src/, run_all.sh, Makefile
+  # (the scan fails on one); the planning script runs with every read outside the repository refused and regenerates the shipped
+  # tables; planning numbers by variance source and decision rule (~25 min) and the replacement for Figure 6
+  echo "[revision 1, RA4] portability of the planning script, planning sensitivity -> results_repro/revision1/power"
+  OP=results_repro/revision1/power; rm -rf $OP; mkdir -p $OP
+  python src/revision1/portability_check.py scan $OP > /dev/null
+  python src/revision1/portability_check.py guard $OP > /dev/null
+  REV1_POWER_OUT=$OP python src/revision1/power_sensitivity.py > /dev/null
+  REV1_POWER_OUT=$OP python src/revision1/power_figure.py > /dev/null
+  $CMP results/revision1/power $OP contrast_check.csv halfwidth_scaling.csv scaling_constants.csv simulation_candidates.csv \
+       power_simulation.csv power_simulation_replicates.parquet planning_numbers.csv power_at_tabulated_sizes.csv shipped_vs_new_simulation.csv
+fi
 echo "done: all regenerated tables are identical to the shipped ones"
