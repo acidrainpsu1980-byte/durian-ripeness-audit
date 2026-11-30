@@ -71,7 +71,7 @@ h2 = [mpl.lines.Line2D([], [], color=INK, lw=1.2, label="complete criterion"),
       mpl.lines.Line2D([], [], color=INK, lw=0.7, ls=(0, (4, 2)), label="interval excludes zero only"),
       mpl.lines.Line2D([], [], color=INK, lw=0, marker="o", ms=3.2, mec="white", mew=0.4, label="simulation, complete criterion")]
 ax.legend(handles=h2, loc="lower right", bbox_to_anchor=(1.0, 0.07), fontsize=7, handlelength=1.6, labelspacing=0.45, borderaxespad=0.0)
-ax.set_title("Anchored-contrast variability lowers power")
+ax.set_title("Power for a true gain of +7 pp, by source of variability")
 ax.text(-0.17, 1.05, "a", transform=ax.transAxes, fontsize=10, fontweight="bold", va="bottom", ha="left")
 
 # ---------------------------------------------------------------- b: sessions for 80% power
@@ -97,7 +97,7 @@ hb = [mpl.lines.Line2D([], [], color=INK, lw=0.9, marker="o", ms=3.8, mfc=INK, m
       mpl.lines.Line2D([], [], color=INK, lw=0, marker="o", ms=3.8, mfc="white", mec=INK, mew=0.8, label="interval excludes zero only"),
       mpl.lines.Line2D([], [], color=GREY, lw=0.6, ls=":", label="tabulated so far (F1 variability)")]
 bx.legend(handles=hb, loc="lower left", bbox_to_anchor=(0.0, 0.0), fontsize=7, handlelength=1.6, labelspacing=0.45, borderaxespad=0.3)
-bx.set_title("Source of variability matters more than the rule")
+bx.set_title("Sessions needed for 80% power, by source and rule")
 bx.text(-0.2, 1.05, "b", transform=bx.transAxes, fontsize=10, fontweight="bold", va="bottom", ha="left")
 
 fig.savefig(f"{OUT}/Figure6_power_sensitivity.png"); fig.savefig(f"{OUT}/Figure6_power_sensitivity.pdf", metadata={"CreationDate": None})
