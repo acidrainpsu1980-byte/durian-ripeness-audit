@@ -1,5 +1,30 @@
 # Changelog
 
+## v2.4.0 — revision 1 for *Digital* (reviewer reanalyses, portability, environment)
+
+Four post hoc analyses requested by the reviewers, specified in `docs/ANALYSIS_PLAN_revision1.md` before any of them was fitted or
+scored (commit bac094e, local tag `prereg-revision1`, 30 Nov 2026 07:28 +0700; the tag was not pushed before the analyses were run, so
+the plan is time-stamped only by this repository's history). Each writes to `results/revision1/<analysis>/` with RESULTS_SUMMARY.md and
+DEVIATIONS.md, and runs as an optional stage of `run_all.sh` (`REVISION1=1`, or `REV1_ANCHOR`, `REV1_ORACLE`, `REV1_LABEL`, `REV1_POWER`).
+
+- **RA1, intake-anchor window** (`src/revision1/anchor_window/`; `DURIAN_ANCHOR_WINDOW=W0|W1`, default W0 = registered): the registered
+  code applied only the upper bound of the 0-4-day window; 13 sessions recorded five days before harvest are isolated under W1 (neither
+  anchor nor endpoint). Anchors 162 -> 149; endpoint populations and CDR-RO identical; no registered decision changes; PA1, PC1, P1, P2
+  move by 1-3.6 pp. Knock-CNN arms refitted on the GPU for both windows (`CNN_DEVICE`, `CNN_SEED` switches; defaults reproduce the shipped fits).
+- **RA2, empirical optimal thresholds** (`src/revision1/oracle_thresholds.py`): batchwise and exact joint optima with both constant-class
+  boundaries, bootstrap with re-optimization. Replaces the "oracle-threshold bound" wording of v2.3.0; the v2.3.0 tables are kept and reproduced.
+- **RA3, label policy** (`src/revision1/label_policy/`): ten partitions x three exclusion sets x four train/score cells, batch-held-out
+  arms, 20 matched random-removal draws per set, and (added after the planned results) seed variability of the batch-held-out knock CNN.
+- **RA4, planning calculation and portability** (`src/revision1/power_*.py`, `portability_check.py`): planning numbers by variance source
+  and decision rule; the three absolute-path reads in `src/protocol/power_analysis.py` removed (outputs unchanged); no machine-specific
+  path left in `src/`, `run_all.sh`, `Makefile`.
+- **Environment**: `environment.yml` now pins the conda-forge builds with OpenBLAS used for every shipped result; the PyPI wheels of the
+  same versions (Apple Accelerate BLAS on macOS) did not reproduce stage 1 (`lobo_table.csv` max |diff| 0.0125). New
+  `audit/conda_lock_osx-arm64.txt` (explicit specification of the analysis environment, 329 packages).
+- `audit/table_map.csv` follows the revised manuscript (new Table 4, Figures 1 and 7; former Tables 4-7 -> 5-8, Figures 1-6 -> 2-6 and 8;
+  Supplementary Figure S7, Tables S30-S34). `posthoc_oracle_headroom.py` docstring no longer calls its result an upper bound;
+  `docs/protocol/` carries a note on the revised planning numbers.
+
 ## v2.3.2 — verification statements as specified (10 Nov 2026)
 
 Documentation only; code and results are those of v2.3.0.

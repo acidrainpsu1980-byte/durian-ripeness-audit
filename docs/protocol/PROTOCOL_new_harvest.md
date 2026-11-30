@@ -1,5 +1,11 @@
 # Protocol: confirmatory new-harvest study of durian ripeness sensing
 
+> **Revision 1 (v2.4.0).** The planning numbers below use the paired variability of the probability-mean foundation fusion (F1) versus
+> CDR-RO and the rule "95% interval excludes zero". With the variability of the contrast proposed for confirmation (anchored fusion R6
+> versus CDR-RO) and the complete decision criterion, +7 pp needs about 517 endpoint sessions (377-668) instead of 401;
+> see `results/revision1/power/` (RESULTS_SUMMARY.md, planning_numbers.csv) and Supplementary Table S33. The tables here are kept as computed.
+
+
 Status: draft for pre-registration (to be tagged `prereg-harvest2` before the first fruit is harvested).
 Companion documents: `power_analysis_methods.md`, `power_analysis.csv`, `power_curve.png`, `harvest_variance_scenarios.csv`.
 Every requirement below is followed by the finding from rounds 1–5 (Zenodo 10.5281/zenodo.18603796 data, repository

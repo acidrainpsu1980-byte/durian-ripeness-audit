@@ -1,5 +1,11 @@
 # Power analysis for the confirmatory new-harvest study
 
+> **Revision 1 (v2.4.0).** The planning numbers below use the paired variability of the probability-mean foundation fusion (F1) versus
+> CDR-RO and the rule "95% interval excludes zero". With the variability of the contrast proposed for confirmation (anchored fusion R6
+> versus CDR-RO) and the complete decision criterion, +7 pp needs about 517 endpoint sessions (377-668) instead of 401;
+> see `results/revision1/power/` (RESULTS_SUMMARY.md, planning_numbers.csv) and Supplementary Table S33. The tables here are kept as computed.
+
+
 Source data: round-5 out-of-batch (LOBO) session predictions (`results/round5/probe_sessions.parquet`), the round-1 knock-CNN reference
 (`results/v21/lobo_cnn_sessions.parquet`, variant M0, CDR-RO decision = argmax over Ripe/Overripe) and `results/session_table.csv`.
 Population: the 104 gated endpoint sessions used for round-5 `scores.csv` (split lobo, pooled) — Immature 34, Mature 41,

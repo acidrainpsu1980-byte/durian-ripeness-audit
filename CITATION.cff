@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or the frozen fruit-level splits, please cite the paper and this repository, and cite the underlying dataset separately (see references)."
 type: software
 title: "durian-ripeness-audit: reproducible audit package for fruit-grouped and batch-aware evaluation of multimodal durian ripeness classification"
-version: 2.3.2
+version: 2.4.0
 date-released: "2026-11-10"
 license: MIT
 repository-code: "https://github.com/acidrainpsu1980-byte/durian-ripeness-audit"
@@ -38,7 +38,7 @@ references:
     doi: 10.5281/zenodo.18603796
     license: CC-BY-4.0
   - type: article
-    title: "Fruit-Grouped and Batch-Aware Evaluation of Thermal, Multispectral, Knocking-Sound and RGB Sensing for Durian Ripeness Classification on a Public Longitudinal Dataset"
+    title: "Limited Cross-Harvest Transfer of Durian Ripeness Classification: A Fruit-Grouped, Batch-Aware Audit of Four Sensors"
     journal: "Computers (MDPI)"
     year: 2026
     status: "submitted"

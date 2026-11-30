@@ -1,7 +1,7 @@
-# durian-ripeness-audit (v2.3.2)
+# durian-ripeness-audit (v2.4.0)
 
-Reproducible audit package for *"Fruit-Grouped and Batch-Aware Evaluation of Thermal, Multispectral, Knocking-Sound and RGB
-Sensing for Durian Ripeness Classification on a Public Longitudinal Dataset"* (prepared for *Computers and Electronics in Agriculture*, 2026).
+Reproducible audit package for *"Limited Cross-Harvest Transfer of Durian Ripeness Classification: A Fruit-Grouped, Batch-Aware Audit of
+Four Sensors"* (manuscript under revision at *Digital*, 2026).
 
 The paper classifies the ripeness of a durian fruit **on the day of capture** (Unripe / Ripe / Overripe) from thermal images,
 8-band NIR multispectral images, knocking sound and RGB photographs of the public dataset of Mesa-Satina et al. (2026,

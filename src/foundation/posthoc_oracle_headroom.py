@@ -1,6 +1,8 @@
-"""POST HOC (not pre-registered; computed after the round-7 evaluation): oracle-threshold headroom bound.
+"""POST HOC (not pre-registered; computed after the round-7 evaluation): batchwise empirical optimal thresholds (v2.3.0 calculation).
+Superseded for reporting by src/revision1/oracle_thresholds.py (joint optimum, both constant-class boundaries, re-optimized bootstrap);
+kept unchanged so that results/round7/posthoc_oracle_headroom*.csv stay reproducible.
 Each arm gets, in each held-out batch, the decision threshold that maximizes that batch's macro-F1 (Ripe vs Overripe), chosen with the
-batch's own labels. This is an upper bound on what any label-free threshold rule could reach with the arm's ranking; it is not a method.
+batch's own labels. It is a diagnostic conditional on these scores and labels, not an upper bound for pooled macro-F1 and not a method.
 Thresholds: the batch's unique scores, Overripe if score >= t; the smallest maximizing threshold is used (as src/foundation/posthoc_shift.py).
 Paired contrasts use evaluate.paired (fruit-cluster bootstrap, 2,000 resamples; permutation, 20,000; seed 42) with the oracle predictions held
 fixed, so the intervals ignore the selection of the thresholds and are optimistic.
