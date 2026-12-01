@@ -1,7 +1,7 @@
-# durian-ripeness-audit (v2.4.0)
+# durian-ripeness-audit (v2.5.0)
 
-Reproducible audit package for *"Limited Cross-Harvest Transfer of Durian Ripeness Classification: A Fruit-Grouped, Batch-Aware Audit of
-Four Sensors"* (manuscript under revision at *Digital*, 2026).
+Reproducible audit package for *"A Fruit-Grouped, Confound-Aware Audit of Four-Sensor Durian Ripeness Classification on a Public Dataset"* (manuscript under revision at *Digital*, digital-4726002, 2026; earlier title:
+"Limited Cross-Harvest Transfer of Durian Ripeness Classification: A Fruit-Grouped, Batch-Aware Audit of Four Sensors").
 
 The paper classifies the ripeness of a durian fruit **on the day of capture** (Unripe / Ripe / Overripe) from thermal images,
 8-band NIR multispectral images, knocking sound and RGB photographs of the public dataset of Mesa-Satina et al. (2026,
@@ -13,7 +13,7 @@ capture-level leakage controls. This repository contains everything needed to au
 | Recording exclusions with the evidence for each | `audit/exclusion_ledger.csv`, `data/raw_file_inventory.csv`, `data/sound_recording_manifest.csv` (S7), `data/sound_session_evidence.csv` (S8), `data/sound_exclude_wrong_session.txt` |
 | Session identifiers, label decisions, the ten fruit partitions | `audit/sessions.csv`, `data/session_labels_common.csv` (S10), `audit/fruit_partitions.csv`, `audit/fruits.csv` |
 | Candidate models, hyper-parameter searches, software versions, training settings | `audit/model_registry.csv`, `audit/configuration_space.csv`, `audit/hyperparameter_search_p0.csv`, `audit/SOFTWARE.md`, `audit/requirements_lock_cpu.txt`, `models/primary_p0/` |
-| Out-of-fold predictions and scripts reproducing the principal tables | `audit/predictions/`, `audit/supplementary/` (S1–S29), `audit/table_map.csv`, `run_all.sh` |
+| Out-of-fold predictions and scripts reproducing the principal tables | `audit/predictions/`, `audit/supplementary/` (S1–S29), `results/revision1b/` (S35–S41), `audit/table_map.csv`, `run_all.sh` |
 | Commands from raw data and from cached features | `REPRODUCE.md` |
 
 Details: `audit/README.md`. Version history: `CHANGELOG.md`.
@@ -36,6 +36,11 @@ every confidence interval including zero. Under leave-one-harvest-batch-out ever
 falls to about the majority rate. Development pipelines (families fixed after inspecting the primary partition) are reported
 separately in the paper (sound 0.899 on the primary partition, 0.885 held fixed over ten partitions). All numbers are read from
 `results/` (see `audit/table_map.csv`).
+
+Sensor-free timing controls (revision 1b, post hoc; `results/revision1b/`, Supplementary Tables S35–S41): a model of capture date, days
+since harvest and session order reached ten-partition macro-F1 0.833 [0.770, 0.897] (capture date alone 0.787); none of the six sensor
+procedures and fusions had a T + sensor minus T interval above zero, and within batch, Ripe versus Overripe, no sensor procedure exceeded
+the capture-date or days-since-harvest controls (`RESULTS_SUMMARY_B1-B4.md`, `SUMMARY_pipeline.md`).
 
 ## Sequential cross-batch adaptation rounds (v2.0–v2.3)
 

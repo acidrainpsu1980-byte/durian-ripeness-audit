@@ -11,10 +11,9 @@
 #                power/harvest scenarios (docs/protocol) (~32 min; ANCHOR_CNN=1 retrains the 17 round-1 knock CNNs, ~2.5 h)
 #   REV1_LABEL=1 revision-1 label-policy sensitivity analysis (RA3), results/revision1/label_policy (under 1 min; LP_REFIT=1 refits, ~30 min)
 #   REV1_ANCHOR=1 revision-1 anchor-window sensitivity analysis (RA1), results/revision1/anchor_window, from the shipped GPU-host fits (~50 min)
-#   REV1B=1      revision-1b analyses B1-B4 for Reviewer 5 (docs/ANALYSIS_PLAN_revision1b.md), results/revision1b (~25 min;
-#                REV1B_REFIT=1 also refits the B3 within-batch classical candidates, ~8 min more)
-#   REV1B=1      revision-1b analyses (docs/ANALYSIS_PLAN_revision1b.md); B5-B7: results/revision1b/{b5_representation,b6_thermal,b6_captures,
-#                b7_hardware,b7_knock_seeds} from the shipped fits (~3 min; REV1B_REFIT=1 refits B5a and B6a, ~20 min; src/revision1b/run_b5_b7.sh)
+#   REV1B=1      revision-1b analyses B1-B7 for Reviewer 5 (docs/ANALYSIS_PLAN_revision1b.md), results/revision1b: B1-B4 ~25 min
+#                (src/revision1b/run_rev1b.sh), B5-B7 ~3 min from the shipped fits (src/revision1b/run_b5_b7.sh); REV1B_REFIT=1 also
+#                refits the B3 within-batch classical candidates (~8 min) and B5a/B6a (~20 min)
 set -euo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=${OMP_NUM_THREADS:-4}   # keep >= 4: with 1 thread three lbfgs logistic fits drift at the 1e-2 level
