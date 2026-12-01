@@ -1,0 +1,73 @@
+held_out,learner,params,inner_macro_f1,population,model
+Immature,tree,{'max_depth': 1},0.7361064538346486,104 (rounds 4-7),days | tuned
+Mature,tree,{'max_depth': 1},0.6898385367492917,104 (rounds 4-7),days | tuned
+Overmature,tree,{'max_depth': 4},0.5766533263869155,104 (rounds 4-7),days | tuned
+Immature,tree,{'max_depth': 1},0.7361064538346486,104 (rounds 4-7),days | tree
+Mature,tree,{'max_depth': 1},0.6898385367492917,104 (rounds 4-7),days | tree
+Overmature,tree,{'max_depth': 4},0.5766533263869155,104 (rounds 4-7),days | tree
+Immature,LR,{'clf__C': 0.1},0.7347552373833209,104 (rounds 4-7),days | LR
+Mature,LR,{'clf__C': 1},0.44192782526115854,104 (rounds 4-7),days | LR
+Overmature,LR,{'clf__C': 10},0.5756497043261749,104 (rounds 4-7),days | LR
+Immature,tree,{'max_depth': 1},0.8236888517590272,104 (rounds 4-7),elapsed | tuned
+Mature,tree,{'max_depth': 4},0.5405131301336236,104 (rounds 4-7),elapsed | tuned
+Overmature,tree,{'max_depth': 3},0.6289516915047475,104 (rounds 4-7),elapsed | tuned
+Immature,tree,{'max_depth': 1},0.8236888517590272,104 (rounds 4-7),elapsed | tree
+Mature,tree,{'max_depth': 4},0.5405131301336236,104 (rounds 4-7),elapsed | tree
+Overmature,tree,{'max_depth': 3},0.6289516915047475,104 (rounds 4-7),elapsed | tree
+Immature,LR,{'clf__C': 1},0.8236888517590272,104 (rounds 4-7),elapsed | LR
+Mature,LR,{'clf__C': 1},0.3489615987460815,104 (rounds 4-7),elapsed | LR
+Overmature,LR,{'clf__C': 0.1},0.44523850773850776,104 (rounds 4-7),elapsed | LR
+Immature,tree,{'max_depth': 1},0.7558914000712077,104 (rounds 4-7),days | tuned [balanced]
+Mature,tree,{'max_depth': 1},0.6898385367492917,104 (rounds 4-7),days | tuned [balanced]
+Overmature,LR,{'clf__C': 0.01},0.6509620826259196,104 (rounds 4-7),days | tuned [balanced]
+Immature,tree,{'max_depth': 1},0.7558914000712077,104 (rounds 4-7),days | tree [balanced]
+Mature,tree,{'max_depth': 1},0.6898385367492917,104 (rounds 4-7),days | tree [balanced]
+Overmature,tree,{'max_depth': 1},0.6140491452991452,104 (rounds 4-7),days | tree [balanced]
+Immature,LR,{'clf__C': 0.1},0.7301818155380938,104 (rounds 4-7),days | LR [balanced]
+Mature,LR,{'clf__C': 0.01},0.4471153846153846,104 (rounds 4-7),days | LR [balanced]
+Overmature,LR,{'clf__C': 0.01},0.6509620826259196,104 (rounds 4-7),days | LR [balanced]
+Immature,tree,{'max_depth': 1},0.8236888517590272,104 (rounds 4-7),elapsed | tuned [balanced]
+Mature,tree,{'max_depth': 4},0.5005253401458335,104 (rounds 4-7),elapsed | tuned [balanced]
+Overmature,tree,{'max_depth': 4},0.7116349389915494,104 (rounds 4-7),elapsed | tuned [balanced]
+Immature,tree,{'max_depth': 1},0.8236888517590272,104 (rounds 4-7),elapsed | tree [balanced]
+Mature,tree,{'max_depth': 4},0.5005253401458335,104 (rounds 4-7),elapsed | tree [balanced]
+Overmature,tree,{'max_depth': 4},0.7116349389915494,104 (rounds 4-7),elapsed | tree [balanced]
+Immature,LR,{'clf__C': 0.1},0.8236888517590272,104 (rounds 4-7),elapsed | LR [balanced]
+Mature,LR,{'clf__C': 0.01},0.4329362249950485,104 (rounds 4-7),elapsed | LR [balanced]
+Overmature,LR,{'clf__C': 0.01},0.4877318961370685,104 (rounds 4-7),elapsed | LR [balanced]
+Immature,tree,{'max_depth': 3},0.7939772451657001,109 (Reviewer 5: all Ripe/Overripe),days | tuned
+Mature,tree,{'max_depth': 1},0.7143574748837906,109 (Reviewer 5: all Ripe/Overripe),days | tuned
+Overmature,tree,{'max_depth': 4},0.5766533263869155,109 (Reviewer 5: all Ripe/Overripe),days | tuned
+Immature,tree,{'max_depth': 3},0.7939772451657001,109 (Reviewer 5: all Ripe/Overripe),days | tree
+Mature,tree,{'max_depth': 1},0.7143574748837906,109 (Reviewer 5: all Ripe/Overripe),days | tree
+Overmature,tree,{'max_depth': 4},0.5766533263869155,109 (Reviewer 5: all Ripe/Overripe),days | tree
+Immature,LR,{'clf__C': 0.1},0.7415633212734662,109 (Reviewer 5: all Ripe/Overripe),days | LR
+Mature,LR,{'clf__C': 10},0.4469940274960558,109 (Reviewer 5: all Ripe/Overripe),days | LR
+Overmature,LR,{'clf__C': 10},0.5756497043261749,109 (Reviewer 5: all Ripe/Overripe),days | LR
+Immature,tree,{'max_depth': 1},0.8262372517444981,109 (Reviewer 5: all Ripe/Overripe),elapsed | tuned
+Mature,tree,{'max_depth': 4},0.5403095721047039,109 (Reviewer 5: all Ripe/Overripe),elapsed | tuned
+Overmature,tree,{'max_depth': 3},0.6289516915047475,109 (Reviewer 5: all Ripe/Overripe),elapsed | tuned
+Immature,tree,{'max_depth': 1},0.8262372517444981,109 (Reviewer 5: all Ripe/Overripe),elapsed | tree
+Mature,tree,{'max_depth': 4},0.5403095721047039,109 (Reviewer 5: all Ripe/Overripe),elapsed | tree
+Overmature,tree,{'max_depth': 3},0.6289516915047475,109 (Reviewer 5: all Ripe/Overripe),elapsed | tree
+Immature,LR,{'clf__C': 1},0.8262372517444981,109 (Reviewer 5: all Ripe/Overripe),elapsed | LR
+Mature,LR,{'clf__C': 10},0.4006432411674347,109 (Reviewer 5: all Ripe/Overripe),elapsed | LR
+Overmature,LR,{'clf__C': 0.1},0.44523850773850776,109 (Reviewer 5: all Ripe/Overripe),elapsed | LR
+Immature,tree,{'max_depth': 3},0.7939772451657001,109 (Reviewer 5: all Ripe/Overripe),days | tuned [balanced]
+Mature,tree,{'max_depth': 1},0.7143574748837906,109 (Reviewer 5: all Ripe/Overripe),days | tuned [balanced]
+Overmature,LR,{'clf__C': 0.01},0.6509620826259196,109 (Reviewer 5: all Ripe/Overripe),days | tuned [balanced]
+Immature,tree,{'max_depth': 3},0.7939772451657001,109 (Reviewer 5: all Ripe/Overripe),days | tree [balanced]
+Mature,tree,{'max_depth': 1},0.7143574748837906,109 (Reviewer 5: all Ripe/Overripe),days | tree [balanced]
+Overmature,tree,{'max_depth': 1},0.6140491452991452,109 (Reviewer 5: all Ripe/Overripe),days | tree [balanced]
+Immature,LR,{'clf__C': 0.01},0.7393988191089641,109 (Reviewer 5: all Ripe/Overripe),days | LR [balanced]
+Mature,LR,{'clf__C': 0.01},0.7143574748837906,109 (Reviewer 5: all Ripe/Overripe),days | LR [balanced]
+Overmature,LR,{'clf__C': 0.01},0.6509620826259196,109 (Reviewer 5: all Ripe/Overripe),days | LR [balanced]
+Immature,tree,{'max_depth': 1},0.8262372517444981,109 (Reviewer 5: all Ripe/Overripe),elapsed | tuned [balanced]
+Mature,tree,{'max_depth': 4},0.5061528059499661,109 (Reviewer 5: all Ripe/Overripe),elapsed | tuned [balanced]
+Overmature,tree,{'max_depth': 4},0.7116349389915494,109 (Reviewer 5: all Ripe/Overripe),elapsed | tuned [balanced]
+Immature,tree,{'max_depth': 1},0.8262372517444981,109 (Reviewer 5: all Ripe/Overripe),elapsed | tree [balanced]
+Mature,tree,{'max_depth': 4},0.5061528059499661,109 (Reviewer 5: all Ripe/Overripe),elapsed | tree [balanced]
+Overmature,tree,{'max_depth': 4},0.7116349389915494,109 (Reviewer 5: all Ripe/Overripe),elapsed | tree [balanced]
+Immature,LR,{'clf__C': 0.01},0.8262372517444981,109 (Reviewer 5: all Ripe/Overripe),elapsed | LR [balanced]
+Mature,LR,{'clf__C': 0.01},0.44996953339058604,109 (Reviewer 5: all Ripe/Overripe),elapsed | LR [balanced]
+Overmature,LR,{'clf__C': 0.01},0.4877318961370685,109 (Reviewer 5: all Ripe/Overripe),elapsed | LR [balanced]
