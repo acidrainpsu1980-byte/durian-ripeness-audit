@@ -11,6 +11,8 @@
 #                power/harvest scenarios (docs/protocol) (~32 min; ANCHOR_CNN=1 retrains the 17 round-1 knock CNNs, ~2.5 h)
 #   REV1_LABEL=1 revision-1 label-policy sensitivity analysis (RA3), results/revision1/label_policy (under 1 min; LP_REFIT=1 refits, ~30 min)
 #   REV1_ANCHOR=1 revision-1 anchor-window sensitivity analysis (RA1), results/revision1/anchor_window, from the shipped GPU-host fits (~50 min)
+#   REV1B=1      revision-1b analyses B1-B4 for Reviewer 5 (docs/ANALYSIS_PLAN_revision1b.md), results/revision1b (~25 min;
+#                REV1B_REFIT=1 also refits the B3 within-batch classical candidates, ~8 min more)
 set -euo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=${OMP_NUM_THREADS:-4}   # keep >= 4: with 1 thread three lbfgs logistic fits drift at the 1e-2 level
@@ -196,5 +198,12 @@ if [ "${REVISION1:-0}" = "1" ] || [ "${REV1_ANCHOR:-0}" = "1" ]; then
   # shipped inputs reproduces results/v21, round2-round7, then regenerates every table and compares with the shipped ones (~50 min)
   echo "[REV1_ANCHOR] anchor window (revision 1, RA1) -> results_repro/revision1/anchor_window"
   bash src/revision1/anchor_window/run_anchor_window.sh results_repro/revision1/anchor_window results/revision1/anchor_window
+fi
+if [ "${REV1B:-0}" = "1" ]; then
+  # Revision 1b, B1-B4 (docs/ANALYSIS_PLAN_revision1b.md, Reviewer 5): metadata-only negative controls, sensor information beyond
+  # acquisition timing (nested T vs T+S, leave-one-capture-date-out, date probe), Ripe vs Overripe on the endpoint sessions within
+  # batch, tuned elapsed-time reference under LOBO -> results_repro/revision1b, compared with results/revision1b
+  echo "[REV1B] revision-1b analyses B1-B4 -> results_repro/revision1b"
+  bash src/revision1b/run_rev1b.sh
 fi
 echo "done: all regenerated tables are identical to the shipped ones"

@@ -1,0 +1,41 @@
+REV1B verification (B1-B4), 2026-12-01 10:52 +0700; command: bash src/revision1b/run_rev1b.sh (default level: B3 from the shipped fits)
+B3 refits separately verified: REV1B_REFIT-equivalent run of b3_fits.py (6 workers) -> 10/10 fit tables identical, B3 and B4 tables identical
+environment: conda env durian-v240 (python 3.12.16, scikit-learn 1.9.1, numpy 2.5.4, pandas 3.1.0, lightgbm 4.7.0), macOS arm64 CPU, OMP_NUM_THREADS=4
+
+ok       chosen_hyperparameters.csv                                   rows=  1150 max|diff|=0
+ok       per_fold.csv                                                 rows=  1150 max|diff|=0
+ok       procedure_minus_control.csv                                  rows=    56 max|diff|=0
+ok       three_class_controls.csv                                     rows=    22 max|diff|=0
+ok       two_class_controls.csv                                       rows=    18 max|diff|=0
+ok       oof_predictions.parquet                                      rows= 61640 max|diff|=0
+6/6 tables identical
+ok       contrasts.csv                                                rows=    12 max|diff|=0
+ok       nested_family_choices.csv                                    rows=   200 max|diff|=0
+ok       per_fold.csv                                                 rows=  1000 max|diff|=0
+ok       scores.csv                                                   rows=    20 max|diff|=0
+ok       oof_predictions.parquet                                      rows= 37520 max|diff|=0
+5/5 tables identical
+ok       lodo_contrasts.csv                                           rows=    16 max|diff|=0
+ok       lodo_per_date.csv                                            rows=   126 max|diff|=0
+ok       lodo_scores.csv                                              rows=     7 max|diff|=0
+ok       within_date_contrasts.csv                                    rows=    18 max|diff|=0
+ok       within_date_stratified.csv                                   rows=    17 max|diff|=0
+ok       lodo_predictions.parquet                                     rows=   268 max|diff|=0
+6/6 tables identical
+ok       date_probe.csv                                               rows=    22 max|diff|=0
+ok       date_probe_per_fold.csv                                      rows=  1100 max|diff|=0
+2/2 tables identical
+ok       contrasts.csv                                                rows=    14 max|diff|=0
+ok       nested_family_choices.csv                                    rows=   250 max|diff|=0
+ok       per_batch.csv                                                rows=    27 max|diff|=0
+ok       per_fold.csv                                                 rows=   450 max|diff|=0
+ok       scores.csv                                                   rows=    11 max|diff|=0
+ok       oof_predictions.parquet                                      rows=  9540 max|diff|=0
+6/6 tables identical
+ok       chosen.csv                                                   rows=    72 max|diff|=0
+ok       contrasts.csv                                                rows=    29 max|diff|=0
+ok       scores.csv                                                   rows=   124 max|diff|=0
+ok       predictions.parquet                                          rows=  3299 max|diff|=0
+4/4 tables identical
+ok       RESULTS_SUMMARY_B1-B4.md identical
+[REV1B] all revision-1b tables identical to the shipped ones

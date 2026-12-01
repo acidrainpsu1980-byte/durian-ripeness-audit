@@ -1,0 +1,1101 @@
+target,features,partition,fold,balanced_accuracy
+intake vs later,thermal:full,p0,0,0.9183046683046683
+intake vs later,thermal:full,p0,1,0.7485994397759104
+intake vs later,thermal:full,p0,2,0.8920454545454546
+intake vs later,thermal:full,p0,3,0.8934659090909092
+intake vs later,thermal:full,p0,4,0.7545638945233266
+intake vs later,thermal:full,p1,0,0.8593073593073592
+intake vs later,thermal:full,p1,1,0.8196969696969697
+intake vs later,thermal:full,p1,2,0.8787878787878788
+intake vs later,thermal:full,p1,3,0.922077922077922
+intake vs later,thermal:full,p1,4,0.871875
+intake vs later,thermal:full,p2,0,0.8917748917748918
+intake vs later,thermal:full,p2,1,0.8333333333333334
+intake vs later,thermal:full,p2,2,0.8413078149920254
+intake vs later,thermal:full,p2,3,0.8268398268398269
+intake vs later,thermal:full,p2,4,0.9129464285714286
+intake vs later,thermal:full,p3,0,0.910873440285205
+intake vs later,thermal:full,p3,1,0.8353096179183135
+intake vs later,thermal:full,p3,2,0.8787878787878788
+intake vs later,thermal:full,p3,3,0.8863636363636364
+intake vs later,thermal:full,p3,4,0.846875
+intake vs later,thermal:full,p4,0,0.8203463203463204
+intake vs later,thermal:full,p4,1,0.8831168831168831
+intake vs later,thermal:full,p4,2,0.8917748917748918
+intake vs later,thermal:full,p4,3,0.8939393939393939
+intake vs later,thermal:full,p4,4,0.8322368421052632
+intake vs later,thermal:full,p5,0,0.8636363636363636
+intake vs later,thermal:full,p5,1,0.9372294372294372
+intake vs later,thermal:full,p5,2,0.9004329004329004
+intake vs later,thermal:full,p5,3,0.8679653679653679
+intake vs later,thermal:full,p5,4,0.9004934210526316
+intake vs later,thermal:full,p6,0,0.8917748917748918
+intake vs later,thermal:full,p6,1,0.893939393939394
+intake vs later,thermal:full,p6,2,0.8268398268398269
+intake vs later,thermal:full,p6,3,0.8376623376623377
+intake vs later,thermal:full,p6,4,0.9268092105263157
+intake vs later,thermal:full,p7,0,0.9196969696969697
+intake vs later,thermal:full,p7,1,0.8636363636363636
+intake vs later,thermal:full,p7,2,0.8352272727272727
+intake vs later,thermal:full,p7,3,0.8383838383838383
+intake vs later,thermal:full,p7,4,0.91875
+intake vs later,thermal:full,p8,0,0.8982683982683983
+intake vs later,thermal:full,p8,1,0.8863636363636365
+intake vs later,thermal:full,p8,2,0.8827751196172249
+intake vs later,thermal:full,p8,3,0.8831168831168831
+intake vs later,thermal:full,p8,4,0.821546052631579
+intake vs later,thermal:full,p9,0,0.8441558441558441
+intake vs later,thermal:full,p9,1,0.9393939393939394
+intake vs later,thermal:full,p9,2,0.8484848484848485
+intake vs later,thermal:full,p9,3,0.8689393939393939
+intake vs later,thermal:full,p9,4,0.9054276315789473
+intake vs later,multispectral:full,p0,0,0.828009828009828
+intake vs later,multispectral:full,p0,1,0.8018207282913166
+intake vs later,multispectral:full,p0,2,0.9005681818181819
+intake vs later,multispectral:full,p0,3,0.8622159090909092
+intake vs later,multispectral:full,p0,4,0.808316430020284
+intake vs later,multispectral:full,p1,0,0.8073593073593073
+intake vs later,multispectral:full,p1,1,0.8242424242424242
+intake vs later,multispectral:full,p1,2,0.8484848484848485
+intake vs later,multispectral:full,p1,3,0.8441558441558441
+intake vs later,multispectral:full,p1,4,0.909375
+intake vs later,multispectral:full,p2,0,0.8203463203463204
+intake vs later,multispectral:full,p2,1,0.9393939393939394
+intake vs later,multispectral:full,p2,2,0.7886762360446571
+intake vs later,multispectral:full,p2,3,0.8203463203463204
+intake vs later,multispectral:full,p2,4,0.8504464285714286
+intake vs later,multispectral:full,p3,0,0.8948306595365418
+intake vs later,multispectral:full,p3,1,0.8175230566534915
+intake vs later,multispectral:full,p3,2,0.9015151515151516
+intake vs later,multispectral:full,p3,3,0.8787878787878789
+intake vs later,multispectral:full,p3,4,0.853125
+intake vs later,multispectral:full,p4,0,0.9134199134199135
+intake vs later,multispectral:full,p4,1,0.8354978354978355
+intake vs later,multispectral:full,p4,2,0.8441558441558441
+intake vs later,multispectral:full,p4,3,0.7878787878787878
+intake vs later,multispectral:full,p4,4,0.8166118421052632
+intake vs later,multispectral:full,p5,0,0.8560606060606061
+intake vs later,multispectral:full,p5,1,0.8917748917748918
+intake vs later,multispectral:full,p5,2,0.8138528138528138
+intake vs later,multispectral:full,p5,3,0.8528138528138528
+intake vs later,multispectral:full,p5,4,0.8322368421052632
+intake vs later,multispectral:full,p6,0,0.8701298701298701
+intake vs later,multispectral:full,p6,1,0.8560606060606061
+intake vs later,multispectral:full,p6,2,0.9069264069264069
+intake vs later,multispectral:full,p6,3,0.8506493506493507
+intake vs later,multispectral:full,p6,4,0.8799342105263157
+intake vs later,multispectral:full,p7,0,0.8492424242424242
+intake vs later,multispectral:full,p7,1,0.8333333333333334
+intake vs later,multispectral:full,p7,2,0.8712121212121212
+intake vs later,multispectral:full,p7,3,0.8131313131313131
+intake vs later,multispectral:full,p7,4,0.803125
+intake vs later,multispectral:full,p8,0,0.8766233766233766
+intake vs later,multispectral:full,p8,1,0.8011363636363636
+intake vs later,multispectral:full,p8,2,0.7966507177033493
+intake vs later,multispectral:full,p8,3,0.8203463203463204
+intake vs later,multispectral:full,p8,4,0.9004934210526316
+intake vs later,multispectral:full,p9,0,0.8766233766233766
+intake vs later,multispectral:full,p9,1,0.8712121212121212
+intake vs later,multispectral:full,p9,2,0.8106060606060606
+intake vs later,multispectral:full,p9,3,0.8393939393939394
+intake vs later,multispectral:full,p9,4,0.8585526315789473
+intake vs later,sound:full,p0,0,0.9367321867321867
+intake vs later,sound:full,p0,1,0.9411764705882353
+intake vs later,sound:full,p0,2,0.9616477272727273
+intake vs later,sound:full,p0,3,0.96875
+intake vs later,sound:full,p0,4,0.8427991886409736
+intake vs later,sound:full,p1,0,0.8982683982683983
+intake vs later,sound:full,p1,1,0.8992424242424242
+intake vs later,sound:full,p1,2,0.9318181818181819
+intake vs later,sound:full,p1,3,0.9545454545454546
+intake vs later,sound:full,p1,4,0.96875
+intake vs later,sound:full,p2,0,0.9307359307359306
+intake vs later,sound:full,p2,1,0.9242424242424243
+intake vs later,sound:full,p2,2,0.9545454545454546
+intake vs later,sound:full,p2,3,0.8679653679653679
+intake vs later,sound:full,p2,4,0.9375
+intake vs later,sound:full,p3,0,0.9242424242424243
+intake vs later,sound:full,p3,1,0.9696969696969697
+intake vs later,sound:full,p3,2,0.9166666666666667
+intake vs later,sound:full,p3,3,0.946969696969697
+intake vs later,sound:full,p3,4,0.96875
+intake vs later,sound:full,p4,0,0.961038961038961
+intake vs later,sound:full,p4,1,1.0
+intake vs later,sound:full,p4,2,0.9545454545454546
+intake vs later,sound:full,p4,3,0.9015151515151516
+intake vs later,sound:full,p4,4,0.8585526315789473
+intake vs later,sound:full,p5,0,0.9242424242424243
+intake vs later,sound:full,p5,1,0.9696969696969697
+intake vs later,sound:full,p5,2,0.9004329004329004
+intake vs later,sound:full,p5,3,0.8917748917748918
+intake vs later,sound:full,p5,4,0.9317434210526316
+intake vs later,sound:full,p6,0,0.9393939393939394
+intake vs later,sound:full,p6,1,0.9621212121212122
+intake vs later,sound:full,p6,2,0.9458874458874459
+intake vs later,sound:full,p6,3,0.9393939393939394
+intake vs later,sound:full,p6,4,0.8634868421052632
+intake vs later,sound:full,p7,0,0.9545454545454546
+intake vs later,sound:full,p7,1,0.9090909090909091
+intake vs later,sound:full,p7,2,0.9545454545454546
+intake vs later,sound:full,p7,3,0.9393939393939394
+intake vs later,sound:full,p7,4,0.953125
+intake vs later,sound:full,p8,0,0.9307359307359306
+intake vs later,sound:full,p8,1,0.8825757575757576
+intake vs later,sound:full,p8,2,0.9545454545454546
+intake vs later,sound:full,p8,3,0.961038961038961
+intake vs later,sound:full,p8,4,0.953125
+intake vs later,sound:full,p9,0,0.9545454545454546
+intake vs later,sound:full,p9,1,0.9696969696969697
+intake vs later,sound:full,p9,2,0.9242424242424243
+intake vs later,sound:full,p9,3,0.9393939393939394
+intake vs later,sound:full,p9,4,0.9111842105263157
+intake vs later,rgb:hc,p0,0,0.7917690417690417
+intake vs later,rgb:hc,p0,1,0.7633053221288515
+intake vs later,rgb:hc,p0,2,0.9161931818181819
+intake vs later,rgb:hc,p0,3,0.8991477272727273
+intake vs later,rgb:hc,p0,4,0.9066937119675456
+intake vs later,rgb:hc,p1,0,0.8203463203463204
+intake vs later,rgb:hc,p1,1,0.8643939393939394
+intake vs later,rgb:hc,p1,2,0.8712121212121212
+intake vs later,rgb:hc,p1,3,0.8593073593073592
+intake vs later,rgb:hc,p1,4,0.8375
+intake vs later,rgb:hc,p2,0,0.8441558441558441
+intake vs later,rgb:hc,p2,1,0.8863636363636364
+intake vs later,rgb:hc,p2,2,0.7886762360446571
+intake vs later,rgb:hc,p2,3,0.7748917748917749
+intake vs later,rgb:hc,p2,4,0.8497023809523809
+intake vs later,rgb:hc,p3,0,0.8805704099821747
+intake vs later,rgb:hc,p3,1,0.7503293807641633
+intake vs later,rgb:hc,p3,2,0.8712121212121212
+intake vs later,rgb:hc,p3,3,0.9545454545454546
+intake vs later,rgb:hc,p3,4,0.8625
+intake vs later,rgb:hc,p4,0,0.8441558441558441
+intake vs later,rgb:hc,p4,1,0.7597402597402597
+intake vs later,rgb:hc,p4,2,0.8593073593073592
+intake vs later,rgb:hc,p4,3,0.8636363636363636
+intake vs later,rgb:hc,p4,4,0.8322368421052632
+intake vs later,rgb:hc,p5,0,0.8636363636363636
+intake vs later,rgb:hc,p5,1,0.777056277056277
+intake vs later,rgb:hc,p5,2,0.8073593073593073
+intake vs later,rgb:hc,p5,3,0.8593073593073592
+intake vs later,rgb:hc,p5,4,0.8634868421052632
+intake vs later,rgb:hc,p6,0,0.829004329004329
+intake vs later,rgb:hc,p6,1,0.8181818181818181
+intake vs later,rgb:hc,p6,2,0.7900432900432901
+intake vs later,rgb:hc,p6,3,0.8203463203463204
+intake vs later,rgb:hc,p6,4,0.8643092105263157
+intake vs later,rgb:hc,p7,0,0.8340909090909091
+intake vs later,rgb:hc,p7,1,0.7803030303030303
+intake vs later,rgb:hc,p7,2,0.8920454545454546
+intake vs later,rgb:hc,p7,3,0.797979797979798
+intake vs later,rgb:hc,p7,4,0.91875
+intake vs later,rgb:hc,p8,0,0.8376623376623377
+intake vs later,rgb:hc,p8,1,0.7992424242424243
+intake vs later,rgb:hc,p8,2,0.8492822966507176
+intake vs later,rgb:hc,p8,3,0.829004329004329
+intake vs later,rgb:hc,p8,4,0.9424342105263157
+intake vs later,rgb:hc,p9,0,0.7965367965367965
+intake vs later,rgb:hc,p9,1,0.8560606060606061
+intake vs later,rgb:hc,p9,2,0.7803030303030303
+intake vs later,rgb:hc,p9,3,0.8545454545454545
+intake vs later,rgb:hc,p9,4,0.8585526315789473
+intake vs later,rgb:effnet,p0,0,0.8501228501228502
+intake vs later,rgb:effnet,p0,1,0.8550420168067226
+intake vs later,rgb:effnet,p0,2,0.8607954545454546
+intake vs later,rgb:effnet,p0,3,0.8707386363636364
+intake vs later,rgb:effnet,p0,4,0.9188640973630832
+intake vs later,rgb:effnet,p1,0,0.9069264069264069
+intake vs later,rgb:effnet,p1,1,0.8196969696969697
+intake vs later,rgb:effnet,p1,2,0.8484848484848484
+intake vs later,rgb:effnet,p1,3,0.9069264069264069
+intake vs later,rgb:effnet,p1,4,0.828125
+intake vs later,rgb:effnet,p2,0,0.9372294372294372
+intake vs later,rgb:effnet,p2,1,0.8636363636363636
+intake vs later,rgb:effnet,p2,2,0.8413078149920254
+intake vs later,rgb:effnet,p2,3,0.8679653679653679
+intake vs later,rgb:effnet,p2,4,0.9129464285714286
+intake vs later,rgb:effnet,p3,0,0.7611408199643493
+intake vs later,rgb:effnet,p3,1,0.8175230566534915
+intake vs later,rgb:effnet,p3,2,0.8560606060606061
+intake vs later,rgb:effnet,p3,3,0.9090909090909092
+intake vs later,rgb:effnet,p3,4,0.903125
+intake vs later,rgb:effnet,p4,0,0.961038961038961
+intake vs later,rgb:effnet,p4,1,0.8506493506493507
+intake vs later,rgb:effnet,p4,2,0.8593073593073592
+intake vs later,rgb:effnet,p4,3,0.8787878787878788
+intake vs later,rgb:effnet,p4,4,0.790296052631579
+intake vs later,rgb:effnet,p5,0,0.8636363636363636
+intake vs later,rgb:effnet,p5,1,0.9307359307359306
+intake vs later,rgb:effnet,p5,2,0.8679653679653679
+intake vs later,rgb:effnet,p5,3,0.8593073593073592
+intake vs later,rgb:effnet,p5,4,0.7796052631578947
+intake vs later,rgb:effnet,p6,0,0.9307359307359306
+intake vs later,rgb:effnet,p6,1,0.8409090909090908
+intake vs later,rgb:effnet,p6,2,0.8982683982683983
+intake vs later,rgb:effnet,p6,3,0.9307359307359306
+intake vs later,rgb:effnet,p6,4,0.805921052631579
+intake vs later,rgb:effnet,p7,0,0.9196969696969697
+intake vs later,rgb:effnet,p7,1,0.8939393939393939
+intake vs later,rgb:effnet,p7,2,0.8390151515151516
+intake vs later,rgb:effnet,p7,3,0.8282828282828283
+intake vs later,rgb:effnet,p7,4,0.91875
+intake vs later,rgb:effnet,p8,0,0.9523809523809523
+intake vs later,rgb:effnet,p8,1,0.8977272727272727
+intake vs later,rgb:effnet,p8,2,0.7966507177033493
+intake vs later,rgb:effnet,p8,3,0.8593073593073592
+intake vs later,rgb:effnet,p8,4,0.8741776315789473
+intake vs later,rgb:effnet,p9,0,0.9458874458874459
+intake vs later,rgb:effnet,p9,1,0.8560606060606061
+intake vs later,rgb:effnet,p9,2,0.7954545454545454
+intake vs later,rgb:effnet,p9,3,0.9143939393939393
+intake vs later,rgb:effnet,p9,4,0.8264802631578947
+intake vs later,label only,p0,0,0.9864864864864865
+intake vs later,label only,p0,1,0.9558823529411764
+intake vs later,label only,p0,2,0.984375
+intake vs later,label only,p0,3,1.0
+intake vs later,label only,p0,4,1.0
+intake vs later,label only,p1,0,1.0
+intake vs later,label only,p1,1,0.9848484848484849
+intake vs later,label only,p1,2,0.9545454545454546
+intake vs later,label only,p1,3,0.9848484848484849
+intake vs later,label only,p1,4,1.0
+intake vs later,label only,p2,0,1.0
+intake vs later,label only,p2,1,1.0
+intake vs later,label only,p2,2,0.9545454545454546
+intake vs later,label only,p2,3,0.9848484848484849
+intake vs later,label only,p2,4,0.984375
+intake vs later,label only,p3,0,0.9848484848484849
+intake vs later,label only,p3,1,0.9848484848484849
+intake vs later,label only,p3,2,0.9848484848484849
+intake vs later,label only,p3,3,1.0
+intake vs later,label only,p3,4,0.96875
+intake vs later,label only,p4,0,1.0
+intake vs later,label only,p4,1,1.0
+intake vs later,label only,p4,2,0.9696969696969697
+intake vs later,label only,p4,3,0.9696969696969697
+intake vs later,label only,p4,4,0.984375
+intake vs later,label only,p5,0,0.9848484848484849
+intake vs later,label only,p5,1,0.9696969696969697
+intake vs later,label only,p5,2,0.9696969696969697
+intake vs later,label only,p5,3,1.0
+intake vs later,label only,p5,4,1.0
+intake vs later,label only,p6,0,0.9848484848484849
+intake vs later,label only,p6,1,1.0
+intake vs later,label only,p6,2,0.9848484848484849
+intake vs later,label only,p6,3,0.9545454545454546
+intake vs later,label only,p6,4,1.0
+intake vs later,label only,p7,0,0.9848484848484849
+intake vs later,label only,p7,1,0.9848484848484849
+intake vs later,label only,p7,2,1.0
+intake vs later,label only,p7,3,0.9696969696969697
+intake vs later,label only,p7,4,0.984375
+intake vs later,label only,p8,0,1.0
+intake vs later,label only,p8,1,0.9696969696969697
+intake vs later,label only,p8,2,0.9696969696969697
+intake vs later,label only,p8,3,1.0
+intake vs later,label only,p8,4,0.984375
+intake vs later,label only,p9,0,0.9848484848484849
+intake vs later,label only,p9,1,1.0
+intake vs later,label only,p9,2,0.9848484848484849
+intake vs later,label only,p9,3,0.9696969696969697
+intake vs later,label only,p9,4,0.984375
+capture date,thermal:full,p0,0,0.9421428571428572
+capture date,thermal:full,p0,1,0.6846031746031745
+capture date,thermal:full,p0,2,0.8210784313725491
+capture date,thermal:full,p0,3,0.8631746031746032
+capture date,thermal:full,p0,4,0.84
+capture date,thermal:full,p1,0,0.7607142857142858
+capture date,thermal:full,p1,1,0.8866496598639454
+capture date,thermal:full,p1,2,0.8577380952380953
+capture date,thermal:full,p1,3,0.7842261904761905
+capture date,thermal:full,p1,4,0.823015873015873
+capture date,thermal:full,p2,0,0.8166666666666667
+capture date,thermal:full,p2,1,0.8092063492063493
+capture date,thermal:full,p2,2,0.8027777777777777
+capture date,thermal:full,p2,3,0.9011111111111112
+capture date,thermal:full,p2,4,0.8844444444444445
+capture date,thermal:full,p3,0,0.8594444444444443
+capture date,thermal:full,p3,1,0.8788515406162465
+capture date,thermal:full,p3,2,0.778021978021978
+capture date,thermal:full,p3,3,0.9438095238095239
+capture date,thermal:full,p3,4,0.7933333333333333
+capture date,thermal:full,p4,0,0.8838095238095237
+capture date,thermal:full,p4,1,0.8945578231292517
+capture date,thermal:full,p4,2,0.7248677248677249
+capture date,thermal:full,p4,3,0.8111111111111111
+capture date,thermal:full,p4,4,0.9093537414965986
+capture date,thermal:full,p5,0,0.8677777777777778
+capture date,thermal:full,p5,1,0.925
+capture date,thermal:full,p5,2,0.8884920634920636
+capture date,thermal:full,p5,3,0.6992063492063492
+capture date,thermal:full,p5,4,0.879047619047619
+capture date,thermal:full,p6,0,0.7523809523809524
+capture date,thermal:full,p6,1,0.8689732142857143
+capture date,thermal:full,p6,2,0.8639880952380953
+capture date,thermal:full,p6,3,0.7455182072829132
+capture date,thermal:full,p6,4,0.9230769230769231
+capture date,thermal:full,p7,0,0.9461309523809524
+capture date,thermal:full,p7,1,0.8510416666666667
+capture date,thermal:full,p7,2,0.7262626262626263
+capture date,thermal:full,p7,3,0.7916666666666666
+capture date,thermal:full,p7,4,0.8866666666666667
+capture date,thermal:full,p8,0,0.8088541666666667
+capture date,thermal:full,p8,1,0.8579861111111111
+capture date,thermal:full,p8,2,0.7739583333333333
+capture date,thermal:full,p8,3,0.8683333333333334
+capture date,thermal:full,p8,4,0.8692063492063492
+capture date,thermal:full,p9,0,0.8655555555555555
+capture date,thermal:full,p9,1,0.800297619047619
+capture date,thermal:full,p9,2,0.8441269841269841
+capture date,thermal:full,p9,3,0.7546130952380952
+capture date,thermal:full,p9,4,0.9178571428571428
+capture date,multispectral:full,p0,0,0.802063492063492
+capture date,multispectral:full,p0,1,0.6525396825396826
+capture date,multispectral:full,p0,2,0.7377450980392156
+capture date,multispectral:full,p0,3,0.7580952380952382
+capture date,multispectral:full,p0,4,0.5893650793650793
+capture date,multispectral:full,p1,0,0.725
+capture date,multispectral:full,p1,1,0.7435374149659862
+capture date,multispectral:full,p1,2,0.6172619047619047
+capture date,multispectral:full,p1,3,0.8340773809523809
+capture date,multispectral:full,p1,4,0.7523809523809525
+capture date,multispectral:full,p2,0,0.6861111111111111
+capture date,multispectral:full,p2,1,0.7692063492063492
+capture date,multispectral:full,p2,2,0.7666666666666666
+capture date,multispectral:full,p2,3,0.7611111111111111
+capture date,multispectral:full,p2,4,0.8077777777777777
+capture date,multispectral:full,p3,0,0.6426984126984127
+capture date,multispectral:full,p3,1,0.7263305322128852
+capture date,multispectral:full,p3,2,0.7818681318681319
+capture date,multispectral:full,p3,3,0.7120634920634921
+capture date,multispectral:full,p3,4,0.65
+capture date,multispectral:full,p4,0,0.7104761904761905
+capture date,multispectral:full,p4,1,0.7369614512471655
+capture date,multispectral:full,p4,2,0.7418650793650793
+capture date,multispectral:full,p4,3,0.6493650793650793
+capture date,multispectral:full,p4,4,0.7900226757369614
+capture date,multispectral:full,p5,0,0.5544444444444444
+capture date,multispectral:full,p5,1,0.8013888888888889
+capture date,multispectral:full,p5,2,0.7827380952380951
+capture date,multispectral:full,p5,3,0.6042857142857142
+capture date,multispectral:full,p5,4,0.7626984126984127
+capture date,multispectral:full,p6,0,0.7988095238095239
+capture date,multispectral:full,p6,1,0.6662946428571428
+capture date,multispectral:full,p6,2,0.7306547619047619
+capture date,multispectral:full,p6,3,0.6543417366946779
+capture date,multispectral:full,p6,4,0.826007326007326
+capture date,multispectral:full,p7,0,0.8175595238095238
+capture date,multispectral:full,p7,1,0.7650297619047619
+capture date,multispectral:full,p7,2,0.5962121212121212
+capture date,multispectral:full,p7,3,0.7517857142857143
+capture date,multispectral:full,p7,4,0.7422222222222223
+capture date,multispectral:full,p8,0,0.7666666666666666
+capture date,multispectral:full,p8,1,0.6194444444444445
+capture date,multispectral:full,p8,2,0.7385416666666667
+capture date,multispectral:full,p8,3,0.7494444444444444
+capture date,multispectral:full,p8,4,0.7836507936507936
+capture date,multispectral:full,p9,0,0.8033333333333332
+capture date,multispectral:full,p9,1,0.7486607142857142
+capture date,multispectral:full,p9,2,0.7507936507936507
+capture date,multispectral:full,p9,3,0.7264880952380952
+capture date,multispectral:full,p9,4,0.7416666666666665
+capture date,sound:full,p0,0,0.9177777777777777
+capture date,sound:full,p0,1,0.7497619047619047
+capture date,sound:full,p0,2,0.7867647058823529
+capture date,sound:full,p0,3,0.8933333333333332
+capture date,sound:full,p0,4,0.880952380952381
+capture date,sound:full,p1,0,0.8428571428571429
+capture date,sound:full,p1,1,0.826530612244898
+capture date,sound:full,p1,2,0.8107142857142858
+capture date,sound:full,p1,3,0.8504464285714286
+capture date,sound:full,p1,4,0.9
+capture date,sound:full,p2,0,0.8055555555555556
+capture date,sound:full,p2,1,0.8142857142857144
+capture date,sound:full,p2,2,0.8597222222222222
+capture date,sound:full,p2,3,0.8427777777777777
+capture date,sound:full,p2,4,0.8833333333333333
+capture date,sound:full,p3,0,0.8861111111111111
+capture date,sound:full,p3,1,0.8837535014005602
+capture date,sound:full,p3,2,0.9697802197802198
+capture date,sound:full,p3,3,0.7899999999999999
+capture date,sound:full,p3,4,0.8555555555555556
+capture date,sound:full,p4,0,0.8155555555555556
+capture date,sound:full,p4,1,0.9206349206349207
+capture date,sound:full,p4,2,0.8134259259259259
+capture date,sound:full,p4,3,0.8944444444444445
+capture date,sound:full,p4,4,0.8826530612244898
+capture date,sound:full,p5,0,0.8611111111111112
+capture date,sound:full,p5,1,1.0
+capture date,sound:full,p5,2,0.8934523809523809
+capture date,sound:full,p5,3,0.7626984126984127
+capture date,sound:full,p5,4,0.900952380952381
+capture date,sound:full,p6,0,0.9285714285714286
+capture date,sound:full,p6,1,0.896875
+capture date,sound:full,p6,2,0.9104166666666667
+capture date,sound:full,p6,3,0.8980392156862744
+capture date,sound:full,p6,4,0.9358974358974359
+capture date,sound:full,p7,0,0.9342261904761905
+capture date,sound:full,p7,1,0.928125
+capture date,sound:full,p7,2,0.8522727272727273
+capture date,sound:full,p7,3,0.843452380952381
+capture date,sound:full,p7,4,0.9
+capture date,sound:full,p8,0,0.8489583333333334
+capture date,sound:full,p8,1,0.7244791666666667
+capture date,sound:full,p8,2,0.8776041666666666
+capture date,sound:full,p8,3,0.8422222222222222
+capture date,sound:full,p8,4,1.0
+capture date,sound:full,p9,0,0.9166666666666666
+capture date,sound:full,p9,1,0.8708333333333333
+capture date,sound:full,p9,2,0.8620634920634921
+capture date,sound:full,p9,3,0.8321428571428571
+capture date,sound:full,p9,4,0.8869047619047619
+capture date,rgb:hc,p0,0,0.509920634920635
+capture date,rgb:hc,p0,1,0.5307936507936508
+capture date,rgb:hc,p0,2,0.6225490196078431
+capture date,rgb:hc,p0,3,0.6092063492063493
+capture date,rgb:hc,p0,4,0.4966666666666667
+capture date,rgb:hc,p1,0,0.48571428571428577
+capture date,rgb:hc,p1,1,0.44931972789115654
+capture date,rgb:hc,p1,2,0.6976190476190476
+capture date,rgb:hc,p1,3,0.5566964285714286
+capture date,rgb:hc,p1,4,0.5896825396825397
+capture date,rgb:hc,p2,0,0.5666666666666667
+capture date,rgb:hc,p2,1,0.430952380952381
+capture date,rgb:hc,p2,2,0.6722222222222222
+capture date,rgb:hc,p2,3,0.5383333333333334
+capture date,rgb:hc,p2,4,0.45111111111111113
+capture date,rgb:hc,p3,0,0.4488888888888889
+capture date,rgb:hc,p3,1,0.5287114845938374
+capture date,rgb:hc,p3,2,0.56007326007326
+capture date,rgb:hc,p3,3,0.4242857142857143
+capture date,rgb:hc,p3,4,0.5977777777777777
+capture date,rgb:hc,p4,0,0.612063492063492
+capture date,rgb:hc,p4,1,0.5379818594104309
+capture date,rgb:hc,p4,2,0.47347883597883594
+capture date,rgb:hc,p4,3,0.5277777777777778
+capture date,rgb:hc,p4,4,0.5981292517006802
+capture date,rgb:hc,p5,0,0.5933333333333334
+capture date,rgb:hc,p5,1,0.6930555555555555
+capture date,rgb:hc,p5,2,0.4551587301587302
+capture date,rgb:hc,p5,3,0.45761904761904765
+capture date,rgb:hc,p5,4,0.6611111111111111
+capture date,rgb:hc,p6,0,0.4880952380952381
+capture date,rgb:hc,p6,1,0.6180803571428571
+capture date,rgb:hc,p6,2,0.4889880952380953
+capture date,rgb:hc,p6,3,0.46960784313725484
+capture date,rgb:hc,p6,4,0.6587912087912087
+capture date,rgb:hc,p7,0,0.5342261904761905
+capture date,rgb:hc,p7,1,0.5354166666666667
+capture date,rgb:hc,p7,2,0.5777777777777777
+capture date,rgb:hc,p7,3,0.6875
+capture date,rgb:hc,p7,4,0.4822222222222222
+capture date,rgb:hc,p8,0,0.47239583333333335
+capture date,rgb:hc,p8,1,0.6449652777777778
+capture date,rgb:hc,p8,2,0.49635416666666665
+capture date,rgb:hc,p8,3,0.5021428571428572
+capture date,rgb:hc,p8,4,0.6012698412698413
+capture date,rgb:hc,p9,0,0.5805555555555555
+capture date,rgb:hc,p9,1,0.5253472222222222
+capture date,rgb:hc,p9,2,0.652063492063492
+capture date,rgb:hc,p9,3,0.5296130952380952
+capture date,rgb:hc,p9,4,0.5488095238095239
+capture date,rgb:effnet,p0,0,0.5744444444444443
+capture date,rgb:effnet,p0,1,0.4773015873015873
+capture date,rgb:effnet,p0,2,0.4485294117647059
+capture date,rgb:effnet,p0,3,0.5920634920634921
+capture date,rgb:effnet,p0,4,0.6233333333333333
+capture date,rgb:effnet,p1,0,0.45
+capture date,rgb:effnet,p1,1,0.5362244897959184
+capture date,rgb:effnet,p1,2,0.46071428571428574
+capture date,rgb:effnet,p1,3,0.5900297619047619
+capture date,rgb:effnet,p1,4,0.6015873015873016
+capture date,rgb:effnet,p2,0,0.5509259259259259
+capture date,rgb:effnet,p2,1,0.4142857142857143
+capture date,rgb:effnet,p2,2,0.648611111111111
+capture date,rgb:effnet,p2,3,0.5955555555555556
+capture date,rgb:effnet,p2,4,0.6744444444444445
+capture date,rgb:effnet,p3,0,0.4983333333333333
+capture date,rgb:effnet,p3,1,0.4533613445378151
+capture date,rgb:effnet,p3,2,0.6542124542124541
+capture date,rgb:effnet,p3,3,0.4566666666666666
+capture date,rgb:effnet,p3,4,0.6177777777777778
+capture date,rgb:effnet,p4,0,0.7577777777777777
+capture date,rgb:effnet,p4,1,0.6757369614512472
+capture date,rgb:effnet,p4,2,0.5146825396825396
+capture date,rgb:effnet,p4,3,0.4477777777777778
+capture date,rgb:effnet,p4,4,0.5383219954648526
+capture date,rgb:effnet,p5,0,0.5177777777777777
+capture date,rgb:effnet,p5,1,0.5680555555555555
+capture date,rgb:effnet,p5,2,0.6613095238095239
+capture date,rgb:effnet,p5,3,0.5576190476190476
+capture date,rgb:effnet,p5,4,0.5196825396825396
+capture date,rgb:effnet,p6,0,0.7142857142857143
+capture date,rgb:effnet,p6,1,0.5924107142857142
+capture date,rgb:effnet,p6,2,0.5833333333333333
+capture date,rgb:effnet,p6,3,0.38473389355742293
+capture date,rgb:effnet,p6,4,0.6813186813186813
+capture date,rgb:effnet,p7,0,0.6727678571428571
+capture date,rgb:effnet,p7,1,0.5708333333333333
+capture date,rgb:effnet,p7,2,0.55
+capture date,rgb:effnet,p7,3,0.5857142857142856
+capture date,rgb:effnet,p7,4,0.5788888888888889
+capture date,rgb:effnet,p8,0,0.4515625
+capture date,rgb:effnet,p8,1,0.5159722222222223
+capture date,rgb:effnet,p8,2,0.5708333333333333
+capture date,rgb:effnet,p8,3,0.5722222222222222
+capture date,rgb:effnet,p8,4,0.6926984126984126
+capture date,rgb:effnet,p9,0,0.6238888888888888
+capture date,rgb:effnet,p9,1,0.42976190476190473
+capture date,rgb:effnet,p9,2,0.5261904761904762
+capture date,rgb:effnet,p9,3,0.5822916666666667
+capture date,rgb:effnet,p9,4,0.7059523809523809
+capture date,label only,p0,0,0.10666666666666667
+capture date,label only,p0,1,0.17777777777777776
+capture date,label only,p0,2,0.14705882352941177
+capture date,label only,p0,3,0.17777777777777776
+capture date,label only,p0,4,0.16666666666666666
+capture date,label only,p1,0,0.07142857142857142
+capture date,label only,p1,1,0.07142857142857142
+capture date,label only,p1,2,0.125
+capture date,label only,p1,3,0.09375
+capture date,label only,p1,4,0.1111111111111111
+capture date,label only,p2,0,0.2
+capture date,label only,p2,1,0.11666666666666667
+capture date,label only,p2,2,0.22916666666666666
+capture date,label only,p2,3,0.2
+capture date,label only,p2,4,0.06666666666666667
+capture date,label only,p3,0,0.13333333333333333
+capture date,label only,p3,1,0.0784313725490196
+capture date,label only,p3,2,0.20512820512820512
+capture date,label only,p3,3,0.08888888888888888
+capture date,label only,p3,4,0.13333333333333333
+capture date,label only,p4,0,0.1111111111111111
+capture date,label only,p4,1,0.14285714285714285
+capture date,label only,p4,2,0.16666666666666666
+capture date,label only,p4,3,0.17777777777777776
+capture date,label only,p4,4,0.21428571428571427
+capture date,label only,p5,0,0.17777777777777776
+capture date,label only,p5,1,0.15625
+capture date,label only,p5,2,0.17857142857142858
+capture date,label only,p5,3,0.2
+capture date,label only,p5,4,0.17777777777777776
+capture date,label only,p6,0,0.11904761904761904
+capture date,label only,p6,1,0.0625
+capture date,label only,p6,2,0.125
+capture date,label only,p6,3,0.0980392156862745
+capture date,label only,p6,4,0.23076923076923078
+capture date,label only,p7,0,0.1875
+capture date,label only,p7,1,0.1875
+capture date,label only,p7,2,0.11666666666666667
+capture date,label only,p7,3,0.10714285714285714
+capture date,label only,p7,4,0.1111111111111111
+capture date,label only,p8,0,0.1875
+capture date,label only,p8,1,0.15416666666666667
+capture date,label only,p8,2,0.171875
+capture date,label only,p8,3,0.1
+capture date,label only,p8,4,0.06666666666666667
+capture date,label only,p9,0,0.13333333333333333
+capture date,label only,p9,1,0.125
+capture date,label only,p9,2,0.10666666666666667
+capture date,label only,p9,3,0.14583333333333331
+capture date,label only,p9,4,0.14285714285714285
+capture date | Unripe,thermal:full,p0,0,0.9415178571428572
+capture date | Unripe,thermal:full,p0,1,0.7430555555555557
+capture date | Unripe,thermal:full,p0,2,0.6979166666666667
+capture date | Unripe,thermal:full,p0,3,0.8081632653061225
+capture date | Unripe,thermal:full,p0,4,0.7857142857142857
+capture date | Unripe,thermal:full,p1,0,0.8277777777777778
+capture date | Unripe,thermal:full,p1,1,0.7712585034013605
+capture date | Unripe,thermal:full,p1,2,0.9761904761904763
+capture date | Unripe,thermal:full,p1,3,0.6726190476190477
+capture date | Unripe,thermal:full,p1,4,0.8353174603174603
+capture date | Unripe,thermal:full,p2,0,0.7222222222222222
+capture date | Unripe,thermal:full,p2,1,0.8214285714285714
+capture date | Unripe,thermal:full,p2,2,0.8476190476190476
+capture date | Unripe,thermal:full,p2,3,0.6928571428571428
+capture date | Unripe,thermal:full,p2,4,0.7104166666666667
+capture date | Unripe,thermal:full,p3,0,0.8708333333333332
+capture date | Unripe,thermal:full,p3,1,0.8700680272108843
+capture date | Unripe,thermal:full,p3,2,0.6377551020408163
+capture date | Unripe,thermal:full,p3,3,0.7916666666666667
+capture date | Unripe,thermal:full,p3,4,0.7722222222222221
+capture date | Unripe,thermal:full,p4,0,0.7714285714285714
+capture date | Unripe,thermal:full,p4,1,0.780952380952381
+capture date | Unripe,thermal:full,p4,2,0.8137755102040816
+capture date | Unripe,thermal:full,p4,3,0.7510204081632653
+capture date | Unripe,thermal:full,p4,4,0.8526785714285714
+capture date | Unripe,thermal:full,p5,0,0.7642857142857142
+capture date | Unripe,thermal:full,p5,1,0.7380952380952381
+capture date | Unripe,thermal:full,p5,2,0.826984126984127
+capture date | Unripe,thermal:full,p5,3,0.8367346938775511
+capture date | Unripe,thermal:full,p5,4,0.8826530612244898
+capture date | Unripe,thermal:full,p6,0,0.7952380952380952
+capture date | Unripe,thermal:full,p6,1,0.8816964285714286
+capture date | Unripe,thermal:full,p6,2,0.8875
+capture date | Unripe,thermal:full,p6,3,0.6139455782312926
+capture date | Unripe,thermal:full,p6,4,0.8611111111111112
+capture date | Unripe,thermal:full,p7,0,0.7523809523809524
+capture date | Unripe,thermal:full,p7,1,0.6583333333333333
+capture date | Unripe,thermal:full,p7,2,0.6534090909090908
+capture date | Unripe,thermal:full,p7,3,0.8809523809523808
+capture date | Unripe,thermal:full,p7,4,0.8714285714285716
+capture date | Unripe,thermal:full,p8,0,0.8444444444444444
+capture date | Unripe,thermal:full,p8,1,0.7797619047619048
+capture date | Unripe,thermal:full,p8,2,0.8020833333333333
+capture date | Unripe,thermal:full,p8,3,0.771875
+capture date | Unripe,thermal:full,p8,4,0.8010204081632654
+capture date | Unripe,thermal:full,p9,0,0.7135416666666666
+capture date | Unripe,thermal:full,p9,1,0.8904761904761903
+capture date | Unripe,thermal:full,p9,2,0.822108843537415
+capture date | Unripe,thermal:full,p9,3,0.8071428571428572
+capture date | Unripe,thermal:full,p9,4,0.6312500000000001
+capture date | Unripe,multispectral:full,p0,0,0.7330357142857142
+capture date | Unripe,multispectral:full,p0,1,0.7361111111111112
+capture date | Unripe,multispectral:full,p0,2,0.8385416666666666
+capture date | Unripe,multispectral:full,p0,3,0.5816326530612245
+capture date | Unripe,multispectral:full,p0,4,0.7023809523809524
+capture date | Unripe,multispectral:full,p1,0,0.7861111111111111
+capture date | Unripe,multispectral:full,p1,1,0.6377551020408163
+capture date | Unripe,multispectral:full,p1,2,0.8154761904761905
+capture date | Unripe,multispectral:full,p1,3,0.8675595238095238
+capture date | Unripe,multispectral:full,p1,4,0.7380952380952381
+capture date | Unripe,multispectral:full,p2,0,0.7619047619047619
+capture date | Unripe,multispectral:full,p2,1,0.7818452380952381
+capture date | Unripe,multispectral:full,p2,2,0.7285714285714286
+capture date | Unripe,multispectral:full,p2,3,0.8261904761904761
+capture date | Unripe,multispectral:full,p2,4,0.8916666666666666
+capture date | Unripe,multispectral:full,p3,0,0.8484126984126984
+capture date | Unripe,multispectral:full,p3,1,0.7020408163265307
+capture date | Unripe,multispectral:full,p3,2,0.7474489795918368
+capture date | Unripe,multispectral:full,p3,3,0.7291666666666666
+capture date | Unripe,multispectral:full,p3,4,0.7611111111111111
+capture date | Unripe,multispectral:full,p4,0,0.8010204081632653
+capture date | Unripe,multispectral:full,p4,1,0.6365079365079366
+capture date | Unripe,multispectral:full,p4,2,0.8566326530612244
+capture date | Unripe,multispectral:full,p4,3,0.8119047619047619
+capture date | Unripe,multispectral:full,p4,4,0.7762896825396826
+capture date | Unripe,multispectral:full,p5,0,0.7142857142857144
+capture date | Unripe,multispectral:full,p5,1,0.8273809523809523
+capture date | Unripe,multispectral:full,p5,2,0.6726190476190477
+capture date | Unripe,multispectral:full,p5,3,0.6938775510204083
+capture date | Unripe,multispectral:full,p5,4,0.6071428571428571
+capture date | Unripe,multispectral:full,p6,0,0.5904761904761905
+capture date | Unripe,multispectral:full,p6,1,0.7828869047619047
+capture date | Unripe,multispectral:full,p6,2,0.6071428571428571
+capture date | Unripe,multispectral:full,p6,3,0.7380952380952381
+capture date | Unripe,multispectral:full,p6,4,0.8452380952380952
+capture date | Unripe,multispectral:full,p7,0,0.7428571428571429
+capture date | Unripe,multispectral:full,p7,1,0.8175595238095238
+capture date | Unripe,multispectral:full,p7,2,0.7064393939393939
+capture date | Unripe,multispectral:full,p7,3,0.6964285714285714
+capture date | Unripe,multispectral:full,p7,4,0.857142857142857
+capture date | Unripe,multispectral:full,p8,0,0.7333333333333334
+capture date | Unripe,multispectral:full,p8,1,0.7896825396825397
+capture date | Unripe,multispectral:full,p8,2,0.7239583333333333
+capture date | Unripe,multispectral:full,p8,3,0.878125
+capture date | Unripe,multispectral:full,p8,4,0.641156462585034
+capture date | Unripe,multispectral:full,p9,0,0.690625
+capture date | Unripe,multispectral:full,p9,1,0.6873015873015873
+capture date | Unripe,multispectral:full,p9,2,0.8639455782312925
+capture date | Unripe,multispectral:full,p9,3,0.8010204081632654
+capture date | Unripe,multispectral:full,p9,4,0.8666666666666667
+capture date | Unripe,sound:full,p0,0,0.8321428571428572
+capture date | Unripe,sound:full,p0,1,0.8541666666666666
+capture date | Unripe,sound:full,p0,2,0.828125
+capture date | Unripe,sound:full,p0,3,0.9857142857142858
+capture date | Unripe,sound:full,p0,4,0.8724489795918368
+capture date | Unripe,sound:full,p1,0,0.9722222222222223
+capture date | Unripe,sound:full,p1,1,0.6760204081632654
+capture date | Unripe,sound:full,p1,2,0.9428571428571428
+capture date | Unripe,sound:full,p1,3,0.8571428571428572
+capture date | Unripe,sound:full,p1,4,0.9345238095238096
+capture date | Unripe,sound:full,p2,0,0.9761904761904762
+capture date | Unripe,sound:full,p2,1,0.8392857142857143
+capture date | Unripe,sound:full,p2,2,0.9523809523809524
+capture date | Unripe,sound:full,p2,3,0.8107142857142857
+capture date | Unripe,sound:full,p2,4,0.94375
+capture date | Unripe,sound:full,p3,0,0.9458333333333333
+capture date | Unripe,sound:full,p3,1,0.979591836734694
+capture date | Unripe,sound:full,p3,2,0.8188775510204083
+capture date | Unripe,sound:full,p3,3,0.7395833333333333
+capture date | Unripe,sound:full,p3,4,1.0
+capture date | Unripe,sound:full,p4,0,0.9714285714285714
+capture date | Unripe,sound:full,p4,1,0.9365079365079366
+capture date | Unripe,sound:full,p4,2,0.9535714285714285
+capture date | Unripe,sound:full,p4,3,0.9761904761904763
+capture date | Unripe,sound:full,p4,4,0.7946428571428572
+capture date | Unripe,sound:full,p5,0,0.7857142857142857
+capture date | Unripe,sound:full,p5,1,1.0
+capture date | Unripe,sound:full,p5,2,0.9535714285714285
+capture date | Unripe,sound:full,p5,3,0.8843537414965986
+capture date | Unripe,sound:full,p5,4,0.9591836734693878
+capture date | Unripe,sound:full,p6,0,0.9857142857142858
+capture date | Unripe,sound:full,p6,1,1.0
+capture date | Unripe,sound:full,p6,2,0.875
+capture date | Unripe,sound:full,p6,3,0.8523809523809524
+capture date | Unripe,sound:full,p6,4,1.0
+capture date | Unripe,sound:full,p7,0,1.0
+capture date | Unripe,sound:full,p7,1,0.81875
+capture date | Unripe,sound:full,p7,2,0.806344696969697
+capture date | Unripe,sound:full,p7,3,0.9476190476190477
+capture date | Unripe,sound:full,p7,4,1.0
+capture date | Unripe,sound:full,p8,0,0.9305555555555557
+capture date | Unripe,sound:full,p8,1,0.9305555555555556
+capture date | Unripe,sound:full,p8,2,0.734375
+capture date | Unripe,sound:full,p8,3,0.85
+capture date | Unripe,sound:full,p8,4,1.0
+capture date | Unripe,sound:full,p9,0,1.0
+capture date | Unripe,sound:full,p9,1,0.9476190476190477
+capture date | Unripe,sound:full,p9,2,0.9438775510204083
+capture date | Unripe,sound:full,p9,3,0.9591836734693878
+capture date | Unripe,sound:full,p9,4,0.75
+capture date | Unripe,rgb:hc,p0,0,0.6196428571428572
+capture date | Unripe,rgb:hc,p0,1,0.7569444444444443
+capture date | Unripe,rgb:hc,p0,2,0.75
+capture date | Unripe,rgb:hc,p0,3,0.5972789115646259
+capture date | Unripe,rgb:hc,p0,4,0.5391156462585034
+capture date | Unripe,rgb:hc,p1,0,0.725
+capture date | Unripe,rgb:hc,p1,1,0.5306122448979592
+capture date | Unripe,rgb:hc,p1,2,0.7976190476190476
+capture date | Unripe,rgb:hc,p1,3,0.6029761904761904
+capture date | Unripe,rgb:hc,p1,4,0.8273809523809524
+capture date | Unripe,rgb:hc,p2,0,0.7797619047619048
+capture date | Unripe,rgb:hc,p2,1,0.6363095238095238
+capture date | Unripe,rgb:hc,p2,2,0.8761904761904763
+capture date | Unripe,rgb:hc,p2,3,0.5702380952380953
+capture date | Unripe,rgb:hc,p2,4,0.5520833333333333
+capture date | Unripe,rgb:hc,p3,0,0.8375
+capture date | Unripe,rgb:hc,p3,1,0.8173469387755102
+capture date | Unripe,rgb:hc,p3,2,0.6377551020408163
+capture date | Unripe,rgb:hc,p3,3,0.6666666666666666
+capture date | Unripe,rgb:hc,p3,4,0.7527777777777778
+capture date | Unripe,rgb:hc,p4,0,0.735374149659864
+capture date | Unripe,rgb:hc,p4,1,0.6841269841269841
+capture date | Unripe,rgb:hc,p4,2,0.6627551020408163
+capture date | Unripe,rgb:hc,p4,3,0.7200680272108844
+capture date | Unripe,rgb:hc,p4,4,0.65625
+capture date | Unripe,rgb:hc,p5,0,0.7738095238095238
+capture date | Unripe,rgb:hc,p5,1,0.7281746031746031
+capture date | Unripe,rgb:hc,p5,2,0.5353174603174603
+capture date | Unripe,rgb:hc,p5,3,0.7448979591836734
+capture date | Unripe,rgb:hc,p5,4,0.673469387755102
+capture date | Unripe,rgb:hc,p6,0,0.6476190476190476
+capture date | Unripe,rgb:hc,p6,1,0.7119047619047619
+capture date | Unripe,rgb:hc,p6,2,0.5946428571428571
+capture date | Unripe,rgb:hc,p6,3,0.6428571428571429
+capture date | Unripe,rgb:hc,p6,4,0.7523809523809524
+capture date | Unripe,rgb:hc,p7,0,0.5476190476190477
+capture date | Unripe,rgb:hc,p7,1,0.6208333333333333
+capture date | Unripe,rgb:hc,p7,2,0.6302083333333333
+capture date | Unripe,rgb:hc,p7,3,0.8880952380952379
+capture date | Unripe,rgb:hc,p7,4,0.819047619047619
+capture date | Unripe,rgb:hc,p8,0,0.6124999999999999
+capture date | Unripe,rgb:hc,p8,1,0.7222222222222222
+capture date | Unripe,rgb:hc,p8,2,0.5883928571428572
+capture date | Unripe,rgb:hc,p8,3,0.565625
+capture date | Unripe,rgb:hc,p8,4,0.6819727891156464
+capture date | Unripe,rgb:hc,p9,0,0.5989583333333333
+capture date | Unripe,rgb:hc,p9,1,0.8333333333333333
+capture date | Unripe,rgb:hc,p9,2,0.6993197278911564
+capture date | Unripe,rgb:hc,p9,3,0.7081632653061225
+capture date | Unripe,rgb:hc,p9,4,0.5395833333333333
+capture date | Unripe,rgb:effnet,p0,0,0.6125
+capture date | Unripe,rgb:effnet,p0,1,0.7291666666666666
+capture date | Unripe,rgb:effnet,p0,2,0.5989583333333334
+capture date | Unripe,rgb:effnet,p0,3,0.6054421768707483
+capture date | Unripe,rgb:effnet,p0,4,0.8571428571428571
+capture date | Unripe,rgb:effnet,p1,0,0.6083333333333333
+capture date | Unripe,rgb:effnet,p1,1,0.5850340136054422
+capture date | Unripe,rgb:effnet,p1,2,0.7999999999999999
+capture date | Unripe,rgb:effnet,p1,3,0.6175595238095238
+capture date | Unripe,rgb:effnet,p1,4,0.8134920634920636
+capture date | Unripe,rgb:effnet,p2,0,0.7996031746031746
+capture date | Unripe,rgb:effnet,p2,1,0.5946428571428571
+capture date | Unripe,rgb:effnet,p2,2,0.8095238095238094
+capture date | Unripe,rgb:effnet,p2,3,0.8714285714285713
+capture date | Unripe,rgb:effnet,p2,4,0.575
+capture date | Unripe,rgb:effnet,p3,0,0.7458333333333332
+capture date | Unripe,rgb:effnet,p3,1,0.6472789115646258
+capture date | Unripe,rgb:effnet,p3,2,0.8316326530612245
+capture date | Unripe,rgb:effnet,p3,3,0.6354166666666667
+capture date | Unripe,rgb:effnet,p3,4,0.8472222222222223
+capture date | Unripe,rgb:effnet,p4,0,0.7071428571428572
+capture date | Unripe,rgb:effnet,p4,1,0.7047619047619047
+capture date | Unripe,rgb:effnet,p4,2,0.7448979591836735
+capture date | Unripe,rgb:effnet,p4,3,0.6452380952380953
+capture date | Unripe,rgb:effnet,p4,4,0.6200396825396826
+capture date | Unripe,rgb:effnet,p5,0,0.7261904761904763
+capture date | Unripe,rgb:effnet,p5,1,0.6845238095238095
+capture date | Unripe,rgb:effnet,p5,2,0.6166666666666666
+capture date | Unripe,rgb:effnet,p5,3,0.7687074829931974
+capture date | Unripe,rgb:effnet,p5,4,0.6173469387755102
+capture date | Unripe,rgb:effnet,p6,0,0.619047619047619
+capture date | Unripe,rgb:effnet,p6,1,0.5732142857142857
+capture date | Unripe,rgb:effnet,p6,2,0.7041666666666666
+capture date | Unripe,rgb:effnet,p6,3,0.6819727891156463
+capture date | Unripe,rgb:effnet,p6,4,0.7400793650793651
+capture date | Unripe,rgb:effnet,p7,0,0.7047619047619048
+capture date | Unripe,rgb:effnet,p7,1,0.7250000000000001
+capture date | Unripe,rgb:effnet,p7,2,0.6666666666666666
+capture date | Unripe,rgb:effnet,p7,3,0.6571428571428573
+capture date | Unripe,rgb:effnet,p7,4,0.7047619047619048
+capture date | Unripe,rgb:effnet,p8,0,0.8486111111111111
+capture date | Unripe,rgb:effnet,p8,1,0.6507936507936508
+capture date | Unripe,rgb:effnet,p8,2,0.7708333333333333
+capture date | Unripe,rgb:effnet,p8,3,0.7375
+capture date | Unripe,rgb:effnet,p8,4,0.729591836734694
+capture date | Unripe,rgb:effnet,p9,0,0.5760416666666667
+capture date | Unripe,rgb:effnet,p9,1,0.6047619047619047
+capture date | Unripe,rgb:effnet,p9,2,0.9438775510204083
+capture date | Unripe,rgb:effnet,p9,3,0.6571428571428571
+capture date | Unripe,rgb:effnet,p9,4,0.7875
+capture date | Ripe or Overripe,thermal:full,p0,0,1.0
+capture date | Ripe or Overripe,thermal:full,p0,1,0.6363636363636364
+capture date | Ripe or Overripe,thermal:full,p0,2,0.75
+capture date | Ripe or Overripe,thermal:full,p0,3,0.9333333333333332
+capture date | Ripe or Overripe,thermal:full,p0,4,1.0
+capture date | Ripe or Overripe,thermal:full,p1,0,0.8833333333333332
+capture date | Ripe or Overripe,thermal:full,p1,1,0.8518518518518517
+capture date | Ripe or Overripe,thermal:full,p1,2,0.8796296296296297
+capture date | Ripe or Overripe,thermal:full,p1,3,0.8333333333333333
+capture date | Ripe or Overripe,thermal:full,p1,4,0.7962962962962963
+capture date | Ripe or Overripe,thermal:full,p2,0,0.8
+capture date | Ripe or Overripe,thermal:full,p2,1,0.6916666666666667
+capture date | Ripe or Overripe,thermal:full,p2,2,0.6523809523809524
+capture date | Ripe or Overripe,thermal:full,p2,3,0.9
+capture date | Ripe or Overripe,thermal:full,p2,4,0.8888888888888888
+capture date | Ripe or Overripe,thermal:full,p3,0,0.7
+capture date | Ripe or Overripe,thermal:full,p3,1,0.8181818181818182
+capture date | Ripe or Overripe,thermal:full,p3,2,0.8291666666666666
+capture date | Ripe or Overripe,thermal:full,p3,3,0.9
+capture date | Ripe or Overripe,thermal:full,p3,4,0.9
+capture date | Ripe or Overripe,thermal:full,p4,0,0.9666666666666666
+capture date | Ripe or Overripe,thermal:full,p4,1,0.9629629629629629
+capture date | Ripe or Overripe,thermal:full,p4,2,0.7638888888888888
+capture date | Ripe or Overripe,thermal:full,p4,3,0.5
+capture date | Ripe or Overripe,thermal:full,p4,4,0.8541666666666666
+capture date | Ripe or Overripe,thermal:full,p5,0,0.9629629629629629
+capture date | Ripe or Overripe,thermal:full,p5,1,0.9696969696969696
+capture date | Ripe or Overripe,thermal:full,p5,2,0.7222222222222222
+capture date | Ripe or Overripe,thermal:full,p5,3,0.7
+capture date | Ripe or Overripe,thermal:full,p5,4,0.8787878787878788
+capture date | Ripe or Overripe,thermal:full,p6,0,0.7666666666666667
+capture date | Ripe or Overripe,thermal:full,p6,1,0.9
+capture date | Ripe or Overripe,thermal:full,p6,2,0.8636363636363636
+capture date | Ripe or Overripe,thermal:full,p6,3,0.7638888888888888
+capture date | Ripe or Overripe,thermal:full,p6,4,1.0
+capture date | Ripe or Overripe,thermal:full,p7,0,0.8888888888888888
+capture date | Ripe or Overripe,thermal:full,p7,1,0.8666666666666666
+capture date | Ripe or Overripe,thermal:full,p7,2,0.7685185185185185
+capture date | Ripe or Overripe,thermal:full,p7,3,0.6296296296296295
+capture date | Ripe or Overripe,thermal:full,p7,4,0.85
+capture date | Ripe or Overripe,thermal:full,p8,0,0.7727272727272727
+capture date | Ripe or Overripe,thermal:full,p8,1,0.798611111111111
+capture date | Ripe or Overripe,thermal:full,p8,2,0.8333333333333334
+capture date | Ripe or Overripe,thermal:full,p8,3,0.9375
+capture date | Ripe or Overripe,thermal:full,p8,4,1.0
+capture date | Ripe or Overripe,thermal:full,p9,0,1.0
+capture date | Ripe or Overripe,thermal:full,p9,1,0.6909090909090909
+capture date | Ripe or Overripe,thermal:full,p9,2,0.9416666666666667
+capture date | Ripe or Overripe,thermal:full,p9,3,0.7222222222222223
+capture date | Ripe or Overripe,thermal:full,p9,4,0.85
+capture date | Ripe or Overripe,multispectral:full,p0,0,0.6416666666666667
+capture date | Ripe or Overripe,multispectral:full,p0,1,0.5151515151515151
+capture date | Ripe or Overripe,multispectral:full,p0,2,0.6590909090909091
+capture date | Ripe or Overripe,multispectral:full,p0,3,0.7833333333333333
+capture date | Ripe or Overripe,multispectral:full,p0,4,0.7166666666666666
+capture date | Ripe or Overripe,multispectral:full,p1,0,0.8166666666666667
+capture date | Ripe or Overripe,multispectral:full,p1,1,0.6944444444444444
+capture date | Ripe or Overripe,multispectral:full,p1,2,0.49074074074074076
+capture date | Ripe or Overripe,multispectral:full,p1,3,0.75
+capture date | Ripe or Overripe,multispectral:full,p1,4,0.824074074074074
+capture date | Ripe or Overripe,multispectral:full,p2,0,0.7666666666666666
+capture date | Ripe or Overripe,multispectral:full,p2,1,0.7416666666666666
+capture date | Ripe or Overripe,multispectral:full,p2,2,0.6452380952380953
+capture date | Ripe or Overripe,multispectral:full,p2,3,0.7833333333333333
+capture date | Ripe or Overripe,multispectral:full,p2,4,0.7129629629629629
+capture date | Ripe or Overripe,multispectral:full,p3,0,0.5333333333333333
+capture date | Ripe or Overripe,multispectral:full,p3,1,0.6060606060606061
+capture date | Ripe or Overripe,multispectral:full,p3,2,0.8208333333333333
+capture date | Ripe or Overripe,multispectral:full,p3,3,0.7166666666666666
+capture date | Ripe or Overripe,multispectral:full,p3,4,0.5833333333333333
+capture date | Ripe or Overripe,multispectral:full,p4,0,0.7166666666666667
+capture date | Ripe or Overripe,multispectral:full,p4,1,0.7407407407407407
+capture date | Ripe or Overripe,multispectral:full,p4,2,0.7013888888888888
+capture date | Ripe or Overripe,multispectral:full,p4,3,0.5757575757575757
+capture date | Ripe or Overripe,multispectral:full,p4,4,0.75
+capture date | Ripe or Overripe,multispectral:full,p5,0,0.5740740740740741
+capture date | Ripe or Overripe,multispectral:full,p5,1,0.6742424242424243
+capture date | Ripe or Overripe,multispectral:full,p5,2,0.7037037037037037
+capture date | Ripe or Overripe,multispectral:full,p5,3,0.58
+capture date | Ripe or Overripe,multispectral:full,p5,4,0.8181818181818182
+capture date | Ripe or Overripe,multispectral:full,p6,0,0.8666666666666666
+capture date | Ripe or Overripe,multispectral:full,p6,1,0.75
+capture date | Ripe or Overripe,multispectral:full,p6,2,0.8030303030303029
+capture date | Ripe or Overripe,multispectral:full,p6,3,0.5736111111111111
+capture date | Ripe or Overripe,multispectral:full,p6,4,0.7142857142857143
+capture date | Ripe or Overripe,multispectral:full,p7,0,0.7222222222222222
+capture date | Ripe or Overripe,multispectral:full,p7,1,0.8333333333333333
+capture date | Ripe or Overripe,multispectral:full,p7,2,0.4722222222222222
+capture date | Ripe or Overripe,multispectral:full,p7,3,0.6944444444444444
+capture date | Ripe or Overripe,multispectral:full,p7,4,0.7
+capture date | Ripe or Overripe,multispectral:full,p8,0,0.8181818181818182
+capture date | Ripe or Overripe,multispectral:full,p8,1,0.5625
+capture date | Ripe or Overripe,multispectral:full,p8,2,0.5555555555555556
+capture date | Ripe or Overripe,multispectral:full,p8,3,0.7291666666666667
+capture date | Ripe or Overripe,multispectral:full,p8,4,0.585
+capture date | Ripe or Overripe,multispectral:full,p9,0,0.9351851851851851
+capture date | Ripe or Overripe,multispectral:full,p9,1,0.7545454545454546
+capture date | Ripe or Overripe,multispectral:full,p9,2,0.7883333333333333
+capture date | Ripe or Overripe,multispectral:full,p9,3,0.4861111111111111
+capture date | Ripe or Overripe,multispectral:full,p9,4,0.5791666666666666
+capture date | Ripe or Overripe,sound:full,p0,0,0.7966666666666666
+capture date | Ripe or Overripe,sound:full,p0,1,0.606060606060606
+capture date | Ripe or Overripe,sound:full,p0,2,0.8181818181818182
+capture date | Ripe or Overripe,sound:full,p0,3,0.9166666666666666
+capture date | Ripe or Overripe,sound:full,p0,4,0.875
+capture date | Ripe or Overripe,sound:full,p1,0,0.9
+capture date | Ripe or Overripe,sound:full,p1,1,0.7962962962962963
+capture date | Ripe or Overripe,sound:full,p1,2,0.712962962962963
+capture date | Ripe or Overripe,sound:full,p1,3,0.7166666666666666
+capture date | Ripe or Overripe,sound:full,p1,4,0.8518518518518517
+capture date | Ripe or Overripe,sound:full,p2,0,0.75
+capture date | Ripe or Overripe,sound:full,p2,1,0.8
+capture date | Ripe or Overripe,sound:full,p2,2,0.7238095238095239
+capture date | Ripe or Overripe,sound:full,p2,3,0.8333333333333333
+capture date | Ripe or Overripe,sound:full,p2,4,0.7962962962962963
+capture date | Ripe or Overripe,sound:full,p3,0,0.8166666666666667
+capture date | Ripe or Overripe,sound:full,p3,1,0.7575757575757575
+capture date | Ripe or Overripe,sound:full,p3,2,0.9125
+capture date | Ripe or Overripe,sound:full,p3,3,0.75
+capture date | Ripe or Overripe,sound:full,p3,4,0.8
+capture date | Ripe or Overripe,sound:full,p4,0,0.7666666666666666
+capture date | Ripe or Overripe,sound:full,p4,1,0.8518518518518517
+capture date | Ripe or Overripe,sound:full,p4,2,0.7013888888888888
+capture date | Ripe or Overripe,sound:full,p4,3,0.6818181818181818
+capture date | Ripe or Overripe,sound:full,p4,4,0.875
+capture date | Ripe or Overripe,sound:full,p5,0,0.9444444444444444
+capture date | Ripe or Overripe,sound:full,p5,1,0.9090909090909091
+capture date | Ripe or Overripe,sound:full,p5,2,0.7592592592592592
+capture date | Ripe or Overripe,sound:full,p5,3,0.75
+capture date | Ripe or Overripe,sound:full,p5,4,0.7954545454545454
+capture date | Ripe or Overripe,sound:full,p6,0,0.875
+capture date | Ripe or Overripe,sound:full,p6,1,0.9
+capture date | Ripe or Overripe,sound:full,p6,2,0.8333333333333333
+capture date | Ripe or Overripe,sound:full,p6,3,0.7333333333333334
+capture date | Ripe or Overripe,sound:full,p6,4,0.8571428571428571
+capture date | Ripe or Overripe,sound:full,p7,0,0.736111111111111
+capture date | Ripe or Overripe,sound:full,p7,1,0.9
+capture date | Ripe or Overripe,sound:full,p7,2,0.6851851851851851
+capture date | Ripe or Overripe,sound:full,p7,3,0.6944444444444444
+capture date | Ripe or Overripe,sound:full,p7,4,0.75
+capture date | Ripe or Overripe,sound:full,p8,0,0.8636363636363636
+capture date | Ripe or Overripe,sound:full,p8,1,0.6249999999999999
+capture date | Ripe or Overripe,sound:full,p8,2,0.7962962962962963
+capture date | Ripe or Overripe,sound:full,p8,3,0.8958333333333333
+capture date | Ripe or Overripe,sound:full,p8,4,0.9
+capture date | Ripe or Overripe,sound:full,p9,0,1.0
+capture date | Ripe or Overripe,sound:full,p9,1,0.8636363636363636
+capture date | Ripe or Overripe,sound:full,p9,2,0.85
+capture date | Ripe or Overripe,sound:full,p9,3,0.6527777777777778
+capture date | Ripe or Overripe,sound:full,p9,4,0.7916666666666666
+capture date | Ripe or Overripe,rgb:hc,p0,0,0.3966666666666666
+capture date | Ripe or Overripe,rgb:hc,p0,1,0.4090909090909091
+capture date | Ripe or Overripe,rgb:hc,p0,2,0.6515151515151515
+capture date | Ripe or Overripe,rgb:hc,p0,3,0.7
+capture date | Ripe or Overripe,rgb:hc,p0,4,0.6
+capture date | Ripe or Overripe,rgb:hc,p1,0,0.5666666666666667
+capture date | Ripe or Overripe,rgb:hc,p1,1,0.6018518518518517
+capture date | Ripe or Overripe,rgb:hc,p1,2,0.5185185185185186
+capture date | Ripe or Overripe,rgb:hc,p1,3,0.45
+capture date | Ripe or Overripe,rgb:hc,p1,4,0.6666666666666666
+capture date | Ripe or Overripe,rgb:hc,p2,0,0.65
+capture date | Ripe or Overripe,rgb:hc,p2,1,0.375
+capture date | Ripe or Overripe,rgb:hc,p2,2,0.5666666666666667
+capture date | Ripe or Overripe,rgb:hc,p2,3,0.6
+capture date | Ripe or Overripe,rgb:hc,p2,4,0.5092592592592592
+capture date | Ripe or Overripe,rgb:hc,p3,0,0.4333333333333333
+capture date | Ripe or Overripe,rgb:hc,p3,1,0.4621212121212121
+capture date | Ripe or Overripe,rgb:hc,p3,2,0.6291666666666667
+capture date | Ripe or Overripe,rgb:hc,p3,3,0.4416666666666666
+capture date | Ripe or Overripe,rgb:hc,p3,4,0.35
+capture date | Ripe or Overripe,rgb:hc,p4,0,0.65
+capture date | Ripe or Overripe,rgb:hc,p4,1,0.5092592592592592
+capture date | Ripe or Overripe,rgb:hc,p4,2,0.34027777777777773
+capture date | Ripe or Overripe,rgb:hc,p4,3,0.37878787878787884
+capture date | Ripe or Overripe,rgb:hc,p4,4,0.5833333333333333
+capture date | Ripe or Overripe,rgb:hc,p5,0,0.6296296296296295
+capture date | Ripe or Overripe,rgb:hc,p5,1,0.7196969696969697
+capture date | Ripe or Overripe,rgb:hc,p5,2,0.5
+capture date | Ripe or Overripe,rgb:hc,p5,3,0.42000000000000004
+capture date | Ripe or Overripe,rgb:hc,p5,4,0.5757575757575757
+capture date | Ripe or Overripe,rgb:hc,p6,0,0.4833333333333334
+capture date | Ripe or Overripe,rgb:hc,p6,1,0.805
+capture date | Ripe or Overripe,rgb:hc,p6,2,0.5151515151515151
+capture date | Ripe or Overripe,rgb:hc,p6,3,0.3541666666666667
+capture date | Ripe or Overripe,rgb:hc,p6,4,0.7142857142857143
+capture date | Ripe or Overripe,rgb:hc,p7,0,0.4444444444444444
+capture date | Ripe or Overripe,rgb:hc,p7,1,0.625
+capture date | Ripe or Overripe,rgb:hc,p7,2,0.39814814814814814
+capture date | Ripe or Overripe,rgb:hc,p7,3,0.6203703703703703
+capture date | Ripe or Overripe,rgb:hc,p7,4,0.39166666666666666
+capture date | Ripe or Overripe,rgb:hc,p8,0,0.496969696969697
+capture date | Ripe or Overripe,rgb:hc,p8,1,0.46527777777777773
+capture date | Ripe or Overripe,rgb:hc,p8,2,0.45370370370370366
+capture date | Ripe or Overripe,rgb:hc,p8,3,0.65625
+capture date | Ripe or Overripe,rgb:hc,p8,4,0.7
+capture date | Ripe or Overripe,rgb:hc,p9,0,0.6203703703703703
+capture date | Ripe or Overripe,rgb:hc,p9,1,0.41818181818181815
+capture date | Ripe or Overripe,rgb:hc,p9,2,0.63
+capture date | Ripe or Overripe,rgb:hc,p9,3,0.36111111111111116
+capture date | Ripe or Overripe,rgb:hc,p9,4,0.45416666666666666
+capture date | Ripe or Overripe,rgb:effnet,p0,0,0.4416666666666667
+capture date | Ripe or Overripe,rgb:effnet,p0,1,0.3484848484848485
+capture date | Ripe or Overripe,rgb:effnet,p0,2,0.4242424242424242
+capture date | Ripe or Overripe,rgb:effnet,p0,3,0.6083333333333333
+capture date | Ripe or Overripe,rgb:effnet,p0,4,0.6
+capture date | Ripe or Overripe,rgb:effnet,p1,0,0.5833333333333333
+capture date | Ripe or Overripe,rgb:effnet,p1,1,0.5462962962962963
+capture date | Ripe or Overripe,rgb:effnet,p1,2,0.35185185185185186
+capture date | Ripe or Overripe,rgb:effnet,p1,3,0.39166666666666666
+capture date | Ripe or Overripe,rgb:effnet,p1,4,0.5185185185185185
+capture date | Ripe or Overripe,rgb:effnet,p2,0,0.4833333333333333
+capture date | Ripe or Overripe,rgb:effnet,p2,1,0.275
+capture date | Ripe or Overripe,rgb:effnet,p2,2,0.40476190476190477
+capture date | Ripe or Overripe,rgb:effnet,p2,3,0.5833333333333333
+capture date | Ripe or Overripe,rgb:effnet,p2,4,0.6759259259259259
+capture date | Ripe or Overripe,rgb:effnet,p3,0,0.3
+capture date | Ripe or Overripe,rgb:effnet,p3,1,0.303030303030303
+capture date | Ripe or Overripe,rgb:effnet,p3,2,0.6583333333333333
+capture date | Ripe or Overripe,rgb:effnet,p3,3,0.5
+capture date | Ripe or Overripe,rgb:effnet,p3,4,0.4833333333333333
+capture date | Ripe or Overripe,rgb:effnet,p4,0,0.6500000000000001
+capture date | Ripe or Overripe,rgb:effnet,p4,1,0.7407407407407407
+capture date | Ripe or Overripe,rgb:effnet,p4,2,0.4444444444444444
+capture date | Ripe or Overripe,rgb:effnet,p4,3,0.3333333333333333
+capture date | Ripe or Overripe,rgb:effnet,p4,4,0.3958333333333333
+capture date | Ripe or Overripe,rgb:effnet,p5,0,0.2777777777777778
+capture date | Ripe or Overripe,rgb:effnet,p5,1,0.5681818181818182
+capture date | Ripe or Overripe,rgb:effnet,p5,2,0.537037037037037
+capture date | Ripe or Overripe,rgb:effnet,p5,3,0.44000000000000006
+capture date | Ripe or Overripe,rgb:effnet,p5,4,0.4772727272727273
+capture date | Ripe or Overripe,rgb:effnet,p6,0,0.675
+capture date | Ripe or Overripe,rgb:effnet,p6,1,0.65
+capture date | Ripe or Overripe,rgb:effnet,p6,2,0.45454545454545453
+capture date | Ripe or Overripe,rgb:effnet,p6,3,0.27499999999999997
+capture date | Ripe or Overripe,rgb:effnet,p6,4,0.738095238095238
+capture date | Ripe or Overripe,rgb:effnet,p7,0,0.6388888888888888
+capture date | Ripe or Overripe,rgb:effnet,p7,1,0.5416666666666667
+capture date | Ripe or Overripe,rgb:effnet,p7,2,0.4166666666666667
+capture date | Ripe or Overripe,rgb:effnet,p7,3,0.5277777777777778
+capture date | Ripe or Overripe,rgb:effnet,p7,4,0.4416666666666666
+capture date | Ripe or Overripe,rgb:effnet,p8,0,0.37878787878787873
+capture date | Ripe or Overripe,rgb:effnet,p8,1,0.3194444444444444
+capture date | Ripe or Overripe,rgb:effnet,p8,2,0.4907407407407407
+capture date | Ripe or Overripe,rgb:effnet,p8,3,0.5520833333333333
+capture date | Ripe or Overripe,rgb:effnet,p8,4,0.73
+capture date | Ripe or Overripe,rgb:effnet,p9,0,0.6574074074074073
+capture date | Ripe or Overripe,rgb:effnet,p9,1,0.3909090909090909
+capture date | Ripe or Overripe,rgb:effnet,p9,2,0.425
+capture date | Ripe or Overripe,rgb:effnet,p9,3,0.40277777777777773
+capture date | Ripe or Overripe,rgb:effnet,p9,4,0.6041666666666666

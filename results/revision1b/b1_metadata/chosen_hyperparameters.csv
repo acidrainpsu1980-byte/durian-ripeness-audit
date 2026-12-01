@@ -1,0 +1,1151 @@
+model,class_weight,partition,fold,params,task
+M-date,None,p0,0,{'clf__C': 100},
+M-date,None,p0,1,{'clf__C': 100},
+M-date,None,p0,2,{'clf__C': 100},
+M-date,None,p0,3,{'clf__C': 1},
+M-date,None,p0,4,{'clf__C': 100},
+M-date,None,p1,0,{'clf__C': 100},
+M-date,None,p1,1,{'clf__C': 1},
+M-date,None,p1,2,{'clf__C': 10},
+M-date,None,p1,3,{'clf__C': 100},
+M-date,None,p1,4,{'clf__C': 100},
+M-date,None,p2,0,{'clf__C': 1},
+M-date,None,p2,1,{'clf__C': 10},
+M-date,None,p2,2,{'clf__C': 100},
+M-date,None,p2,3,{'clf__C': 100},
+M-date,None,p2,4,{'clf__C': 1},
+M-date,None,p3,0,{'clf__C': 100},
+M-date,None,p3,1,{'clf__C': 1},
+M-date,None,p3,2,{'clf__C': 1},
+M-date,None,p3,3,{'clf__C': 1},
+M-date,None,p3,4,{'clf__C': 100},
+M-date,None,p4,0,{'clf__C': 10},
+M-date,None,p4,1,{'clf__C': 10},
+M-date,None,p4,2,{'clf__C': 10},
+M-date,None,p4,3,{'clf__C': 1},
+M-date,None,p4,4,{'clf__C': 100},
+M-date,None,p5,0,{'clf__C': 100},
+M-date,None,p5,1,{'clf__C': 1},
+M-date,None,p5,2,{'clf__C': 10},
+M-date,None,p5,3,{'clf__C': 1},
+M-date,None,p5,4,{'clf__C': 1},
+M-date,None,p6,0,{'clf__C': 100},
+M-date,None,p6,1,{'clf__C': 100},
+M-date,None,p6,2,{'clf__C': 100},
+M-date,None,p6,3,{'clf__C': 1},
+M-date,None,p6,4,{'clf__C': 10},
+M-date,None,p7,0,{'clf__C': 100},
+M-date,None,p7,1,{'clf__C': 1},
+M-date,None,p7,2,{'clf__C': 10},
+M-date,None,p7,3,{'clf__C': 10},
+M-date,None,p7,4,{'clf__C': 100},
+M-date,None,p8,0,{'clf__C': 1},
+M-date,None,p8,1,{'clf__C': 100},
+M-date,None,p8,2,{'clf__C': 100},
+M-date,None,p8,3,{'clf__C': 100},
+M-date,None,p8,4,{'clf__C': 1},
+M-date,None,p9,0,{'clf__C': 100},
+M-date,None,p9,1,{'clf__C': 10},
+M-date,None,p9,2,{'clf__C': 100},
+M-date,None,p9,3,{'clf__C': 10},
+M-date,None,p9,4,{'clf__C': 1},
+M-days,None,p0,0,{'clf__max_depth': 3},
+M-days,None,p0,1,{'clf__max_depth': 3},
+M-days,None,p0,2,{'clf__max_depth': 2},
+M-days,None,p0,3,{'clf__max_depth': 2},
+M-days,None,p0,4,{'clf__max_depth': 3},
+M-days,None,p1,0,{'clf__max_depth': 4},
+M-days,None,p1,1,{'clf__max_depth': 3},
+M-days,None,p1,2,{'clf__max_depth': 2},
+M-days,None,p1,3,{'clf__max_depth': 4},
+M-days,None,p1,4,{'clf__max_depth': 3},
+M-days,None,p2,0,{'clf__max_depth': 2},
+M-days,None,p2,1,{'clf__max_depth': 3},
+M-days,None,p2,2,{'clf__max_depth': 3},
+M-days,None,p2,3,{'clf__max_depth': 3},
+M-days,None,p2,4,{'clf__max_depth': 3},
+M-days,None,p3,0,{'clf__max_depth': 2},
+M-days,None,p3,1,{'clf__max_depth': 2},
+M-days,None,p3,2,{'clf__max_depth': 3},
+M-days,None,p3,3,{'clf__max_depth': 3},
+M-days,None,p3,4,{'clf__max_depth': 2},
+M-days,None,p4,0,{'clf__max_depth': 2},
+M-days,None,p4,1,{'clf__max_depth': 4},
+M-days,None,p4,2,{'clf__max_depth': 3},
+M-days,None,p4,3,{'clf__max_depth': 3},
+M-days,None,p4,4,{'clf__max_depth': 3},
+M-days,None,p5,0,{'clf__max_depth': 4},
+M-days,None,p5,1,{'clf__max_depth': 4},
+M-days,None,p5,2,{'clf__max_depth': 2},
+M-days,None,p5,3,{'clf__max_depth': 3},
+M-days,None,p5,4,{'clf__max_depth': 3},
+M-days,None,p6,0,{'clf__max_depth': 2},
+M-days,None,p6,1,{'clf__max_depth': 3},
+M-days,None,p6,2,{'clf__max_depth': 2},
+M-days,None,p6,3,{'clf__max_depth': 3},
+M-days,None,p6,4,{'clf__max_depth': 3},
+M-days,None,p7,0,{'clf__max_depth': 3},
+M-days,None,p7,1,{'clf__max_depth': 2},
+M-days,None,p7,2,{'clf__max_depth': 4},
+M-days,None,p7,3,{'clf__max_depth': 2},
+M-days,None,p7,4,{'clf__max_depth': 3},
+M-days,None,p8,0,{'clf__max_depth': 3},
+M-days,None,p8,1,{'clf__max_depth': 3},
+M-days,None,p8,2,{'clf__max_depth': 2},
+M-days,None,p8,3,{'clf__max_depth': 3},
+M-days,None,p8,4,{'clf__max_depth': 2},
+M-days,None,p9,0,{'clf__max_depth': 3},
+M-days,None,p9,1,{'clf__max_depth': 3},
+M-days,None,p9,2,{'clf__max_depth': 3},
+M-days,None,p9,3,{'clf__max_depth': 2},
+M-days,None,p9,4,{'clf__max_depth': 3},
+M-order,None,p0,0,{'clf__C': 0.1},
+M-order,None,p0,1,{'clf__C': 0.1},
+M-order,None,p0,2,{'clf__C': 10},
+M-order,None,p0,3,{'clf__C': 1},
+M-order,None,p0,4,{'clf__C': 1},
+M-order,None,p1,0,{'clf__C': 1},
+M-order,None,p1,1,{'clf__C': 0.1},
+M-order,None,p1,2,{'clf__C': 1},
+M-order,None,p1,3,{'clf__C': 1},
+M-order,None,p1,4,{'clf__C': 1},
+M-order,None,p2,0,{'clf__C': 0.01},
+M-order,None,p2,1,{'clf__C': 1},
+M-order,None,p2,2,{'clf__C': 0.1},
+M-order,None,p2,3,{'clf__C': 100},
+M-order,None,p2,4,{'clf__C': 1},
+M-order,None,p3,0,{'clf__C': 1},
+M-order,None,p3,1,{'clf__C': 10},
+M-order,None,p3,2,{'clf__C': 0.1},
+M-order,None,p3,3,{'clf__C': 1},
+M-order,None,p3,4,{'clf__C': 1},
+M-order,None,p4,0,{'clf__C': 1},
+M-order,None,p4,1,{'clf__C': 1},
+M-order,None,p4,2,{'clf__C': 0.1},
+M-order,None,p4,3,{'clf__C': 1},
+M-order,None,p4,4,{'clf__C': 1},
+M-order,None,p5,0,{'clf__C': 100},
+M-order,None,p5,1,{'clf__C': 1},
+M-order,None,p5,2,{'clf__C': 0.1},
+M-order,None,p5,3,{'clf__C': 1},
+M-order,None,p5,4,{'clf__C': 0.1},
+M-order,None,p6,0,{'clf__C': 1},
+M-order,None,p6,1,{'clf__C': 10},
+M-order,None,p6,2,{'clf__C': 1},
+M-order,None,p6,3,{'clf__C': 1},
+M-order,None,p6,4,{'clf__C': 10},
+M-order,None,p7,0,{'clf__C': 1},
+M-order,None,p7,1,{'clf__C': 10},
+M-order,None,p7,2,{'clf__C': 1},
+M-order,None,p7,3,{'clf__C': 1},
+M-order,None,p7,4,{'clf__C': 1},
+M-order,None,p8,0,{'clf__C': 0.1},
+M-order,None,p8,1,{'clf__C': 1},
+M-order,None,p8,2,{'clf__C': 100},
+M-order,None,p8,3,{'clf__C': 1},
+M-order,None,p8,4,{'clf__C': 10},
+M-order,None,p9,0,{'clf__C': 1},
+M-order,None,p9,1,{'clf__C': 1},
+M-order,None,p9,2,{'clf__C': 1},
+M-order,None,p9,3,{'clf__C': 100},
+M-order,None,p9,4,{'clf__C': 0.1},
+M-date+days,None,p0,0,{'clf__max_depth': 5},
+M-date+days,None,p0,1,{'clf__max_depth': 5},
+M-date+days,None,p0,2,{'clf__max_depth': 4},
+M-date+days,None,p0,3,{'clf__max_depth': 4},
+M-date+days,None,p0,4,{'clf__max_depth': 4},
+M-date+days,None,p1,0,{'clf__max_depth': 5},
+M-date+days,None,p1,1,{'clf__max_depth': 4},
+M-date+days,None,p1,2,{'clf__max_depth': 3},
+M-date+days,None,p1,3,{'clf__max_depth': 5},
+M-date+days,None,p1,4,{'clf__max_depth': 4},
+M-date+days,None,p2,0,{'clf__max_depth': 3},
+M-date+days,None,p2,1,{'clf__max_depth': 5},
+M-date+days,None,p2,2,{'clf__max_depth': 4},
+M-date+days,None,p2,3,{'clf__max_depth': 5},
+M-date+days,None,p2,4,{'clf__max_depth': 5},
+M-date+days,None,p3,0,{'clf__max_depth': 3},
+M-date+days,None,p3,1,{'clf__max_depth': 5},
+M-date+days,None,p3,2,{'clf__max_depth': 5},
+M-date+days,None,p3,3,{'clf__max_depth': 5},
+M-date+days,None,p3,4,{'clf__max_depth': 5},
+M-date+days,None,p4,0,{'clf__max_depth': 5},
+M-date+days,None,p4,1,{'clf__max_depth': 5},
+M-date+days,None,p4,2,{'clf__max_depth': 5},
+M-date+days,None,p4,3,{'clf__max_depth': 5},
+M-date+days,None,p4,4,{'clf__max_depth': 5},
+M-date+days,None,p5,0,{'clf__max_depth': 5},
+M-date+days,None,p5,1,{'clf__max_depth': 5},
+M-date+days,None,p5,2,{'clf__max_depth': 3},
+M-date+days,None,p5,3,{'clf__max_depth': 4},
+M-date+days,None,p5,4,{'clf__max_depth': 5},
+M-date+days,None,p6,0,{'clf__max_depth': 4},
+M-date+days,None,p6,1,{'clf__max_depth': 5},
+M-date+days,None,p6,2,{'clf__max_depth': 5},
+M-date+days,None,p6,3,{'clf__max_depth': 5},
+M-date+days,None,p6,4,{'clf__max_depth': 4},
+M-date+days,None,p7,0,{'clf__max_depth': 5},
+M-date+days,None,p7,1,{'clf__max_depth': 4},
+M-date+days,None,p7,2,{'clf__max_depth': 4},
+M-date+days,None,p7,3,{'clf__max_depth': 2},
+M-date+days,None,p7,4,{'clf__max_depth': 5},
+M-date+days,None,p8,0,{'clf__max_depth': 4},
+M-date+days,None,p8,1,{'clf__max_depth': 4},
+M-date+days,None,p8,2,{'clf__max_depth': 2},
+M-date+days,None,p8,3,{'clf__max_depth': 4},
+M-date+days,None,p8,4,{'clf__max_depth': 3},
+M-date+days,None,p9,0,{'clf__max_depth': 5},
+M-date+days,None,p9,1,{'clf__max_depth': 5},
+M-date+days,None,p9,2,{'clf__max_depth': 5},
+M-date+days,None,p9,3,{'clf__max_depth': 5},
+M-date+days,None,p9,4,{'clf__max_depth': 5},
+T,None,p0,0,{'clf__C': 1},
+T,None,p0,1,{'clf__C': 0.1},
+T,None,p0,2,{'clf__C': 10},
+T,None,p0,3,{'clf__C': 0.1},
+T,None,p0,4,{'clf__C': 10},
+T,None,p1,0,{'clf__C': 0.1},
+T,None,p1,1,{'clf__C': 0.1},
+T,None,p1,2,{'clf__C': 1},
+T,None,p1,3,{'clf__C': 100},
+T,None,p1,4,{'clf__C': 10},
+T,None,p2,0,{'clf__C': 10},
+T,None,p2,1,{'clf__C': 1},
+T,None,p2,2,{'clf__C': 10},
+T,None,p2,3,{'clf__C': 1},
+T,None,p2,4,{'clf__C': 0.1},
+T,None,p3,0,{'clf__C': 0.1},
+T,None,p3,1,{'clf__C': 0.1},
+T,None,p3,2,{'clf__C': 100},
+T,None,p3,3,{'clf__C': 0.1},
+T,None,p3,4,{'clf__C': 0.1},
+T,None,p4,0,{'clf__C': 1},
+T,None,p4,1,{'clf__C': 10},
+T,None,p4,2,{'clf__C': 100},
+T,None,p4,3,{'clf__C': 100},
+T,None,p4,4,{'clf__C': 0.1},
+T,None,p5,0,{'clf__C': 100},
+T,None,p5,1,{'clf__C': 1},
+T,None,p5,2,{'clf__C': 10},
+T,None,p5,3,{'clf__C': 1},
+T,None,p5,4,{'clf__C': 100},
+T,None,p6,0,{'clf__C': 0.1},
+T,None,p6,1,{'clf__C': 0.1},
+T,None,p6,2,{'clf__C': 10},
+T,None,p6,3,{'clf__C': 1},
+T,None,p6,4,{'clf__C': 1},
+T,None,p7,0,{'clf__C': 0.1},
+T,None,p7,1,{'clf__C': 1},
+T,None,p7,2,{'clf__C': 0.1},
+T,None,p7,3,{'clf__C': 1},
+T,None,p7,4,{'clf__C': 100},
+T,None,p8,0,{'clf__C': 1},
+T,None,p8,1,{'clf__C': 0.1},
+T,None,p8,2,{'clf__C': 1},
+T,None,p8,3,{'clf__C': 10},
+T,None,p8,4,{'clf__C': 10},
+T,None,p9,0,{'clf__C': 10},
+T,None,p9,1,{'clf__C': 10},
+T,None,p9,2,{'clf__C': 1},
+T,None,p9,3,{'clf__C': 0.1},
+T,None,p9,4,{'clf__C': 10},
+R5-date-LR(C=1),None,p0,0,{},
+R5-date-LR(C=1),None,p0,1,{},
+R5-date-LR(C=1),None,p0,2,{},
+R5-date-LR(C=1),None,p0,3,{},
+R5-date-LR(C=1),None,p0,4,{},
+R5-date-LR(C=1),None,p1,0,{},
+R5-date-LR(C=1),None,p1,1,{},
+R5-date-LR(C=1),None,p1,2,{},
+R5-date-LR(C=1),None,p1,3,{},
+R5-date-LR(C=1),None,p1,4,{},
+R5-date-LR(C=1),None,p2,0,{},
+R5-date-LR(C=1),None,p2,1,{},
+R5-date-LR(C=1),None,p2,2,{},
+R5-date-LR(C=1),None,p2,3,{},
+R5-date-LR(C=1),None,p2,4,{},
+R5-date-LR(C=1),None,p3,0,{},
+R5-date-LR(C=1),None,p3,1,{},
+R5-date-LR(C=1),None,p3,2,{},
+R5-date-LR(C=1),None,p3,3,{},
+R5-date-LR(C=1),None,p3,4,{},
+R5-date-LR(C=1),None,p4,0,{},
+R5-date-LR(C=1),None,p4,1,{},
+R5-date-LR(C=1),None,p4,2,{},
+R5-date-LR(C=1),None,p4,3,{},
+R5-date-LR(C=1),None,p4,4,{},
+R5-date-LR(C=1),None,p5,0,{},
+R5-date-LR(C=1),None,p5,1,{},
+R5-date-LR(C=1),None,p5,2,{},
+R5-date-LR(C=1),None,p5,3,{},
+R5-date-LR(C=1),None,p5,4,{},
+R5-date-LR(C=1),None,p6,0,{},
+R5-date-LR(C=1),None,p6,1,{},
+R5-date-LR(C=1),None,p6,2,{},
+R5-date-LR(C=1),None,p6,3,{},
+R5-date-LR(C=1),None,p6,4,{},
+R5-date-LR(C=1),None,p7,0,{},
+R5-date-LR(C=1),None,p7,1,{},
+R5-date-LR(C=1),None,p7,2,{},
+R5-date-LR(C=1),None,p7,3,{},
+R5-date-LR(C=1),None,p7,4,{},
+R5-date-LR(C=1),None,p8,0,{},
+R5-date-LR(C=1),None,p8,1,{},
+R5-date-LR(C=1),None,p8,2,{},
+R5-date-LR(C=1),None,p8,3,{},
+R5-date-LR(C=1),None,p8,4,{},
+R5-date-LR(C=1),None,p9,0,{},
+R5-date-LR(C=1),None,p9,1,{},
+R5-date-LR(C=1),None,p9,2,{},
+R5-date-LR(C=1),None,p9,3,{},
+R5-date-LR(C=1),None,p9,4,{},
+R5-days-tree(depth3),None,p0,0,{},
+R5-days-tree(depth3),None,p0,1,{},
+R5-days-tree(depth3),None,p0,2,{},
+R5-days-tree(depth3),None,p0,3,{},
+R5-days-tree(depth3),None,p0,4,{},
+R5-days-tree(depth3),None,p1,0,{},
+R5-days-tree(depth3),None,p1,1,{},
+R5-days-tree(depth3),None,p1,2,{},
+R5-days-tree(depth3),None,p1,3,{},
+R5-days-tree(depth3),None,p1,4,{},
+R5-days-tree(depth3),None,p2,0,{},
+R5-days-tree(depth3),None,p2,1,{},
+R5-days-tree(depth3),None,p2,2,{},
+R5-days-tree(depth3),None,p2,3,{},
+R5-days-tree(depth3),None,p2,4,{},
+R5-days-tree(depth3),None,p3,0,{},
+R5-days-tree(depth3),None,p3,1,{},
+R5-days-tree(depth3),None,p3,2,{},
+R5-days-tree(depth3),None,p3,3,{},
+R5-days-tree(depth3),None,p3,4,{},
+R5-days-tree(depth3),None,p4,0,{},
+R5-days-tree(depth3),None,p4,1,{},
+R5-days-tree(depth3),None,p4,2,{},
+R5-days-tree(depth3),None,p4,3,{},
+R5-days-tree(depth3),None,p4,4,{},
+R5-days-tree(depth3),None,p5,0,{},
+R5-days-tree(depth3),None,p5,1,{},
+R5-days-tree(depth3),None,p5,2,{},
+R5-days-tree(depth3),None,p5,3,{},
+R5-days-tree(depth3),None,p5,4,{},
+R5-days-tree(depth3),None,p6,0,{},
+R5-days-tree(depth3),None,p6,1,{},
+R5-days-tree(depth3),None,p6,2,{},
+R5-days-tree(depth3),None,p6,3,{},
+R5-days-tree(depth3),None,p6,4,{},
+R5-days-tree(depth3),None,p7,0,{},
+R5-days-tree(depth3),None,p7,1,{},
+R5-days-tree(depth3),None,p7,2,{},
+R5-days-tree(depth3),None,p7,3,{},
+R5-days-tree(depth3),None,p7,4,{},
+R5-days-tree(depth3),None,p8,0,{},
+R5-days-tree(depth3),None,p8,1,{},
+R5-days-tree(depth3),None,p8,2,{},
+R5-days-tree(depth3),None,p8,3,{},
+R5-days-tree(depth3),None,p8,4,{},
+R5-days-tree(depth3),None,p9,0,{},
+R5-days-tree(depth3),None,p9,1,{},
+R5-days-tree(depth3),None,p9,2,{},
+R5-days-tree(depth3),None,p9,3,{},
+R5-days-tree(depth3),None,p9,4,{},
+R5-date+days-tree(depth4),None,p0,0,{},
+R5-date+days-tree(depth4),None,p0,1,{},
+R5-date+days-tree(depth4),None,p0,2,{},
+R5-date+days-tree(depth4),None,p0,3,{},
+R5-date+days-tree(depth4),None,p0,4,{},
+R5-date+days-tree(depth4),None,p1,0,{},
+R5-date+days-tree(depth4),None,p1,1,{},
+R5-date+days-tree(depth4),None,p1,2,{},
+R5-date+days-tree(depth4),None,p1,3,{},
+R5-date+days-tree(depth4),None,p1,4,{},
+R5-date+days-tree(depth4),None,p2,0,{},
+R5-date+days-tree(depth4),None,p2,1,{},
+R5-date+days-tree(depth4),None,p2,2,{},
+R5-date+days-tree(depth4),None,p2,3,{},
+R5-date+days-tree(depth4),None,p2,4,{},
+R5-date+days-tree(depth4),None,p3,0,{},
+R5-date+days-tree(depth4),None,p3,1,{},
+R5-date+days-tree(depth4),None,p3,2,{},
+R5-date+days-tree(depth4),None,p3,3,{},
+R5-date+days-tree(depth4),None,p3,4,{},
+R5-date+days-tree(depth4),None,p4,0,{},
+R5-date+days-tree(depth4),None,p4,1,{},
+R5-date+days-tree(depth4),None,p4,2,{},
+R5-date+days-tree(depth4),None,p4,3,{},
+R5-date+days-tree(depth4),None,p4,4,{},
+R5-date+days-tree(depth4),None,p5,0,{},
+R5-date+days-tree(depth4),None,p5,1,{},
+R5-date+days-tree(depth4),None,p5,2,{},
+R5-date+days-tree(depth4),None,p5,3,{},
+R5-date+days-tree(depth4),None,p5,4,{},
+R5-date+days-tree(depth4),None,p6,0,{},
+R5-date+days-tree(depth4),None,p6,1,{},
+R5-date+days-tree(depth4),None,p6,2,{},
+R5-date+days-tree(depth4),None,p6,3,{},
+R5-date+days-tree(depth4),None,p6,4,{},
+R5-date+days-tree(depth4),None,p7,0,{},
+R5-date+days-tree(depth4),None,p7,1,{},
+R5-date+days-tree(depth4),None,p7,2,{},
+R5-date+days-tree(depth4),None,p7,3,{},
+R5-date+days-tree(depth4),None,p7,4,{},
+R5-date+days-tree(depth4),None,p8,0,{},
+R5-date+days-tree(depth4),None,p8,1,{},
+R5-date+days-tree(depth4),None,p8,2,{},
+R5-date+days-tree(depth4),None,p8,3,{},
+R5-date+days-tree(depth4),None,p8,4,{},
+R5-date+days-tree(depth4),None,p9,0,{},
+R5-date+days-tree(depth4),None,p9,1,{},
+R5-date+days-tree(depth4),None,p9,2,{},
+R5-date+days-tree(depth4),None,p9,3,{},
+R5-date+days-tree(depth4),None,p9,4,{},
+M-date,balanced,p0,0,{'clf__C': 0.1},
+M-date,balanced,p0,1,{'clf__C': 0.1},
+M-date,balanced,p0,2,{'clf__C': 10},
+M-date,balanced,p0,3,{'clf__C': 0.1},
+M-date,balanced,p0,4,{'clf__C': 1},
+M-date,balanced,p1,0,{'clf__C': 1},
+M-date,balanced,p1,1,{'clf__C': 0.1},
+M-date,balanced,p1,2,{'clf__C': 1},
+M-date,balanced,p1,3,{'clf__C': 1},
+M-date,balanced,p1,4,{'clf__C': 0.01},
+M-date,balanced,p2,0,{'clf__C': 1},
+M-date,balanced,p2,1,{'clf__C': 1},
+M-date,balanced,p2,2,{'clf__C': 0.01},
+M-date,balanced,p2,3,{'clf__C': 0.1},
+M-date,balanced,p2,4,{'clf__C': 1},
+M-date,balanced,p3,0,{'clf__C': 1},
+M-date,balanced,p3,1,{'clf__C': 0.1},
+M-date,balanced,p3,2,{'clf__C': 0.01},
+M-date,balanced,p3,3,{'clf__C': 0.01},
+M-date,balanced,p3,4,{'clf__C': 1},
+M-date,balanced,p4,0,{'clf__C': 10},
+M-date,balanced,p4,1,{'clf__C': 1},
+M-date,balanced,p4,2,{'clf__C': 0.1},
+M-date,balanced,p4,3,{'clf__C': 10},
+M-date,balanced,p4,4,{'clf__C': 1},
+M-date,balanced,p5,0,{'clf__C': 1},
+M-date,balanced,p5,1,{'clf__C': 0.1},
+M-date,balanced,p5,2,{'clf__C': 0.1},
+M-date,balanced,p5,3,{'clf__C': 0.01},
+M-date,balanced,p5,4,{'clf__C': 1},
+M-date,balanced,p6,0,{'clf__C': 1},
+M-date,balanced,p6,1,{'clf__C': 1},
+M-date,balanced,p6,2,{'clf__C': 0.01},
+M-date,balanced,p6,3,{'clf__C': 0.01},
+M-date,balanced,p6,4,{'clf__C': 0.1},
+M-date,balanced,p7,0,{'clf__C': 1},
+M-date,balanced,p7,1,{'clf__C': 0.1},
+M-date,balanced,p7,2,{'clf__C': 0.01},
+M-date,balanced,p7,3,{'clf__C': 10},
+M-date,balanced,p7,4,{'clf__C': 0.01},
+M-date,balanced,p8,0,{'clf__C': 0.1},
+M-date,balanced,p8,1,{'clf__C': 0.01},
+M-date,balanced,p8,2,{'clf__C': 0.01},
+M-date,balanced,p8,3,{'clf__C': 10},
+M-date,balanced,p8,4,{'clf__C': 0.01},
+M-date,balanced,p9,0,{'clf__C': 10},
+M-date,balanced,p9,1,{'clf__C': 1},
+M-date,balanced,p9,2,{'clf__C': 1},
+M-date,balanced,p9,3,{'clf__C': 10},
+M-date,balanced,p9,4,{'clf__C': 10},
+M-days,balanced,p0,0,{'clf__max_depth': 4},
+M-days,balanced,p0,1,{'clf__max_depth': 3},
+M-days,balanced,p0,2,{'clf__max_depth': 2},
+M-days,balanced,p0,3,{'clf__max_depth': 3},
+M-days,balanced,p0,4,{'clf__max_depth': 3},
+M-days,balanced,p1,0,{'clf__max_depth': 4},
+M-days,balanced,p1,1,{'clf__max_depth': 3},
+M-days,balanced,p1,2,{'clf__max_depth': 3},
+M-days,balanced,p1,3,{'clf__max_depth': 2},
+M-days,balanced,p1,4,{'clf__max_depth': 3},
+M-days,balanced,p2,0,{'clf__max_depth': 4},
+M-days,balanced,p2,1,{'clf__max_depth': 2},
+M-days,balanced,p2,2,{'clf__max_depth': 3},
+M-days,balanced,p2,3,{'clf__max_depth': 3},
+M-days,balanced,p2,4,{'clf__max_depth': 3},
+M-days,balanced,p3,0,{'clf__max_depth': 3},
+M-days,balanced,p3,1,{'clf__max_depth': 4},
+M-days,balanced,p3,2,{'clf__max_depth': 4},
+M-days,balanced,p3,3,{'clf__max_depth': 3},
+M-days,balanced,p3,4,{'clf__max_depth': 2},
+M-days,balanced,p4,0,{'clf__max_depth': 3},
+M-days,balanced,p4,1,{'clf__max_depth': 4},
+M-days,balanced,p4,2,{'clf__max_depth': 3},
+M-days,balanced,p4,3,{'clf__max_depth': 3},
+M-days,balanced,p4,4,{'clf__max_depth': 4},
+M-days,balanced,p5,0,{'clf__max_depth': 4},
+M-days,balanced,p5,1,{'clf__max_depth': 4},
+M-days,balanced,p5,2,{'clf__max_depth': 4},
+M-days,balanced,p5,3,{'clf__max_depth': 4},
+M-days,balanced,p5,4,{'clf__max_depth': 3},
+M-days,balanced,p6,0,{'clf__max_depth': 2},
+M-days,balanced,p6,1,{'clf__max_depth': 4},
+M-days,balanced,p6,2,{'clf__max_depth': 3},
+M-days,balanced,p6,3,{'clf__max_depth': 4},
+M-days,balanced,p6,4,{'clf__max_depth': 3},
+M-days,balanced,p7,0,{'clf__max_depth': 3},
+M-days,balanced,p7,1,{'clf__max_depth': 2},
+M-days,balanced,p7,2,{'clf__max_depth': 4},
+M-days,balanced,p7,3,{'clf__max_depth': 2},
+M-days,balanced,p7,4,{'clf__max_depth': 3},
+M-days,balanced,p8,0,{'clf__max_depth': 4},
+M-days,balanced,p8,1,{'clf__max_depth': 2},
+M-days,balanced,p8,2,{'clf__max_depth': 4},
+M-days,balanced,p8,3,{'clf__max_depth': 3},
+M-days,balanced,p8,4,{'clf__max_depth': 3},
+M-days,balanced,p9,0,{'clf__max_depth': 3},
+M-days,balanced,p9,1,{'clf__max_depth': 3},
+M-days,balanced,p9,2,{'clf__max_depth': 4},
+M-days,balanced,p9,3,{'clf__max_depth': 3},
+M-days,balanced,p9,4,{'clf__max_depth': 3},
+M-order,balanced,p0,0,{'clf__C': 0.01},
+M-order,balanced,p0,1,{'clf__C': 0.1},
+M-order,balanced,p0,2,{'clf__C': 10},
+M-order,balanced,p0,3,{'clf__C': 0.01},
+M-order,balanced,p0,4,{'clf__C': 0.01},
+M-order,balanced,p1,0,{'clf__C': 0.01},
+M-order,balanced,p1,1,{'clf__C': 0.1},
+M-order,balanced,p1,2,{'clf__C': 0.01},
+M-order,balanced,p1,3,{'clf__C': 1},
+M-order,balanced,p1,4,{'clf__C': 1},
+M-order,balanced,p2,0,{'clf__C': 0.1},
+M-order,balanced,p2,1,{'clf__C': 0.01},
+M-order,balanced,p2,2,{'clf__C': 0.01},
+M-order,balanced,p2,3,{'clf__C': 0.1},
+M-order,balanced,p2,4,{'clf__C': 0.1},
+M-order,balanced,p3,0,{'clf__C': 0.1},
+M-order,balanced,p3,1,{'clf__C': 0.1},
+M-order,balanced,p3,2,{'clf__C': 0.01},
+M-order,balanced,p3,3,{'clf__C': 0.01},
+M-order,balanced,p3,4,{'clf__C': 10},
+M-order,balanced,p4,0,{'clf__C': 0.01},
+M-order,balanced,p4,1,{'clf__C': 0.01},
+M-order,balanced,p4,2,{'clf__C': 0.1},
+M-order,balanced,p4,3,{'clf__C': 0.01},
+M-order,balanced,p4,4,{'clf__C': 0.1},
+M-order,balanced,p5,0,{'clf__C': 0.1},
+M-order,balanced,p5,1,{'clf__C': 100},
+M-order,balanced,p5,2,{'clf__C': 0.01},
+M-order,balanced,p5,3,{'clf__C': 0.01},
+M-order,balanced,p5,4,{'clf__C': 0.01},
+M-order,balanced,p6,0,{'clf__C': 0.1},
+M-order,balanced,p6,1,{'clf__C': 0.01},
+M-order,balanced,p6,2,{'clf__C': 0.01},
+M-order,balanced,p6,3,{'clf__C': 0.1},
+M-order,balanced,p6,4,{'clf__C': 0.01},
+M-order,balanced,p7,0,{'clf__C': 0.1},
+M-order,balanced,p7,1,{'clf__C': 0.01},
+M-order,balanced,p7,2,{'clf__C': 0.01},
+M-order,balanced,p7,3,{'clf__C': 1},
+M-order,balanced,p7,4,{'clf__C': 0.01},
+M-order,balanced,p8,0,{'clf__C': 0.1},
+M-order,balanced,p8,1,{'clf__C': 0.01},
+M-order,balanced,p8,2,{'clf__C': 0.01},
+M-order,balanced,p8,3,{'clf__C': 0.01},
+M-order,balanced,p8,4,{'clf__C': 1},
+M-order,balanced,p9,0,{'clf__C': 10},
+M-order,balanced,p9,1,{'clf__C': 0.1},
+M-order,balanced,p9,2,{'clf__C': 0.01},
+M-order,balanced,p9,3,{'clf__C': 0.01},
+M-order,balanced,p9,4,{'clf__C': 0.1},
+M-date+days,balanced,p0,0,{'clf__max_depth': 4},
+M-date+days,balanced,p0,1,{'clf__max_depth': 5},
+M-date+days,balanced,p0,2,{'clf__max_depth': 3},
+M-date+days,balanced,p0,3,{'clf__max_depth': 4},
+M-date+days,balanced,p0,4,{'clf__max_depth': 4},
+M-date+days,balanced,p1,0,{'clf__max_depth': 5},
+M-date+days,balanced,p1,1,{'clf__max_depth': 4},
+M-date+days,balanced,p1,2,{'clf__max_depth': 5},
+M-date+days,balanced,p1,3,{'clf__max_depth': 5},
+M-date+days,balanced,p1,4,{'clf__max_depth': 4},
+M-date+days,balanced,p2,0,{'clf__max_depth': 3},
+M-date+days,balanced,p2,1,{'clf__max_depth': 5},
+M-date+days,balanced,p2,2,{'clf__max_depth': 5},
+M-date+days,balanced,p2,3,{'clf__max_depth': 5},
+M-date+days,balanced,p2,4,{'clf__max_depth': 5},
+M-date+days,balanced,p3,0,{'clf__max_depth': 4},
+M-date+days,balanced,p3,1,{'clf__max_depth': 5},
+M-date+days,balanced,p3,2,{'clf__max_depth': 4},
+M-date+days,balanced,p3,3,{'clf__max_depth': 5},
+M-date+days,balanced,p3,4,{'clf__max_depth': 5},
+M-date+days,balanced,p4,0,{'clf__max_depth': 3},
+M-date+days,balanced,p4,1,{'clf__max_depth': 5},
+M-date+days,balanced,p4,2,{'clf__max_depth': 4},
+M-date+days,balanced,p4,3,{'clf__max_depth': 4},
+M-date+days,balanced,p4,4,{'clf__max_depth': 5},
+M-date+days,balanced,p5,0,{'clf__max_depth': 5},
+M-date+days,balanced,p5,1,{'clf__max_depth': 5},
+M-date+days,balanced,p5,2,{'clf__max_depth': 5},
+M-date+days,balanced,p5,3,{'clf__max_depth': 4},
+M-date+days,balanced,p5,4,{'clf__max_depth': 4},
+M-date+days,balanced,p6,0,{'clf__max_depth': 2},
+M-date+days,balanced,p6,1,{'clf__max_depth': 5},
+M-date+days,balanced,p6,2,{'clf__max_depth': 5},
+M-date+days,balanced,p6,3,{'clf__max_depth': 5},
+M-date+days,balanced,p6,4,{'clf__max_depth': 4},
+M-date+days,balanced,p7,0,{'clf__max_depth': 5},
+M-date+days,balanced,p7,1,{'clf__max_depth': 5},
+M-date+days,balanced,p7,2,{'clf__max_depth': 5},
+M-date+days,balanced,p7,3,{'clf__max_depth': 4},
+M-date+days,balanced,p7,4,{'clf__max_depth': 5},
+M-date+days,balanced,p8,0,{'clf__max_depth': 4},
+M-date+days,balanced,p8,1,{'clf__max_depth': 4},
+M-date+days,balanced,p8,2,{'clf__max_depth': 5},
+M-date+days,balanced,p8,3,{'clf__max_depth': 5},
+M-date+days,balanced,p8,4,{'clf__max_depth': 5},
+M-date+days,balanced,p9,0,{'clf__max_depth': 5},
+M-date+days,balanced,p9,1,{'clf__max_depth': 5},
+M-date+days,balanced,p9,2,{'clf__max_depth': 4},
+M-date+days,balanced,p9,3,{'clf__max_depth': 4},
+M-date+days,balanced,p9,4,{'clf__max_depth': 5},
+T,balanced,p0,0,{'clf__C': 0.1},
+T,balanced,p0,1,{'clf__C': 0.01},
+T,balanced,p0,2,{'clf__C': 100},
+T,balanced,p0,3,{'clf__C': 0.1},
+T,balanced,p0,4,{'clf__C': 10},
+T,balanced,p1,0,{'clf__C': 0.1},
+T,balanced,p1,1,{'clf__C': 1},
+T,balanced,p1,2,{'clf__C': 0.1},
+T,balanced,p1,3,{'clf__C': 1},
+T,balanced,p1,4,{'clf__C': 10},
+T,balanced,p2,0,{'clf__C': 1},
+T,balanced,p2,1,{'clf__C': 10},
+T,balanced,p2,2,{'clf__C': 0.1},
+T,balanced,p2,3,{'clf__C': 0.1},
+T,balanced,p2,4,{'clf__C': 0.1},
+T,balanced,p3,0,{'clf__C': 0.01},
+T,balanced,p3,1,{'clf__C': 10},
+T,balanced,p3,2,{'clf__C': 0.1},
+T,balanced,p3,3,{'clf__C': 1},
+T,balanced,p3,4,{'clf__C': 1},
+T,balanced,p4,0,{'clf__C': 0.1},
+T,balanced,p4,1,{'clf__C': 1},
+T,balanced,p4,2,{'clf__C': 0.1},
+T,balanced,p4,3,{'clf__C': 10},
+T,balanced,p4,4,{'clf__C': 10},
+T,balanced,p5,0,{'clf__C': 1},
+T,balanced,p5,1,{'clf__C': 1},
+T,balanced,p5,2,{'clf__C': 0.1},
+T,balanced,p5,3,{'clf__C': 0.1},
+T,balanced,p5,4,{'clf__C': 0.01},
+T,balanced,p6,0,{'clf__C': 0.1},
+T,balanced,p6,1,{'clf__C': 0.1},
+T,balanced,p6,2,{'clf__C': 1},
+T,balanced,p6,3,{'clf__C': 0.1},
+T,balanced,p6,4,{'clf__C': 1},
+T,balanced,p7,0,{'clf__C': 1},
+T,balanced,p7,1,{'clf__C': 1},
+T,balanced,p7,2,{'clf__C': 0.1},
+T,balanced,p7,3,{'clf__C': 0.01},
+T,balanced,p7,4,{'clf__C': 1},
+T,balanced,p8,0,{'clf__C': 0.1},
+T,balanced,p8,1,{'clf__C': 1},
+T,balanced,p8,2,{'clf__C': 0.1},
+T,balanced,p8,3,{'clf__C': 0.1},
+T,balanced,p8,4,{'clf__C': 10},
+T,balanced,p9,0,{'clf__C': 0.01},
+T,balanced,p9,1,{'clf__C': 0.01},
+T,balanced,p9,2,{'clf__C': 1},
+T,balanced,p9,3,{'clf__C': 0.01},
+T,balanced,p9,4,{'clf__C': 100},
+M-order,None,p0,0,{'clf__C': 0.01},2class
+M-order,None,p0,1,{'clf__C': 0.01},2class
+M-order,None,p0,2,{'clf__C': 0.01},2class
+M-order,None,p0,3,{'clf__C': 0.01},2class
+M-order,None,p0,4,{'clf__C': 0.01},2class
+M-order,None,p1,0,{'clf__C': 0.01},2class
+M-order,None,p1,1,{'clf__C': 0.01},2class
+M-order,None,p1,2,{'clf__C': 0.01},2class
+M-order,None,p1,3,{'clf__C': 0.01},2class
+M-order,None,p1,4,{'clf__C': 0.01},2class
+M-order,None,p2,0,{'clf__C': 0.01},2class
+M-order,None,p2,1,{'clf__C': 0.01},2class
+M-order,None,p2,2,{'clf__C': 0.01},2class
+M-order,None,p2,3,{'clf__C': 0.01},2class
+M-order,None,p2,4,{'clf__C': 0.01},2class
+M-order,None,p3,0,{'clf__C': 0.01},2class
+M-order,None,p3,1,{'clf__C': 0.01},2class
+M-order,None,p3,2,{'clf__C': 0.01},2class
+M-order,None,p3,3,{'clf__C': 0.01},2class
+M-order,None,p3,4,{'clf__C': 0.01},2class
+M-order,None,p4,0,{'clf__C': 0.01},2class
+M-order,None,p4,1,{'clf__C': 0.01},2class
+M-order,None,p4,2,{'clf__C': 0.01},2class
+M-order,None,p4,3,{'clf__C': 0.01},2class
+M-order,None,p4,4,{'clf__C': 0.01},2class
+M-order,None,p5,0,{'clf__C': 0.01},2class
+M-order,None,p5,1,{'clf__C': 0.01},2class
+M-order,None,p5,2,{'clf__C': 0.01},2class
+M-order,None,p5,3,{'clf__C': 0.01},2class
+M-order,None,p5,4,{'clf__C': 0.01},2class
+M-order,None,p6,0,{'clf__C': 0.01},2class
+M-order,None,p6,1,{'clf__C': 0.01},2class
+M-order,None,p6,2,{'clf__C': 0.01},2class
+M-order,None,p6,3,{'clf__C': 0.01},2class
+M-order,None,p6,4,{'clf__C': 0.01},2class
+M-order,None,p7,0,{'clf__C': 0.01},2class
+M-order,None,p7,1,{'clf__C': 0.01},2class
+M-order,None,p7,2,{'clf__C': 0.01},2class
+M-order,None,p7,3,{'clf__C': 0.01},2class
+M-order,None,p7,4,{'clf__C': 0.01},2class
+M-order,None,p8,0,{'clf__C': 0.01},2class
+M-order,None,p8,1,{'clf__C': 0.01},2class
+M-order,None,p8,2,{'clf__C': 0.01},2class
+M-order,None,p8,3,{'clf__C': 0.01},2class
+M-order,None,p8,4,{'clf__C': 0.01},2class
+M-order,None,p9,0,{'clf__C': 0.01},2class
+M-order,None,p9,1,{'clf__C': 0.01},2class
+M-order,None,p9,2,{'clf__C': 0.01},2class
+M-order,None,p9,3,{'clf__C': 0.01},2class
+M-order,None,p9,4,{'clf__C': 0.01},2class
+M-date,None,p0,0,{'clf__C': 1},2class
+M-date,None,p0,1,{'clf__C': 10},2class
+M-date,None,p0,2,{'clf__C': 1},2class
+M-date,None,p0,3,{'clf__C': 1},2class
+M-date,None,p0,4,{'clf__C': 1},2class
+M-date,None,p1,0,{'clf__C': 1},2class
+M-date,None,p1,1,{'clf__C': 1},2class
+M-date,None,p1,2,{'clf__C': 10},2class
+M-date,None,p1,3,{'clf__C': 1},2class
+M-date,None,p1,4,{'clf__C': 1},2class
+M-date,None,p2,0,{'clf__C': 1},2class
+M-date,None,p2,1,{'clf__C': 1},2class
+M-date,None,p2,2,{'clf__C': 1},2class
+M-date,None,p2,3,{'clf__C': 1},2class
+M-date,None,p2,4,{'clf__C': 10},2class
+M-date,None,p3,0,{'clf__C': 1},2class
+M-date,None,p3,1,{'clf__C': 1},2class
+M-date,None,p3,2,{'clf__C': 10},2class
+M-date,None,p3,3,{'clf__C': 1},2class
+M-date,None,p3,4,{'clf__C': 1},2class
+M-date,None,p4,0,{'clf__C': 1},2class
+M-date,None,p4,1,{'clf__C': 1},2class
+M-date,None,p4,2,{'clf__C': 1},2class
+M-date,None,p4,3,{'clf__C': 10},2class
+M-date,None,p4,4,{'clf__C': 1},2class
+M-date,None,p5,0,{'clf__C': 1},2class
+M-date,None,p5,1,{'clf__C': 1},2class
+M-date,None,p5,2,{'clf__C': 1},2class
+M-date,None,p5,3,{'clf__C': 1},2class
+M-date,None,p5,4,{'clf__C': 1},2class
+M-date,None,p6,0,{'clf__C': 1},2class
+M-date,None,p6,1,{'clf__C': 1},2class
+M-date,None,p6,2,{'clf__C': 1},2class
+M-date,None,p6,3,{'clf__C': 1},2class
+M-date,None,p6,4,{'clf__C': 1},2class
+M-date,None,p7,0,{'clf__C': 1},2class
+M-date,None,p7,1,{'clf__C': 1},2class
+M-date,None,p7,2,{'clf__C': 1},2class
+M-date,None,p7,3,{'clf__C': 1},2class
+M-date,None,p7,4,{'clf__C': 1},2class
+M-date,None,p8,0,{'clf__C': 1},2class
+M-date,None,p8,1,{'clf__C': 10},2class
+M-date,None,p8,2,{'clf__C': 1},2class
+M-date,None,p8,3,{'clf__C': 1},2class
+M-date,None,p8,4,{'clf__C': 1},2class
+M-date,None,p9,0,{'clf__C': 1},2class
+M-date,None,p9,1,{'clf__C': 1},2class
+M-date,None,p9,2,{'clf__C': 1},2class
+M-date,None,p9,3,{'clf__C': 1},2class
+M-date,None,p9,4,{'clf__C': 1},2class
+M-days,None,p0,0,{'clf__max_depth': 1},2class
+M-days,None,p0,1,{'clf__max_depth': 1},2class
+M-days,None,p0,2,{'clf__max_depth': 1},2class
+M-days,None,p0,3,{'clf__max_depth': 1},2class
+M-days,None,p0,4,{'clf__max_depth': 1},2class
+M-days,None,p1,0,{'clf__max_depth': 1},2class
+M-days,None,p1,1,{'clf__max_depth': 1},2class
+M-days,None,p1,2,{'clf__max_depth': 1},2class
+M-days,None,p1,3,{'clf__max_depth': 1},2class
+M-days,None,p1,4,{'clf__max_depth': 1},2class
+M-days,None,p2,0,{'clf__max_depth': 1},2class
+M-days,None,p2,1,{'clf__max_depth': 1},2class
+M-days,None,p2,2,{'clf__max_depth': 1},2class
+M-days,None,p2,3,{'clf__max_depth': 1},2class
+M-days,None,p2,4,{'clf__max_depth': 1},2class
+M-days,None,p3,0,{'clf__max_depth': 1},2class
+M-days,None,p3,1,{'clf__max_depth': 1},2class
+M-days,None,p3,2,{'clf__max_depth': 1},2class
+M-days,None,p3,3,{'clf__max_depth': 1},2class
+M-days,None,p3,4,{'clf__max_depth': 1},2class
+M-days,None,p4,0,{'clf__max_depth': 1},2class
+M-days,None,p4,1,{'clf__max_depth': 1},2class
+M-days,None,p4,2,{'clf__max_depth': 1},2class
+M-days,None,p4,3,{'clf__max_depth': 1},2class
+M-days,None,p4,4,{'clf__max_depth': 1},2class
+M-days,None,p5,0,{'clf__max_depth': 1},2class
+M-days,None,p5,1,{'clf__max_depth': 1},2class
+M-days,None,p5,2,{'clf__max_depth': 1},2class
+M-days,None,p5,3,{'clf__max_depth': 1},2class
+M-days,None,p5,4,{'clf__max_depth': 1},2class
+M-days,None,p6,0,{'clf__max_depth': 1},2class
+M-days,None,p6,1,{'clf__max_depth': 1},2class
+M-days,None,p6,2,{'clf__max_depth': 1},2class
+M-days,None,p6,3,{'clf__max_depth': 1},2class
+M-days,None,p6,4,{'clf__max_depth': 1},2class
+M-days,None,p7,0,{'clf__max_depth': 1},2class
+M-days,None,p7,1,{'clf__max_depth': 1},2class
+M-days,None,p7,2,{'clf__max_depth': 1},2class
+M-days,None,p7,3,{'clf__max_depth': 1},2class
+M-days,None,p7,4,{'clf__max_depth': 1},2class
+M-days,None,p8,0,{'clf__max_depth': 1},2class
+M-days,None,p8,1,{'clf__max_depth': 1},2class
+M-days,None,p8,2,{'clf__max_depth': 1},2class
+M-days,None,p8,3,{'clf__max_depth': 1},2class
+M-days,None,p8,4,{'clf__max_depth': 1},2class
+M-days,None,p9,0,{'clf__max_depth': 1},2class
+M-days,None,p9,1,{'clf__max_depth': 1},2class
+M-days,None,p9,2,{'clf__max_depth': 1},2class
+M-days,None,p9,3,{'clf__max_depth': 1},2class
+M-days,None,p9,4,{'clf__max_depth': 1},2class
+M-date+days,None,p0,0,{'clf__max_depth': 2},2class
+M-date+days,None,p0,1,{'clf__max_depth': 2},2class
+M-date+days,None,p0,2,{'clf__max_depth': 3},2class
+M-date+days,None,p0,3,{'clf__max_depth': 2},2class
+M-date+days,None,p0,4,{'clf__max_depth': 2},2class
+M-date+days,None,p1,0,{'clf__max_depth': 2},2class
+M-date+days,None,p1,1,{'clf__max_depth': 2},2class
+M-date+days,None,p1,2,{'clf__max_depth': 2},2class
+M-date+days,None,p1,3,{'clf__max_depth': 2},2class
+M-date+days,None,p1,4,{'clf__max_depth': 3},2class
+M-date+days,None,p2,0,{'clf__max_depth': 2},2class
+M-date+days,None,p2,1,{'clf__max_depth': 3},2class
+M-date+days,None,p2,2,{'clf__max_depth': 2},2class
+M-date+days,None,p2,3,{'clf__max_depth': 2},2class
+M-date+days,None,p2,4,{'clf__max_depth': 3},2class
+M-date+days,None,p3,0,{'clf__max_depth': 2},2class
+M-date+days,None,p3,1,{'clf__max_depth': 2},2class
+M-date+days,None,p3,2,{'clf__max_depth': 2},2class
+M-date+days,None,p3,3,{'clf__max_depth': 2},2class
+M-date+days,None,p3,4,{'clf__max_depth': 2},2class
+M-date+days,None,p4,0,{'clf__max_depth': 3},2class
+M-date+days,None,p4,1,{'clf__max_depth': 3},2class
+M-date+days,None,p4,2,{'clf__max_depth': 3},2class
+M-date+days,None,p4,3,{'clf__max_depth': 2},2class
+M-date+days,None,p4,4,{'clf__max_depth': 2},2class
+M-date+days,None,p5,0,{'clf__max_depth': 2},2class
+M-date+days,None,p5,1,{'clf__max_depth': 2},2class
+M-date+days,None,p5,2,{'clf__max_depth': 3},2class
+M-date+days,None,p5,3,{'clf__max_depth': 2},2class
+M-date+days,None,p5,4,{'clf__max_depth': 2},2class
+M-date+days,None,p6,0,{'clf__max_depth': 2},2class
+M-date+days,None,p6,1,{'clf__max_depth': 3},2class
+M-date+days,None,p6,2,{'clf__max_depth': 2},2class
+M-date+days,None,p6,3,{'clf__max_depth': 2},2class
+M-date+days,None,p6,4,{'clf__max_depth': 2},2class
+M-date+days,None,p7,0,{'clf__max_depth': 3},2class
+M-date+days,None,p7,1,{'clf__max_depth': 2},2class
+M-date+days,None,p7,2,{'clf__max_depth': 3},2class
+M-date+days,None,p7,3,{'clf__max_depth': 2},2class
+M-date+days,None,p7,4,{'clf__max_depth': 2},2class
+M-date+days,None,p8,0,{'clf__max_depth': 3},2class
+M-date+days,None,p8,1,{'clf__max_depth': 2},2class
+M-date+days,None,p8,2,{'clf__max_depth': 2},2class
+M-date+days,None,p8,3,{'clf__max_depth': 3},2class
+M-date+days,None,p8,4,{'clf__max_depth': 2},2class
+M-date+days,None,p9,0,{'clf__max_depth': 3},2class
+M-date+days,None,p9,1,{'clf__max_depth': 2},2class
+M-date+days,None,p9,2,{'clf__max_depth': 2},2class
+M-date+days,None,p9,3,{'clf__max_depth': 3},2class
+M-date+days,None,p9,4,{'clf__max_depth': 2},2class
+T,None,p0,0,{'clf__C': 10},2class
+T,None,p0,1,{'clf__C': 0.01},2class
+T,None,p0,2,{'clf__C': 0.01},2class
+T,None,p0,3,{'clf__C': 10},2class
+T,None,p0,4,{'clf__C': 10},2class
+T,None,p1,0,{'clf__C': 10},2class
+T,None,p1,1,{'clf__C': 1},2class
+T,None,p1,2,{'clf__C': 0.01},2class
+T,None,p1,3,{'clf__C': 0.01},2class
+T,None,p1,4,{'clf__C': 100},2class
+T,None,p2,0,{'clf__C': 10},2class
+T,None,p2,1,{'clf__C': 10},2class
+T,None,p2,2,{'clf__C': 0.01},2class
+T,None,p2,3,{'clf__C': 10},2class
+T,None,p2,4,{'clf__C': 0.01},2class
+T,None,p3,0,{'clf__C': 100},2class
+T,None,p3,1,{'clf__C': 100},2class
+T,None,p3,2,{'clf__C': 10},2class
+T,None,p3,3,{'clf__C': 100},2class
+T,None,p3,4,{'clf__C': 0.01},2class
+T,None,p4,0,{'clf__C': 0.01},2class
+T,None,p4,1,{'clf__C': 100},2class
+T,None,p4,2,{'clf__C': 0.01},2class
+T,None,p4,3,{'clf__C': 0.01},2class
+T,None,p4,4,{'clf__C': 100},2class
+T,None,p5,0,{'clf__C': 10},2class
+T,None,p5,1,{'clf__C': 0.01},2class
+T,None,p5,2,{'clf__C': 0.01},2class
+T,None,p5,3,{'clf__C': 10},2class
+T,None,p5,4,{'clf__C': 100},2class
+T,None,p6,0,{'clf__C': 0.01},2class
+T,None,p6,1,{'clf__C': 10},2class
+T,None,p6,2,{'clf__C': 10},2class
+T,None,p6,3,{'clf__C': 0.01},2class
+T,None,p6,4,{'clf__C': 10},2class
+T,None,p7,0,{'clf__C': 10},2class
+T,None,p7,1,{'clf__C': 0.01},2class
+T,None,p7,2,{'clf__C': 10},2class
+T,None,p7,3,{'clf__C': 0.01},2class
+T,None,p7,4,{'clf__C': 10},2class
+T,None,p8,0,{'clf__C': 10},2class
+T,None,p8,1,{'clf__C': 100},2class
+T,None,p8,2,{'clf__C': 0.01},2class
+T,None,p8,3,{'clf__C': 100},2class
+T,None,p8,4,{'clf__C': 100},2class
+T,None,p9,0,{'clf__C': 0.01},2class
+T,None,p9,1,{'clf__C': 100},2class
+T,None,p9,2,{'clf__C': 100},2class
+T,None,p9,3,{'clf__C': 0.01},2class
+T,None,p9,4,{'clf__C': 100},2class
+M-order,balanced,p0,0,{'clf__C': 0.01},2class
+M-order,balanced,p0,1,{'clf__C': 0.01},2class
+M-order,balanced,p0,2,{'clf__C': 0.01},2class
+M-order,balanced,p0,3,{'clf__C': 0.01},2class
+M-order,balanced,p0,4,{'clf__C': 0.01},2class
+M-order,balanced,p1,0,{'clf__C': 0.01},2class
+M-order,balanced,p1,1,{'clf__C': 0.01},2class
+M-order,balanced,p1,2,{'clf__C': 0.01},2class
+M-order,balanced,p1,3,{'clf__C': 0.01},2class
+M-order,balanced,p1,4,{'clf__C': 0.01},2class
+M-order,balanced,p2,0,{'clf__C': 0.01},2class
+M-order,balanced,p2,1,{'clf__C': 0.01},2class
+M-order,balanced,p2,2,{'clf__C': 0.01},2class
+M-order,balanced,p2,3,{'clf__C': 0.01},2class
+M-order,balanced,p2,4,{'clf__C': 0.01},2class
+M-order,balanced,p3,0,{'clf__C': 0.01},2class
+M-order,balanced,p3,1,{'clf__C': 0.01},2class
+M-order,balanced,p3,2,{'clf__C': 0.01},2class
+M-order,balanced,p3,3,{'clf__C': 0.01},2class
+M-order,balanced,p3,4,{'clf__C': 0.01},2class
+M-order,balanced,p4,0,{'clf__C': 0.01},2class
+M-order,balanced,p4,1,{'clf__C': 0.01},2class
+M-order,balanced,p4,2,{'clf__C': 0.01},2class
+M-order,balanced,p4,3,{'clf__C': 0.01},2class
+M-order,balanced,p4,4,{'clf__C': 0.01},2class
+M-order,balanced,p5,0,{'clf__C': 0.01},2class
+M-order,balanced,p5,1,{'clf__C': 0.01},2class
+M-order,balanced,p5,2,{'clf__C': 0.01},2class
+M-order,balanced,p5,3,{'clf__C': 0.01},2class
+M-order,balanced,p5,4,{'clf__C': 0.01},2class
+M-order,balanced,p6,0,{'clf__C': 0.01},2class
+M-order,balanced,p6,1,{'clf__C': 0.01},2class
+M-order,balanced,p6,2,{'clf__C': 0.01},2class
+M-order,balanced,p6,3,{'clf__C': 0.01},2class
+M-order,balanced,p6,4,{'clf__C': 0.01},2class
+M-order,balanced,p7,0,{'clf__C': 0.01},2class
+M-order,balanced,p7,1,{'clf__C': 0.01},2class
+M-order,balanced,p7,2,{'clf__C': 0.01},2class
+M-order,balanced,p7,3,{'clf__C': 0.01},2class
+M-order,balanced,p7,4,{'clf__C': 0.01},2class
+M-order,balanced,p8,0,{'clf__C': 0.01},2class
+M-order,balanced,p8,1,{'clf__C': 0.01},2class
+M-order,balanced,p8,2,{'clf__C': 0.01},2class
+M-order,balanced,p8,3,{'clf__C': 0.01},2class
+M-order,balanced,p8,4,{'clf__C': 0.01},2class
+M-order,balanced,p9,0,{'clf__C': 0.01},2class
+M-order,balanced,p9,1,{'clf__C': 0.01},2class
+M-order,balanced,p9,2,{'clf__C': 0.01},2class
+M-order,balanced,p9,3,{'clf__C': 0.01},2class
+M-order,balanced,p9,4,{'clf__C': 0.01},2class
+M-date,balanced,p0,0,{'clf__C': 1},2class
+M-date,balanced,p0,1,{'clf__C': 0.01},2class
+M-date,balanced,p0,2,{'clf__C': 0.1},2class
+M-date,balanced,p0,3,{'clf__C': 0.01},2class
+M-date,balanced,p0,4,{'clf__C': 1},2class
+M-date,balanced,p1,0,{'clf__C': 1},2class
+M-date,balanced,p1,1,{'clf__C': 0.01},2class
+M-date,balanced,p1,2,{'clf__C': 1},2class
+M-date,balanced,p1,3,{'clf__C': 10},2class
+M-date,balanced,p1,4,{'clf__C': 0.01},2class
+M-date,balanced,p2,0,{'clf__C': 0.01},2class
+M-date,balanced,p2,1,{'clf__C': 1},2class
+M-date,balanced,p2,2,{'clf__C': 0.1},2class
+M-date,balanced,p2,3,{'clf__C': 0.01},2class
+M-date,balanced,p2,4,{'clf__C': 10},2class
+M-date,balanced,p3,0,{'clf__C': 0.01},2class
+M-date,balanced,p3,1,{'clf__C': 0.01},2class
+M-date,balanced,p3,2,{'clf__C': 0.01},2class
+M-date,balanced,p3,3,{'clf__C': 0.01},2class
+M-date,balanced,p3,4,{'clf__C': 0.01},2class
+M-date,balanced,p4,0,{'clf__C': 1},2class
+M-date,balanced,p4,1,{'clf__C': 1},2class
+M-date,balanced,p4,2,{'clf__C': 10},2class
+M-date,balanced,p4,3,{'clf__C': 1},2class
+M-date,balanced,p4,4,{'clf__C': 0.01},2class
+M-date,balanced,p5,0,{'clf__C': 0.01},2class
+M-date,balanced,p5,1,{'clf__C': 0.01},2class
+M-date,balanced,p5,2,{'clf__C': 0.01},2class
+M-date,balanced,p5,3,{'clf__C': 10},2class
+M-date,balanced,p5,4,{'clf__C': 10},2class
+M-date,balanced,p6,0,{'clf__C': 0.1},2class
+M-date,balanced,p6,1,{'clf__C': 0.01},2class
+M-date,balanced,p6,2,{'clf__C': 0.01},2class
+M-date,balanced,p6,3,{'clf__C': 1},2class
+M-date,balanced,p6,4,{'clf__C': 1},2class
+M-date,balanced,p7,0,{'clf__C': 1},2class
+M-date,balanced,p7,1,{'clf__C': 0.01},2class
+M-date,balanced,p7,2,{'clf__C': 0.01},2class
+M-date,balanced,p7,3,{'clf__C': 1},2class
+M-date,balanced,p7,4,{'clf__C': 0.01},2class
+M-date,balanced,p8,0,{'clf__C': 0.01},2class
+M-date,balanced,p8,1,{'clf__C': 0.01},2class
+M-date,balanced,p8,2,{'clf__C': 10},2class
+M-date,balanced,p8,3,{'clf__C': 0.01},2class
+M-date,balanced,p8,4,{'clf__C': 0.01},2class
+M-date,balanced,p9,0,{'clf__C': 0.1},2class
+M-date,balanced,p9,1,{'clf__C': 0.1},2class
+M-date,balanced,p9,2,{'clf__C': 0.01},2class
+M-date,balanced,p9,3,{'clf__C': 10},2class
+M-date,balanced,p9,4,{'clf__C': 1},2class
+M-days,balanced,p0,0,{'clf__max_depth': 1},2class
+M-days,balanced,p0,1,{'clf__max_depth': 1},2class
+M-days,balanced,p0,2,{'clf__max_depth': 1},2class
+M-days,balanced,p0,3,{'clf__max_depth': 1},2class
+M-days,balanced,p0,4,{'clf__max_depth': 1},2class
+M-days,balanced,p1,0,{'clf__max_depth': 1},2class
+M-days,balanced,p1,1,{'clf__max_depth': 1},2class
+M-days,balanced,p1,2,{'clf__max_depth': 1},2class
+M-days,balanced,p1,3,{'clf__max_depth': 1},2class
+M-days,balanced,p1,4,{'clf__max_depth': 1},2class
+M-days,balanced,p2,0,{'clf__max_depth': 1},2class
+M-days,balanced,p2,1,{'clf__max_depth': 1},2class
+M-days,balanced,p2,2,{'clf__max_depth': 1},2class
+M-days,balanced,p2,3,{'clf__max_depth': 1},2class
+M-days,balanced,p2,4,{'clf__max_depth': 1},2class
+M-days,balanced,p3,0,{'clf__max_depth': 1},2class
+M-days,balanced,p3,1,{'clf__max_depth': 1},2class
+M-days,balanced,p3,2,{'clf__max_depth': 1},2class
+M-days,balanced,p3,3,{'clf__max_depth': 1},2class
+M-days,balanced,p3,4,{'clf__max_depth': 1},2class
+M-days,balanced,p4,0,{'clf__max_depth': 1},2class
+M-days,balanced,p4,1,{'clf__max_depth': 1},2class
+M-days,balanced,p4,2,{'clf__max_depth': 1},2class
+M-days,balanced,p4,3,{'clf__max_depth': 1},2class
+M-days,balanced,p4,4,{'clf__max_depth': 1},2class
+M-days,balanced,p5,0,{'clf__max_depth': 1},2class
+M-days,balanced,p5,1,{'clf__max_depth': 1},2class
+M-days,balanced,p5,2,{'clf__max_depth': 1},2class
+M-days,balanced,p5,3,{'clf__max_depth': 1},2class
+M-days,balanced,p5,4,{'clf__max_depth': 1},2class
+M-days,balanced,p6,0,{'clf__max_depth': 1},2class
+M-days,balanced,p6,1,{'clf__max_depth': 1},2class
+M-days,balanced,p6,2,{'clf__max_depth': 1},2class
+M-days,balanced,p6,3,{'clf__max_depth': 1},2class
+M-days,balanced,p6,4,{'clf__max_depth': 1},2class
+M-days,balanced,p7,0,{'clf__max_depth': 1},2class
+M-days,balanced,p7,1,{'clf__max_depth': 1},2class
+M-days,balanced,p7,2,{'clf__max_depth': 1},2class
+M-days,balanced,p7,3,{'clf__max_depth': 1},2class
+M-days,balanced,p7,4,{'clf__max_depth': 1},2class
+M-days,balanced,p8,0,{'clf__max_depth': 1},2class
+M-days,balanced,p8,1,{'clf__max_depth': 1},2class
+M-days,balanced,p8,2,{'clf__max_depth': 1},2class
+M-days,balanced,p8,3,{'clf__max_depth': 1},2class
+M-days,balanced,p8,4,{'clf__max_depth': 1},2class
+M-days,balanced,p9,0,{'clf__max_depth': 1},2class
+M-days,balanced,p9,1,{'clf__max_depth': 1},2class
+M-days,balanced,p9,2,{'clf__max_depth': 1},2class
+M-days,balanced,p9,3,{'clf__max_depth': 1},2class
+M-days,balanced,p9,4,{'clf__max_depth': 1},2class
+M-date+days,balanced,p0,0,{'clf__max_depth': 2},2class
+M-date+days,balanced,p0,1,{'clf__max_depth': 2},2class
+M-date+days,balanced,p0,2,{'clf__max_depth': 3},2class
+M-date+days,balanced,p0,3,{'clf__max_depth': 2},2class
+M-date+days,balanced,p0,4,{'clf__max_depth': 3},2class
+M-date+days,balanced,p1,0,{'clf__max_depth': 3},2class
+M-date+days,balanced,p1,1,{'clf__max_depth': 2},2class
+M-date+days,balanced,p1,2,{'clf__max_depth': 2},2class
+M-date+days,balanced,p1,3,{'clf__max_depth': 2},2class
+M-date+days,balanced,p1,4,{'clf__max_depth': 3},2class
+M-date+days,balanced,p2,0,{'clf__max_depth': 3},2class
+M-date+days,balanced,p2,1,{'clf__max_depth': 3},2class
+M-date+days,balanced,p2,2,{'clf__max_depth': 2},2class
+M-date+days,balanced,p2,3,{'clf__max_depth': 2},2class
+M-date+days,balanced,p2,4,{'clf__max_depth': 3},2class
+M-date+days,balanced,p3,0,{'clf__max_depth': 2},2class
+M-date+days,balanced,p3,1,{'clf__max_depth': 2},2class
+M-date+days,balanced,p3,2,{'clf__max_depth': 2},2class
+M-date+days,balanced,p3,3,{'clf__max_depth': 2},2class
+M-date+days,balanced,p3,4,{'clf__max_depth': 3},2class
+M-date+days,balanced,p4,0,{'clf__max_depth': 5},2class
+M-date+days,balanced,p4,1,{'clf__max_depth': 3},2class
+M-date+days,balanced,p4,2,{'clf__max_depth': 3},2class
+M-date+days,balanced,p4,3,{'clf__max_depth': 2},2class
+M-date+days,balanced,p4,4,{'clf__max_depth': 3},2class
+M-date+days,balanced,p5,0,{'clf__max_depth': 5},2class
+M-date+days,balanced,p5,1,{'clf__max_depth': 2},2class
+M-date+days,balanced,p5,2,{'clf__max_depth': 3},2class
+M-date+days,balanced,p5,3,{'clf__max_depth': 2},2class
+M-date+days,balanced,p5,4,{'clf__max_depth': 2},2class
+M-date+days,balanced,p6,0,{'clf__max_depth': 3},2class
+M-date+days,balanced,p6,1,{'clf__max_depth': 4},2class
+M-date+days,balanced,p6,2,{'clf__max_depth': 3},2class
+M-date+days,balanced,p6,3,{'clf__max_depth': 2},2class
+M-date+days,balanced,p6,4,{'clf__max_depth': 2},2class
+M-date+days,balanced,p7,0,{'clf__max_depth': 4},2class
+M-date+days,balanced,p7,1,{'clf__max_depth': 3},2class
+M-date+days,balanced,p7,2,{'clf__max_depth': 3},2class
+M-date+days,balanced,p7,3,{'clf__max_depth': 2},2class
+M-date+days,balanced,p7,4,{'clf__max_depth': 3},2class
+M-date+days,balanced,p8,0,{'clf__max_depth': 3},2class
+M-date+days,balanced,p8,1,{'clf__max_depth': 2},2class
+M-date+days,balanced,p8,2,{'clf__max_depth': 3},2class
+M-date+days,balanced,p8,3,{'clf__max_depth': 4},2class
+M-date+days,balanced,p8,4,{'clf__max_depth': 2},2class
+M-date+days,balanced,p9,0,{'clf__max_depth': 4},2class
+M-date+days,balanced,p9,1,{'clf__max_depth': 2},2class
+M-date+days,balanced,p9,2,{'clf__max_depth': 2},2class
+M-date+days,balanced,p9,3,{'clf__max_depth': 3},2class
+M-date+days,balanced,p9,4,{'clf__max_depth': 2},2class
+T,balanced,p0,0,{'clf__C': 10},2class
+T,balanced,p0,1,{'clf__C': 0.01},2class
+T,balanced,p0,2,{'clf__C': 0.01},2class
+T,balanced,p0,3,{'clf__C': 1},2class
+T,balanced,p0,4,{'clf__C': 10},2class
+T,balanced,p1,0,{'clf__C': 10},2class
+T,balanced,p1,1,{'clf__C': 1},2class
+T,balanced,p1,2,{'clf__C': 0.01},2class
+T,balanced,p1,3,{'clf__C': 0.01},2class
+T,balanced,p1,4,{'clf__C': 10},2class
+T,balanced,p2,0,{'clf__C': 10},2class
+T,balanced,p2,1,{'clf__C': 1},2class
+T,balanced,p2,2,{'clf__C': 0.01},2class
+T,balanced,p2,3,{'clf__C': 100},2class
+T,balanced,p2,4,{'clf__C': 0.01},2class
+T,balanced,p3,0,{'clf__C': 100},2class
+T,balanced,p3,1,{'clf__C': 100},2class
+T,balanced,p3,2,{'clf__C': 10},2class
+T,balanced,p3,3,{'clf__C': 10},2class
+T,balanced,p3,4,{'clf__C': 0.01},2class
+T,balanced,p4,0,{'clf__C': 0.01},2class
+T,balanced,p4,1,{'clf__C': 10},2class
+T,balanced,p4,2,{'clf__C': 0.01},2class
+T,balanced,p4,3,{'clf__C': 0.01},2class
+T,balanced,p4,4,{'clf__C': 10},2class
+T,balanced,p5,0,{'clf__C': 1},2class
+T,balanced,p5,1,{'clf__C': 0.01},2class
+T,balanced,p5,2,{'clf__C': 0.01},2class
+T,balanced,p5,3,{'clf__C': 100},2class
+T,balanced,p5,4,{'clf__C': 10},2class
+T,balanced,p6,0,{'clf__C': 0.01},2class
+T,balanced,p6,1,{'clf__C': 10},2class
+T,balanced,p6,2,{'clf__C': 100},2class
+T,balanced,p6,3,{'clf__C': 0.01},2class
+T,balanced,p6,4,{'clf__C': 10},2class
+T,balanced,p7,0,{'clf__C': 10},2class
+T,balanced,p7,1,{'clf__C': 0.01},2class
+T,balanced,p7,2,{'clf__C': 10},2class
+T,balanced,p7,3,{'clf__C': 0.01},2class
+T,balanced,p7,4,{'clf__C': 10},2class
+T,balanced,p8,0,{'clf__C': 10},2class
+T,balanced,p8,1,{'clf__C': 10},2class
+T,balanced,p8,2,{'clf__C': 0.01},2class
+T,balanced,p8,3,{'clf__C': 10},2class
+T,balanced,p8,4,{'clf__C': 10},2class
+T,balanced,p9,0,{'clf__C': 0.01},2class
+T,balanced,p9,1,{'clf__C': 10},2class
+T,balanced,p9,2,{'clf__C': 100},2class
+T,balanced,p9,3,{'clf__C': 0.01},2class
+T,balanced,p9,4,{'clf__C': 10},2class
