@@ -1,0 +1,35 @@
+[REV1B B5] representation-matched comparison
+ok       b5_summary.csv                                               rows=    22 max|diff|=0
+ok       b5_ranking.csv                                               rows=     5 max|diff|=0
+ok       b5_contrasts.csv                                             rows=    30 max|diff|=0
+3/3 tables identical
+[REV1B B6a] thermal deposit facts and ambient-subtracted refit
+ok       session_oof.parquet                                          rows= 13400 max|diff|=0
+ok       nested_choices.csv                                           rows=   100 max|diff|=0
+2/2 tables identical
+ok       thermal_ambient_summary.csv                                  rows=     5 max|diff|=0
+ok       thermal_ambient_contrasts.csv                                rows=     3 max|diff|=0
+ok       ambient_proxy_by_label.csv                                   rows=    12 max|diff|=0
+3/3 tables identical
+[REV1B B6b] capture count (registered manifest)
+ok       capture_count_contrasts.csv                                  rows=    39 max|diff|=0
+ok       capture_count_summary.csv                                    rows=    18 max|diff|=0
+ok       captures_per_session.csv                                     rows=     4 max|diff|=0
+ok       fold_scores.parquet                                          rows= 12300 max|diff|=0
+4/4 tables identical
+[REV1B B7a] all-GPU manifest beside the registered manifest
+ok       capture_count_contrasts.csv                                  rows=    39 max|diff|=0
+ok       capture_count_summary.csv                                    rows=    18 max|diff|=0
+ok       captures_per_session.csv                                     rows=     4 max|diff|=0
+ok       fold_scores.parquet                                          rows= 12300 max|diff|=0
+4/4 tables identical
+ok       all_gpu_values.csv                                           rows=   460 max|diff|=0
+ok       all_gpu_intervals.csv                                        rows=    85 max|diff|=0
+2/2 tables identical
+[REV1B B7b] knock-CNN seed variability (shipped GPU-host seed fits)
+ok       seed_session_oof.parquet                                     rows= 80400 max|diff|=0
+ok       seed_estimates.csv                                           rows=    30 max|diff|=0
+ok       seed_contrasts.csv                                           rows=    15 max|diff|=0
+ok       seed_variability.csv                                         rows=    33 max|diff|=0
+4/4 tables identical
+REV1B B5-B7: regenerated tables and SUMMARY_pipeline.md identical to the shipped ones

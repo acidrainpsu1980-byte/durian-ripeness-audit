@@ -1,0 +1,5 @@
+sensor,captures_median,captures_min,captures_max,sessions_with_1,sessions_with_2,sessions_with_3plus
+thermal,6.0,4,12,0,0,268
+multispectral,6.0,5,17,0,0,268
+sound,2.0,1,2,105,163,0
+rgb,6.0,5,12,0,0,268

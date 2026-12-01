@@ -11,6 +11,8 @@
 #                power/harvest scenarios (docs/protocol) (~32 min; ANCHOR_CNN=1 retrains the 17 round-1 knock CNNs, ~2.5 h)
 #   REV1_LABEL=1 revision-1 label-policy sensitivity analysis (RA3), results/revision1/label_policy (under 1 min; LP_REFIT=1 refits, ~30 min)
 #   REV1_ANCHOR=1 revision-1 anchor-window sensitivity analysis (RA1), results/revision1/anchor_window, from the shipped GPU-host fits (~50 min)
+#   REV1B=1      revision-1b analyses (docs/ANALYSIS_PLAN_revision1b.md); B5-B7: results/revision1b/{b5_representation,b6_thermal,b6_captures,
+#                b7_hardware,b7_knock_seeds} from the shipped fits (~3 min; REV1B_REFIT=1 refits B5a and B6a, ~20 min; src/revision1b/run_b5_b7.sh)
 set -euo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=${OMP_NUM_THREADS:-4}   # keep >= 4: with 1 thread three lbfgs logistic fits drift at the 1e-2 level
@@ -196,5 +198,10 @@ if [ "${REVISION1:-0}" = "1" ] || [ "${REV1_ANCHOR:-0}" = "1" ]; then
   # shipped inputs reproduces results/v21, round2-round7, then regenerates every table and compares with the shipped ones (~50 min)
   echo "[REV1_ANCHOR] anchor window (revision 1, RA1) -> results_repro/revision1/anchor_window"
   bash src/revision1/anchor_window/run_anchor_window.sh results_repro/revision1/anchor_window results/revision1/anchor_window
+fi
+if [ "${REV1B:-0}" = "1" ]; then
+  # Revision 1b (Reviewer 5): B5 representation-matched comparison, B6 thermal and capture-count controls, B7 knock-CNN hardware and seeds
+  echo "[REV1B] B5-B7 (revision 1b) -> results_repro/revision1b"
+  bash src/revision1b/run_b5_b7.sh
 fi
 echo "done: all regenerated tables are identical to the shipped ones"
