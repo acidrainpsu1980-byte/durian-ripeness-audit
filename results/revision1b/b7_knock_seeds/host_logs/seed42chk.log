@@ -1,0 +1,8 @@
+device cuda torch 2.14.1+cu130 seed 42 knock labels changed 522
+p0:outer:0: train 9695 test 3582 knock acc 0.715 7s
+p0:pair:12: train 7504 test 6324 knock acc 0.699 5s
+p3:outer:2: train 9978 test 3256 knock acc 0.680 7s
+p5:pair:04: train 7488 test 6353 knock acc 0.681 5s
+p9:outer:4: train 10139 test 3024 knock acc 0.703 7s
+p9:pair:34: train 7663 test 6075 knock acc 0.682 5s
+DONE

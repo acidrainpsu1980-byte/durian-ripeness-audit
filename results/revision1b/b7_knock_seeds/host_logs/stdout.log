@@ -1,0 +1,35 @@
+torch 2.14.1+cu130 cuda 13.0 cudnn 92400 NVIDIA GeForce RTX 3090 Ti
+job,md5_new,md5_shipped,identical
+p0:outer:0,b2ab1b357601ceb1f52f2f5a65a5bc3e,b2ab1b357601ceb1f52f2f5a65a5bc3e,1
+p0:pair:12,22b3748676ccfd31fa055f6ed59544d5,22b3748676ccfd31fa055f6ed59544d5,1
+p3:outer:2,7b24bf8fa68d60e1f4b152406ec3d989,7b24bf8fa68d60e1f4b152406ec3d989,1
+p5:pair:04,2e647e3f898e361020091ee24b17724a,2e647e3f898e361020091ee24b17724a,1
+p9:outer:4,23ffcaa7e1cbdd2bb6605fe888977800,23ffcaa7e1cbdd2bb6605fe888977800,1
+p9:pair:34,def4b388ea69254fca5057da5f88571a,def4b388ea69254fca5057da5f88571a,1
+==> seed1.log <==
+p9:pair:34: train 7663 test 6075 knock acc 0.680 19s
+DONE
+
+==> seed2.log <==
+p9:pair:34: train 7663 test 6075 knock acc 0.685 19s
+DONE
+
+==> seed3.log <==
+p9:pair:34: train 7663 test 6075 knock acc 0.687 19s
+DONE
+
+==> seed4.log <==
+p9:pair:34: train 7663 test 6075 knock acc 0.684 19s
+DONE
+
+==> seed42chk.log <==
+p9:pair:34: train 7663 test 6075 knock acc 0.682 5s
+DONE
+seed 1 fits 150
+seed 2 fits 150
+seed 3 fits 150
+seed 4 fits 150
+-rw-r--r-- 1 root root 28M Dec  1 09:37 knock_seed_fits.tgz
+-rw-r--r-- 1 root root 106 Dec  1 08:43 env.txt
+-rw-r--r-- 1 root root 28M Dec  1 09:37 knock_seed_fits.tgz
+-rw-r--r-- 1 root root 508 Dec  1 08:44 seed42_check.csv

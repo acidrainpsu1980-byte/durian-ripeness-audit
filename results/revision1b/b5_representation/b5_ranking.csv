@@ -1,0 +1,6 @@
+representation,thermal,multispectral,sound,rgb,order_best_to_worst,same_order_as_pipeline_fixed,best_sensor
+pipeline_fixed,2,4,1,3,sound > thermal > rgb > multispectral,True,sound
+pipeline_nested,2,4,1,3,sound > thermal > rgb > multispectral,True,sound
+hc_lr,2,4,1,3,sound > thermal > rgb > multispectral,True,sound
+hc_lgbm,2,4,1,3,sound > thermal > rgb > multispectral,True,sound
+probe_r5,1,3,2,4,thermal > sound > multispectral > rgb,False,thermal

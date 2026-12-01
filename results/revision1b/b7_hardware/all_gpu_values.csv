@@ -1,0 +1,461 @@
+source,item,quantity,registered,all_gpu,diff,diff_unit
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal,ten_foldmean_f1_mean,0.755645897825654,0.755645897825654,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal,ten_foldmean_f1_min,0.7089648870768896,0.7089648870768896,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal,ten_foldmean_f1_max,0.7902017714767473,0.7902017714767473,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal,ten_pooled_f1_mean,0.7551685570179145,0.7551685570179145,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal,ten_foldmean_acc_mean,0.8343666206399639,0.8343666206399639,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal,ten_pooled_acc_mean,0.833955223880597,0.833955223880597,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral,ten_foldmean_f1_mean,0.6747395182899284,0.6747395182899284,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral,ten_foldmean_f1_min,0.6517113906409934,0.6517113906409934,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral,ten_foldmean_f1_max,0.6951169768571944,0.6951169768571944,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral,ten_pooled_f1_mean,0.6769034060706087,0.6769034060706087,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral,ten_foldmean_acc_mean,0.7496538537802064,0.7496538537802064,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral,ten_pooled_acc_mean,0.7496268656716418,0.7496268656716418,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound,ten_foldmean_f1_mean,0.812702595368663,0.8126860440187784,-0.0016551349884541544,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound,ten_foldmean_f1_min,0.7843100278392139,0.7843100278392139,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound,ten_foldmean_f1_max,0.8353129486910881,0.8353129486910881,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound,ten_pooled_f1_mean,0.8144250300264189,0.8144250300264189,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound,ten_foldmean_acc_mean,0.8848361840813552,0.8848608373941442,0.0024653312789002513,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound,ten_pooled_acc_mean,0.8847014925373134,0.8847014925373134,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_rgb,ten_foldmean_f1_mean,0.7346731305379253,0.7346731305379253,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_rgb,ten_foldmean_f1_min,0.6881503267106421,0.6881503267106421,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_rgb,ten_foldmean_f1_max,0.7775615514559788,0.7775615514559788,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_rgb,ten_pooled_f1_mean,0.7377171250941488,0.7377171250941488,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_rgb,ten_foldmean_acc_mean,0.8024348119614417,0.8024348119614417,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_rgb,ten_pooled_acc_mean,0.8026119402985075,0.8026119402985075,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|mean,ten_foldmean_f1_mean,0.7611037083041682,0.7611037083041682,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|mean,ten_foldmean_f1_min,0.7319698145764026,0.7319698145764026,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|mean,ten_foldmean_f1_max,0.7898668450237917,0.7898668450237917,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|mean,ten_pooled_f1_mean,0.762085659830409,0.762085659830409,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|mean,ten_foldmean_acc_mean,0.8433484772785746,0.8433484772785746,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|mean,ten_pooled_acc_mean,0.842910447761194,0.842910447761194,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|product,ten_foldmean_f1_mean,0.7613884057896922,0.7613884057896922,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|product,ten_foldmean_f1_min,0.7295488988040376,0.7295488988040376,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|product,ten_foldmean_f1_max,0.7915657972024509,0.7915657972024509,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|product,ten_pooled_f1_mean,0.7622859470278034,0.7622859470278034,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|product,ten_foldmean_acc_mean,0.8440366850454092,0.8440366850454092,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|product,ten_pooled_acc_mean,0.8436567164179104,0.8436567164179104,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|mean,ten_foldmean_f1_mean,0.797092814440353,0.7968700976411401,-0.022271679921281873,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|mean,ten_foldmean_f1_min,0.7777740708663841,0.7777740708663841,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|mean,ten_foldmean_f1_max,0.8077569114249442,0.8077569114249442,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|mean,ten_pooled_f1_mean,0.7988531879713279,0.7985911998937985,-0.02619880775294181,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|mean,ten_foldmean_acc_mean,0.8733163902040563,0.8732850028845334,-0.003138731952290197,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|mean,ten_pooled_acc_mean,0.873134328358209,0.873134328358209,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|product,ten_foldmean_f1_mean,0.7967842070716253,0.7975955098724018,0.08113028007764589,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|product,ten_foldmean_f1_min,0.7705271955080535,0.7705271955080535,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|product,ten_foldmean_f1_max,0.8133344070559614,0.8133344070559614,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|product,ten_pooled_f1_mean,0.798636843019979,0.799199984698214,0.05631416782350129,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|product,ten_foldmean_acc_mean,0.8736731463867133,0.8740765416758862,0.04033952891728809,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|product,ten_pooled_acc_mean,0.8735074626865673,0.8738805970149255,0.03731343283581712,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|mean,ten_foldmean_f1_mean,0.7945433958633897,0.7945433958633897,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|mean,ten_foldmean_f1_min,0.7581782443486869,0.7581782443486869,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|mean,ten_foldmean_f1_max,0.8303674757410082,0.8303674757410082,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|mean,ten_pooled_f1_mean,0.7958409365031104,0.7958409365031104,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|mean,ten_foldmean_acc_mean,0.8666516014820683,0.8666516014820683,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|mean,ten_pooled_acc_mean,0.8664179104477613,0.8664179104477613,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|product,ten_foldmean_f1_mean,0.7998170250176433,0.7998170250176433,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|product,ten_foldmean_f1_min,0.7688183488082796,0.7688183488082796,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|product,ten_foldmean_f1_max,0.8225857123425773,0.8225857123425773,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|product,ten_pooled_f1_mean,0.8016834792453315,0.8016834792453315,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|product,ten_foldmean_acc_mean,0.871039688414229,0.871039688414229,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|product,ten_pooled_acc_mean,0.8708955223880597,0.8708955223880597,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|mean,ten_foldmean_f1_mean,0.8002074300368875,0.8006637451467405,0.04563151098530005,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|mean,ten_foldmean_f1_min,0.7805772989492463,0.7805772989492463,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|mean,ten_foldmean_f1_max,0.8306839845811261,0.8306839845811261,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|mean,ten_pooled_f1_mean,0.8024448459489388,0.8026425285241932,0.019768257525432098,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|mean,ten_foldmean_acc_mean,0.874067936780409,0.8741704703449912,0.010253356458223006,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|mean,ten_pooled_acc_mean,0.8742537313432835,0.8742537313432835,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|product,ten_foldmean_f1_mean,0.7970325713321144,0.7983592598190156,0.13266884869012063,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|product,ten_foldmean_f1_min,0.7689149108371076,0.7689149108371076,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|product,ten_foldmean_f1_max,0.8209806229937066,0.8209806229937066,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|product,ten_pooled_f1_mean,0.7986529692072876,0.7997362105065109,0.10832412992233253,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|product,ten_foldmean_acc_mean,0.8692487085533409,0.8700538615324069,0.08051529790660261,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|product,ten_pooled_acc_mean,0.8694029850746269,0.8701492537313433,0.07462686567164534,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|mean,ten_foldmean_f1_mean,0.7340979872070639,0.7340979872070639,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|mean,ten_foldmean_f1_min,0.7057197625168293,0.7057197625168293,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|mean,ten_foldmean_f1_max,0.760321276975957,0.760321276975957,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|mean,ten_pooled_f1_mean,0.7378888079480295,0.7378888079480295,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|mean,ten_foldmean_acc_mean,0.8079674296334213,0.8079674296334213,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|mean,ten_pooled_acc_mean,0.8082089552238806,0.8082089552238806,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|product,ten_foldmean_f1_mean,0.7373465030427302,0.7373465030427302,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|product,ten_foldmean_f1_min,0.6992945746708765,0.6992945746708765,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|product,ten_foldmean_f1_max,0.7770042687689953,0.7770042687689953,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|product,ten_pooled_f1_mean,0.7406301739711271,0.7406301739711271,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|product,ten_foldmean_acc_mean,0.8088455573845332,0.8088455573845332,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|product,ten_pooled_acc_mean,0.808955223880597,0.808955223880597,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|mean,ten_foldmean_f1_mean,0.8299053279091106,0.8298277349497853,-0.007759295932530108,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|mean,ten_foldmean_f1_min,0.8155661795856617,0.8155661795856617,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|mean,ten_foldmean_f1_max,0.8517387374601709,0.8509628078669174,-0.07759295932535659,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|mean,ten_pooled_f1_mean,0.8322040482405603,0.8321124581927277,-0.009159004783254598,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|mean,ten_foldmean_acc_mean,0.8930493024060672,0.8930493024060672,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|mean,ten_pooled_acc_mean,0.8932835820895523,0.8932835820895523,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|product,ten_foldmean_f1_mean,0.8351175498959442,0.835997410775805,0.08798608798608054,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|product,ten_foldmean_f1_min,0.8236335403726708,0.8236335403726708,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|product,ten_foldmean_f1_max,0.8559619000332509,0.8559619000332509,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|product,ten_pooled_f1_mean,0.8370777233680533,0.838062786640713,0.09850632726596809,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|product,ten_foldmean_acc_mean,0.8971565856996291,0.8978905924336358,0.0734006734006698,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|product,ten_pooled_acc_mean,0.8973880597014926,0.8981343283582088,0.07462686567162313,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|mean,ten_foldmean_f1_mean,0.8034201206560386,0.8023012395371577,-0.11188811188809211,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|mean,ten_foldmean_f1_min,0.7761680490935677,0.7761680490935677,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|mean,ten_foldmean_f1_max,0.8218945660844525,0.8203497781987483,-0.1544787885704224,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|mean,ten_pooled_f1_mean,0.8050282184029939,0.8037769931247836,-0.12512252782103106,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|mean,ten_foldmean_acc_mean,0.8802411736758877,0.8795139009486149,-0.07272727272727986,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|mean,ten_pooled_acc_mean,0.8802238805970148,0.8794776119402984,-0.07462686567164534,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|product,ten_foldmean_f1_mean,0.8006916346217692,0.7995778140693521,-0.11138205524170441,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|product,ten_foldmean_f1_min,0.7692168573133542,0.7692168573133542,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|product,ten_foldmean_f1_max,0.8307242535370232,0.8307242535370232,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|product,ten_pooled_f1_mean,0.8024765780764993,0.8012306316692624,-0.12459464072368531,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|product,ten_foldmean_acc_mean,0.8772348894269841,0.8765008826929774,-0.0734006734006698,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|product,ten_pooled_acc_mean,0.8772388059701492,0.8764925373134329,-0.07462686567163423,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|mean,ten_foldmean_f1_mean,0.7787649545700782,0.7787649545700782,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|mean,ten_foldmean_f1_min,0.7568889506252388,0.7568889506252388,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|mean,ten_foldmean_f1_max,0.8145975265362981,0.8145975265362981,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|mean,ten_pooled_f1_mean,0.7811154370116273,0.7811154370116273,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|mean,ten_foldmean_acc_mean,0.8557952243658509,0.8557952243658509,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|mean,ten_pooled_acc_mean,0.8555970149253731,0.8555970149253731,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|product,ten_foldmean_f1_mean,0.783204124289923,0.783204124289923,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|product,ten_foldmean_f1_min,0.7515947131297226,0.7515947131297226,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|product,ten_foldmean_f1_max,0.8308709528254307,0.8308709528254307,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|product,ten_pooled_f1_mean,0.7848700960352252,0.7848700960352252,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|product,ten_foldmean_acc_mean,0.8580685782187469,0.8580685782187469,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|product,ten_pooled_acc_mean,0.8578358208955225,0.8578358208955225,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|mean,ten_foldmean_f1_mean,0.8316469721299345,0.8312445368179102,-0.04024353120243296,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|mean,ten_foldmean_f1_min,0.8090804919958685,0.8090804919958685,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|mean,ten_foldmean_f1_max,0.8499384358331726,0.8497540845060026,-0.01843513271699848,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|mean,ten_pooled_f1_mean,0.8333961684660857,0.8329626530482763,-0.04335154178093381,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|mean,ten_foldmean_acc_mean,0.8981356332750042,0.8977966502241568,-0.03389830508474523,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|mean,ten_pooled_acc_mean,0.8981343283582088,0.8977611940298507,-0.03731343283581712,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|product,ten_foldmean_f1_mean,0.8263702182989967,0.8266981604771594,0.03279421781626768,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|product,ten_foldmean_f1_min,0.8078536054609142,0.8078536054609142,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|product,ten_foldmean_f1_max,0.8507892048300446,0.8540686266116723,0.3279421781627656,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|product,ten_pooled_f1_mean,0.8276975600723263,0.8280852231595954,0.03876630872691189,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|product,ten_foldmean_acc_mean,0.8930268567863571,0.8930268567863571,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|product,ten_pooled_acc_mean,0.892910447761194,0.892910447761194,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|mean,ten_foldmean_f1_mean,0.8009893785435274,0.8008584080441029,-0.013097049942445427,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|mean,ten_foldmean_f1_min,0.7855155432978014,0.7855155432978014,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|mean,ten_foldmean_f1_max,0.8223727699099979,0.8223727699099979,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|mean,ten_pooled_f1_mean,0.8036893027087324,0.8035019090252845,-0.018739368344788954,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|mean,ten_foldmean_acc_mean,0.8695546672991513,0.8695300139863624,-0.002465331278889149,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|mean,ten_pooled_acc_mean,0.8697761194029852,0.8697761194029852,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|product,ten_foldmean_f1_mean,0.8081239864222942,0.8107217723404341,0.2597785918139861,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|product,ten_foldmean_f1_min,0.7936258806835015,0.7936258806835015,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|product,ten_foldmean_f1_max,0.8271966503830009,0.8271966503830009,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|product,ten_pooled_f1_mean,0.8107703677935291,0.8131094534581347,0.23390856646056113,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|product,ten_foldmean_acc_mean,0.8751844808647485,0.8766989872650324,0.15145064002838327,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|product,ten_pooled_acc_mean,0.8753731343283583,0.876865671641791,0.14925373134326847,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|mean,ten_foldmean_f1_mean,0.8176590235068192,0.8171916454742238,-0.04673780325953336,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|mean,ten_foldmean_f1_min,0.7953182451176798,0.7953182451176798,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|mean,ten_foldmean_f1_max,0.8429959788839669,0.842620777284034,-0.037520159993298385,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|mean,ten_pooled_f1_mean,0.8200829505128169,0.8195182673341777,-0.05646831786392248,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|mean,ten_foldmean_acc_mean,0.8880227360993447,0.8876590997357082,-0.03636363636364548,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|mean,ten_pooled_acc_mean,0.8880597014925374,0.8876865671641792,-0.03731343283582822,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|product,ten_foldmean_f1_mean,0.816556135855051,0.8172179756396979,0.06618397846468449,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|product,ten_foldmean_f1_min,0.7878647921540906,0.7878647921540906,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|product,ten_foldmean_f1_max,0.834361745178408,0.8409801430248761,0.6618397846468116,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|product,ten_pooled_f1_mean,0.8182007363943351,0.8188525809196827,0.06518445253476113,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|product,ten_foldmean_acc_mean,0.8870557648652211,0.8874261352355914,0.037037037037035425,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|product,ten_pooled_acc_mean,0.8869402985074627,0.8873134328358209,0.03731343283581712,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|stacking,ten_foldmean_f1_mean,0.7482492650728643,0.7482492650728643,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|stacking,ten_foldmean_f1_min,0.7119704840027763,0.7119704840027763,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|stacking,ten_foldmean_f1_max,0.7813903469132609,0.7813903469132609,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|stacking,ten_pooled_f1_mean,0.7507566430154332,0.7507566430154332,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|stacking,ten_foldmean_acc_mean,0.8323141214536577,0.8323141214536577,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral|stacking,ten_pooled_acc_mean,0.832089552238806,0.832089552238806,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|stacking,ten_foldmean_f1_mean,0.8003735380112067,0.8002742327692882,-0.009930524191847923,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|stacking,ten_foldmean_f1_min,0.7708070745525875,0.7708070745525875,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|stacking,ten_foldmean_f1_max,0.8237448583348496,0.8237448583348496,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|stacking,ten_pooled_f1_mean,0.8023296347935464,0.8021737397561951,-0.015589503735125021,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|stacking,ten_foldmean_acc_mean,0.8774817862067037,0.8775064395194926,0.002465331278889149,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound|stacking,ten_pooled_acc_mean,0.8772388059701492,0.8772388059701492,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|stacking,ten_foldmean_f1_mean,0.7984341879278186,0.7984341879278186,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|stacking,ten_foldmean_f1_min,0.7720686372479512,0.7720686372479512,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|stacking,ten_foldmean_f1_max,0.8273736251386861,0.8273736251386861,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|stacking,ten_pooled_f1_mean,0.7997566732641632,0.7997566732641632,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|stacking,ten_foldmean_acc_mean,0.8627703988330457,0.8627703988330457,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+rgb|stacking,ten_pooled_acc_mean,0.8626865671641791,0.8626865671641791,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|stacking,ten_foldmean_f1_mean,0.8059256753132568,0.807175186583143,0.1249511269886261,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|stacking,ten_foldmean_f1_min,0.7825820457733109,0.7825820457733109,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|stacking,ten_foldmean_f1_max,0.8386887710543742,0.8386887710543742,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|stacking,ten_pooled_f1_mean,0.8085893024014885,0.8093605489318471,0.07712465303585381,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|stacking,ten_foldmean_acc_mean,0.879189867526055,0.8797915959376581,0.06017284116031085,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound|stacking,ten_pooled_acc_mean,0.8794776119402986,0.8798507462686567,0.037313432835806015,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|stacking,ten_foldmean_f1_mean,0.7420064473839346,0.7420064473839346,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|stacking,ten_foldmean_f1_min,0.7207302195239262,0.7207302195239262,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|stacking,ten_foldmean_f1_max,0.780139193547546,0.780139193547546,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|stacking,ten_pooled_f1_mean,0.7443930031519954,0.7443930031519954,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|stacking,ten_foldmean_acc_mean,0.8016676042974465,0.8016676042974465,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+rgb|stacking,ten_pooled_acc_mean,0.801865671641791,0.801865671641791,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|stacking,ten_foldmean_f1_mean,0.8410906573679776,0.840565358613846,-0.05252987541316534,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|stacking,ten_foldmean_f1_min,0.823909917775319,0.823909917775319,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|stacking,ten_foldmean_f1_max,0.8757350641561168,0.8704820766147996,-0.52529875413172,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|stacking,ten_pooled_f1_mean,0.8428717757306021,0.8423269414279128,-0.05448343026893676,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|stacking,ten_foldmean_acc_mean,0.9013927582642227,0.9010223878938521,-0.03703703703705763,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_sound+rgb|stacking,ten_pooled_acc_mean,0.9014925373134328,0.9011194029850748,-0.037313432835806015,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|stacking,ten_foldmean_f1_mean,0.8012045713534486,0.7987576357773374,-0.24469355761111977,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|stacking,ten_foldmean_f1_min,0.7558316439297659,0.7558316439297659,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|stacking,ten_foldmean_f1_max,0.8240361599185129,0.8240361599185129,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|stacking,ten_pooled_f1_mean,0.8035889196255322,0.8009884233383062,-0.26004962872260284,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|stacking,ten_foldmean_acc_mean,0.8780968131085229,0.8766287996405095,-0.1468013468013396,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound|stacking,ten_pooled_acc_mean,0.8779850746268657,0.8764925373134329,-0.14925373134327957,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|stacking,ten_foldmean_f1_mean,0.7914325538056421,0.7914325538056421,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|stacking,ten_foldmean_f1_min,0.7652602965227999,0.7652602965227999,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|stacking,ten_foldmean_f1_max,0.8166577067283886,0.8166577067283886,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|stacking,ten_pooled_f1_mean,0.7931725060450046,0.7931725060450046,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|stacking,ten_foldmean_acc_mean,0.8590802533348745,0.8590802533348745,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+rgb|stacking,ten_pooled_acc_mean,0.858955223880597,0.858955223880597,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|stacking,ten_foldmean_f1_mean,0.8350367439658999,0.8344495930229744,-0.05871509429254962,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|stacking,ten_foldmean_f1_min,0.8122849875567267,0.8122849875567267,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|stacking,ten_foldmean_f1_max,0.8608142360129338,0.8549427265836783,-0.5871509429255517,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|stacking,ten_pooled_f1_mean,0.8361562003914331,0.8351821620725582,-0.09740383188748813,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|stacking,ten_foldmean_acc_mean,0.8967056427060044,0.8964708308190186,-0.023481188698581956,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+sound+rgb|stacking,ten_pooled_acc_mean,0.8966417910447761,0.8962686567164179,-0.03731343283582822,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|stacking,ten_foldmean_f1_mean,0.8367969077955252,0.838803540722448,0.20066329269228245,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|stacking,ten_foldmean_f1_min,0.8116183742480775,0.8116183742480775,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|stacking,ten_foldmean_f1_max,0.8537144886039574,0.8709726549123957,1.725816630843835,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|stacking,ten_pooled_f1_mean,0.838601028120779,0.8405660004706904,0.19649723499114424,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|stacking,ten_foldmean_acc_mean,0.8979487643200865,0.8991175536627889,0.11687893427023699,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_multispectral+sound+rgb|stacking,ten_pooled_acc_mean,0.898134328358209,0.8992537313432836,0.11194029850745135,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|stacking,ten_foldmean_f1_mean,0.8358618173065061,0.8375062544478545,0.16444371413484316,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|stacking,ten_foldmean_f1_min,0.8098078547154046,0.8098078547154046,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|stacking,ten_foldmean_f1_max,0.8598215600824297,0.8668903481184185,0.706878803598876,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|stacking,ten_pooled_f1_mean,0.8374715328452107,0.8389940453972669,0.15225125520561544,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|stacking,ten_foldmean_acc_mean,0.8989204688590103,0.9000578708821898,0.11374020231794679,pp
+"v19 estimates (Tables 3, S20-S21)",fixed_thermal+multispectral+sound+rgb|stacking,ten_pooled_acc_mean,0.8988805970149254,0.9000000000000001,0.11194029850747356,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_fixedfam,ten_foldmean_f1_mean,0.8107703121016998,0.8107844397917507,0.0014127690050935726,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_fixedfam,ten_foldmean_f1_min,0.7801037755109388,0.7801037755109388,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_fixedfam,ten_foldmean_f1_max,0.8432060372201772,0.8432060372201772,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_fixedfam,ten_pooled_f1_mean,0.8123431765170238,0.8125399936404396,0.019681712341579338,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_fixedfam,ten_foldmean_acc_mean,0.8809847918635498,0.881404468859498,0.04196769959481372,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_fixedfam,ten_pooled_acc_mean,0.8809701492537313,0.8813432835820896,0.03731343283582822,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_nestedfam,ten_foldmean_f1_mean,0.8026593786840888,0.8025404839789523,-0.011889470513648526,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_nestedfam,ten_foldmean_f1_min,0.7621070742396496,0.7621070742396496,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_nestedfam,ten_foldmean_f1_max,0.8374205698143852,0.8362316227630202,-0.11889470513649636,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_nestedfam,ten_pooled_f1_mean,0.8047429759589763,0.8045158045273636,-0.02271714316126605,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_nestedfam,ten_foldmean_acc_mean,0.8736720138061947,0.8737034011257178,0.003138731952301299,pp
+"v19 estimates (Tables 3, S20-S21)",nested_cfg_nestedfam,ten_pooled_acc_mean,0.8735074626865671,0.8735074626865671,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nested_single_nestedfam,ten_foldmean_f1_mean,0.8027925842505198,0.8019793210053316,-0.08132632451881561,pp
+"v19 estimates (Tables 3, S20-S21)",nested_single_nestedfam,ten_foldmean_f1_min,0.767018345914938,0.767018345914938,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nested_single_nestedfam,ten_foldmean_f1_max,0.8350397048187659,0.8350397048187659,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nested_single_nestedfam,ten_pooled_f1_mean,0.8046448237636545,0.80369542625314,-0.09493975105144825,pp
+"v19 estimates (Tables 3, S20-S21)",nested_single_nestedfam,ten_foldmean_acc_mean,0.8745031001259802,0.8735108042862267,-0.09922958397534654,pp
+"v19 estimates (Tables 3, S20-S21)",nested_single_nestedfam,ten_pooled_acc_mean,0.8742537313432835,0.8731343283582088,-0.11194029850747356,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal,ten_foldmean_f1_mean,0.7384977042526699,0.7384977042526699,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal,ten_foldmean_f1_min,0.6973440215642995,0.6973440215642995,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal,ten_foldmean_f1_max,0.7819701251791866,0.7819701251791866,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal,ten_pooled_f1_mean,0.7387421042057307,0.7387421042057307,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal,ten_foldmean_acc_mean,0.824251255238687,0.824251255238687,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal,ten_pooled_acc_mean,0.8242537313432836,0.8242537313432836,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_multispectral,ten_foldmean_f1_mean,0.6630879070382363,0.6630879070382363,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_multispectral,ten_foldmean_f1_min,0.6284709084791331,0.6284709084791331,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_multispectral,ten_foldmean_f1_max,0.6894641495970693,0.6894641495970693,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_multispectral,ten_pooled_f1_mean,0.6659666741723249,0.6659666741723249,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_multispectral,ten_foldmean_acc_mean,0.7448690590542352,0.7448690590542352,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_multispectral,ten_pooled_acc_mean,0.7447761194029849,0.7447761194029849,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_sound,ten_foldmean_f1_mean,0.8027925842505198,0.8019793210053316,-0.08132632451881561,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_sound,ten_foldmean_f1_min,0.767018345914938,0.767018345914938,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_sound,ten_foldmean_f1_max,0.8350397048187659,0.8350397048187659,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_sound,ten_pooled_f1_mean,0.8046448237636545,0.80369542625314,-0.09493975105144825,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_sound,ten_foldmean_acc_mean,0.8745031001259802,0.8735108042862267,-0.09922958397534654,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_sound,ten_pooled_acc_mean,0.8742537313432835,0.8731343283582088,-0.11194029850747356,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_rgb,ten_foldmean_f1_mean,0.7011022621719449,0.7011022621719449,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_rgb,ten_foldmean_f1_min,0.6436705181834589,0.6436705181834589,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_rgb,ten_foldmean_f1_max,0.7431008263579257,0.7431008263579257,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_rgb,ten_pooled_f1_mean,0.7046596880055317,0.7046596880055317,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_rgb,ten_foldmean_acc_mean,0.7790636876742512,0.7790636876742512,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_rgb,ten_pooled_acc_mean,0.7787313432835821,0.7787313432835821,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|mean,ten_foldmean_f1_mean,0.820599176093251,0.8190196280388964,-0.15795480543545626,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|mean,ten_foldmean_f1_min,0.7964305577918586,0.7964305577918586,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|mean,ten_foldmean_f1_max,0.8447722990629171,0.8398843605562011,-0.4887938506715983,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|mean,ten_pooled_f1_mean,0.8216037608766505,0.8198374130800069,-0.17663477966436414,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|mean,ten_foldmean_acc_mean,0.8892223838221074,0.8881561280439871,-0.10662557781202509,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|mean,ten_pooled_acc_mean,0.8891791044776121,0.8880597014925373,-0.11194029850747356,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|stacking,ten_foldmean_f1_mean,0.8277292824541795,0.8257507249493061,-0.19785575048734128,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|stacking,ten_foldmean_f1_min,0.7889905562928807,0.7889905562928807,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|stacking,ten_foldmean_f1_max,0.857657138183454,0.8468874497319596,-1.0769688451494397,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|stacking,ten_pooled_f1_mean,0.8284009276039166,0.8263266032160799,-0.20743243878367235,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|stacking,ten_foldmean_acc_mean,0.8900745667344768,0.8886558598920411,-0.1418706842435724,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+sound+rgb|stacking,ten_pooled_acc_mean,0.8899253731343284,0.8884328358208956,-0.14925373134327957,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|mean,ten_foldmean_f1_mean,0.813961985806999,0.813478782493551,-0.04832033134479774,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|mean,ten_foldmean_f1_min,0.789806537098502,0.789806537098502,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|mean,ten_foldmean_f1_max,0.8461305970576335,0.8412985639231542,-0.483203313447933,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|mean,ten_pooled_f1_mean,0.81556068216541,0.8150788334636602,-0.048184870174983185,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|mean,ten_foldmean_acc_mean,0.8840445785738998,0.8837055955230524,-0.03389830508474523,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|mean,ten_pooled_acc_mean,0.883955223880597,0.8835820895522388,-0.03731343283581712,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|stacking,ten_foldmean_f1_mean,0.830588265959914,0.8307049507740274,0.011668481411342135,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|stacking,ten_foldmean_f1_min,0.7928218201260202,0.7928218201260202,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|stacking,ten_foldmean_f1_max,0.8711012577104735,0.8711012577104735,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|stacking,ten_pooled_f1_mean,0.8312139524970398,0.8312798620133895,0.006590951634977138,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|stacking,ten_foldmean_acc_mean,0.8935868734164429,0.8936115267292319,0.0024653312789002513,pp
+"v19 estimates (Tables 3, S20-S21)",nestedfam_thermal+multispectral+sound+rgb|stacking,ten_pooled_acc_mean,0.8932835820895523,0.8932835820895523,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C26,ten_foldmean_f1_mean,0.8299053279091106,0.8298277349497853,-0.007759295932530108,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C26,ten_foldmean_f1_min,0.8155661795856617,0.8155661795856617,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C26,ten_foldmean_f1_max,0.8517387374601709,0.8509628078669174,-0.07759295932535659,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C26,ten_pooled_f1_mean,0.8322040482405603,0.8321124581927277,-0.009159004783254598,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C26,ten_foldmean_acc_mean,0.8930493024060672,0.8930493024060672,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C26,ten_pooled_acc_mean,0.8932835820895523,0.8932835820895523,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C37,ten_foldmean_f1_mean,0.8410906573679776,0.840565358613846,-0.05252987541316534,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C37,ten_foldmean_f1_min,0.823909917775319,0.823909917775319,0.0,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C37,ten_foldmean_f1_max,0.8757350641561168,0.8704820766147996,-0.52529875413172,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C37,ten_pooled_f1_mean,0.8428717757306021,0.8423269414279128,-0.05448343026893676,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C37,ten_foldmean_acc_mean,0.9013927582642227,0.9010223878938521,-0.03703703703705763,pp
+"v19 estimates (Tables 3, S20-S21)",posthoc_C37,ten_pooled_acc_mean,0.9014925373134328,0.9011194029850748,-0.037313432835806015,pp
+"v19 comparisons (Table 4, S22)",H1,partitions_favouring_cand_f1,10.0,10.0,0.0,count
+"v19 comparisons (Table 4, S22)",H1,partitions_favouring_cand_acc,10.0,10.0,0.0,count
+"v19 comparisons (Table 4, S22)",H1,nb_p_f1_holm,1.0,1.0,0.0,pp
+"v19 comparisons (Table 4, S22)",H2,partitions_favouring_cand_f1,10.0,10.0,0.0,count
+"v19 comparisons (Table 4, S22)",H2,partitions_favouring_cand_acc,9.0,9.0,0.0,count
+"v19 comparisons (Table 4, S22)",H2,nb_p_f1_holm,1.0,1.0,0.0,pp
+"v19 comparisons (Table 4, S22)",H3,partitions_favouring_cand_f1,4.0,4.0,0.0,count
+"v19 comparisons (Table 4, S22)",H3,partitions_favouring_cand_acc,4.0,5.0,1.0,count
+"v19 comparisons (Table 4, S22)",H3,nb_p_f1_holm,1.0,1.0,0.0,pp
+"v19 comparisons (Table 4, S22)",P1,partitions_favouring_cand_f1,9.0,9.0,0.0,count
+"v19 comparisons (Table 4, S22)",P1,partitions_favouring_cand_acc,9.0,9.0,0.0,count
+"v19 comparisons (Table 4, S22)",P2,partitions_favouring_cand_f1,8.0,8.0,0.0,count
+"v19 comparisons (Table 4, S22)",P2,partitions_favouring_cand_acc,10.0,10.0,0.0,count
+"v19 comparisons (Table 4, S22)",P4,partitions_favouring_cand_f1,5.0,5.0,0.0,count
+"v19 comparisons (Table 4, S22)",P4,partitions_favouring_cand_acc,3.0,4.0,1.0,count
+"v19 comparisons (Table 4, S22)",E1,partitions_favouring_cand_f1,10.0,10.0,0.0,count
+"v19 comparisons (Table 4, S22)",E1,partitions_favouring_cand_acc,9.0,9.0,0.0,count
+"v19 comparisons (Table 4, S22)",E2,partitions_favouring_cand_f1,9.0,9.0,0.0,count
+"v19 comparisons (Table 4, S22)",E2,partitions_favouring_cand_acc,9.0,9.0,0.0,count
+"v19 comparisons (Table 4, S22)",E3,partitions_favouring_cand_f1,6.0,6.0,0.0,count
+"v19 comparisons (Table 4, S22)",E3,partitions_favouring_cand_acc,6.0,6.0,0.0,count
+"v19 comparisons (Table 4, S22)",E4,partitions_favouring_cand_f1,7.0,8.0,1.0,count
+"v19 comparisons (Table 4, S22)",E4,partitions_favouring_cand_acc,6.0,7.0,1.0,count
+"v19 comparisons (Table 4, S22)",E5,partitions_favouring_cand_f1,0.0,0.0,0.0,count
+"v19 comparisons (Table 4, S22)",E5,partitions_favouring_cand_acc,0.0,0.0,0.0,count
+"v19 comparisons (Table 4, S22)",E6,partitions_favouring_cand_f1,0.0,0.0,0.0,count
+"v19 comparisons (Table 4, S22)",E6,partitions_favouring_cand_acc,0.0,0.0,0.0,count
+"v19 comparisons (Table 4, S22)",E7,partitions_favouring_cand_f1,0.0,0.0,0.0,count
+"v19 comparisons (Table 4, S22)",E7,partitions_favouring_cand_acc,0.0,0.0,0.0,count
+B5 pipeline ranking,fixed,single-sensor order: sound > thermal > rgb > multispectral | all-GPU: sound > thermal > rgb > multispectral,,,0.0,order differs (1) / same (0)
+B5 pipeline ranking,nestedfam,single-sensor order: sound > thermal > rgb > multispectral | all-GPU: sound > thermal > rgb > multispectral,,,0.0,order differs (1) / same (0)
+v14 partition_sensitivity (Table S13),thermal|fixed,partitions10_acc_mean,0.8343666206399641,0.8343666206399641,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|fixed,partitions10_acc_min,0.7986871618947091,0.7986871618947091,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|fixed,partitions10_acc_max,0.8545438102818791,0.8545438102818791,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|fixed,partitions10_f1_mean,0.755645897825654,0.755645897825654,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|fixed,partitions10_f1_min,0.7089648870768896,0.7089648870768896,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|fixed,partitions10_f1_max,0.7902017714767473,0.7902017714767473,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|fixed,partitions10_acc_mean,0.7496538537802064,0.7496538537802064,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|fixed,partitions10_acc_min,0.7361170649096346,0.7361170649096346,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|fixed,partitions10_acc_max,0.7647843211994155,0.7647843211994155,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|fixed,partitions10_f1_mean,0.6747395182899284,0.6747395182899284,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|fixed,partitions10_f1_min,0.6517113906409934,0.6517113906409934,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|fixed,partitions10_f1_max,0.6951169768571944,0.6951169768571944,0.0,pp
+v14 partition_sensitivity (Table S13),sound|fixed,partitions10_acc_mean,0.8848361840813552,0.8848608373941442,0.0024653312789002513,pp
+v14 partition_sensitivity (Table S13),sound|fixed,partitions10_acc_min,0.8696280880947042,0.8696280880947042,0.0,pp
+v14 partition_sensitivity (Table S13),sound|fixed,partitions10_acc_max,0.898573601403373,0.898820134531262,0.024653312788902593,pp
+v14 partition_sensitivity (Table S13),sound|fixed,partitions10_f1_mean,0.812702595368663,0.8126860440187784,-0.0016551349884541544,pp
+v14 partition_sensitivity (Table S13),sound|fixed,partitions10_f1_min,0.7843100278392138,0.7843100278392138,0.0,pp
+v14 partition_sensitivity (Table S13),sound|fixed,partitions10_f1_max,0.8353129486910881,0.8353129486910881,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|fixed,partitions10_acc_mean,0.8024348119614417,0.8024348119614417,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|fixed,partitions10_acc_min,0.7644995004995006,0.7644995004995006,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|fixed,partitions10_acc_max,0.827375300536686,0.827375300536686,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|fixed,partitions10_f1_mean,0.7346731305379254,0.7346731305379254,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|fixed,partitions10_f1_min,0.6881503267106421,0.6881503267106421,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|fixed,partitions10_f1_max,0.7775615514559788,0.7775615514559788,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|nested_family,partitions10_acc_mean,0.824251255238687,0.824251255238687,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|nested_family,partitions10_acc_min,0.7943412352846315,0.7943412352846315,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|nested_family,partitions10_acc_max,0.8509074466455155,0.8509074466455155,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|nested_family,partitions10_f1_mean,0.7384977042526698,0.7384977042526698,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|nested_family,partitions10_f1_min,0.6973440215642995,0.6973440215642995,0.0,pp
+v14 partition_sensitivity (Table S13),thermal|nested_family,partitions10_f1_max,0.7819701251791866,0.7819701251791866,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|nested_family,partitions10_acc_mean,0.7448690590542352,0.7448690590542352,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|nested_family,partitions10_acc_min,0.7325254745254746,0.7325254745254746,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|nested_family,partitions10_acc_max,0.761147957563052,0.761147957563052,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|nested_family,partitions10_f1_mean,0.6630879070382363,0.6630879070382363,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|nested_family,partitions10_f1_min,0.6284709084791331,0.6284709084791331,0.0,pp
+v14 partition_sensitivity (Table S13),multispectral|nested_family,partitions10_f1_max,0.6894641495970691,0.6894641495970691,0.0,pp
+v14 partition_sensitivity (Table S13),sound|nested_family,partitions10_acc_mean,0.8745031001259804,0.8735108042862268,-0.09922958397535764,pp
+v14 partition_sensitivity (Table S13),sound|nested_family,partitions10_acc_min,0.8482380745994276,0.8482380745994276,0.0,pp
+v14 partition_sensitivity (Table S13),sound|nested_family,partitions10_acc_max,0.898573601403373,0.8951545938338391,-0.34190075695338384,pp
+v14 partition_sensitivity (Table S13),sound|nested_family,partitions10_f1_mean,0.8027925842505199,0.8019793210053316,-0.08132632451882671,pp
+v14 partition_sensitivity (Table S13),sound|nested_family,partitions10_f1_min,0.7670183459149379,0.7670183459149379,0.0,pp
+v14 partition_sensitivity (Table S13),sound|nested_family,partitions10_f1_max,0.8350397048187659,0.8350397048187659,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|nested_family,partitions10_acc_mean,0.779063687674251,0.779063687674251,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|nested_family,partitions10_acc_min,0.7392038027332145,0.7392038027332145,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|nested_family,partitions10_acc_max,0.8093815269286967,0.8093815269286967,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|nested_family,partitions10_f1_mean,0.7011022621719449,0.7011022621719449,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|nested_family,partitions10_f1_min,0.643670518183459,0.643670518183459,0.0,pp
+v14 partition_sensitivity (Table S13),rgb|nested_family,partitions10_f1_max,0.7431008263579257,0.7431008263579257,0.0,pp
+v14 partition_sensitivity (Table S13),nested_selected_single,partitions10_acc_mean,0.8745031001259804,0.8735108042862268,-0.09922958397535764,pp
+v14 partition_sensitivity (Table S13),nested_selected_single,partitions10_acc_min,0.8482380745994276,0.8482380745994276,0.0,pp
+v14 partition_sensitivity (Table S13),nested_selected_single,partitions10_acc_max,0.898573601403373,0.8951545938338391,-0.34190075695338384,pp
+v14 partition_sensitivity (Table S13),nested_selected_single,partitions10_f1_mean,0.8027925842505199,0.8019793210053316,-0.08132632451882671,pp
+v14 partition_sensitivity (Table S13),nested_selected_single,partitions10_f1_min,0.7670183459149379,0.7670183459149379,0.0,pp
+v14 partition_sensitivity (Table S13),nested_selected_single,partitions10_f1_max,0.8350397048187659,0.8350397048187659,0.0,pp
+v14 partition_sensitivity (Table S13),nested_selected_configuration,partitions10_acc_mean,0.8736720138061947,0.8737034011257178,0.003138731952301299,pp
+v14 partition_sensitivity (Table S13),nested_selected_configuration,partitions10_acc_min,0.8478224320609973,0.8478224320609973,0.0,pp
+v14 partition_sensitivity (Table S13),nested_selected_configuration,partitions10_acc_max,0.8973972096300763,0.8977110828253053,0.03138731952290197,pp
+v14 partition_sensitivity (Table S13),nested_selected_configuration,partitions10_f1_mean,0.802659378684089,0.8025404839789523,-0.01188947051367073,pp
+v14 partition_sensitivity (Table S13),nested_selected_configuration,partitions10_f1_min,0.7621070742396496,0.7621070742396496,0.0,pp
+v14 partition_sensitivity (Table S13),nested_selected_configuration,partitions10_f1_max,0.8374205698143854,0.8362316227630202,-0.11889470513651856,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|mean,partitions10_acc_mean,0.8981356332750042,0.8977966502241568,-0.03389830508474523,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|mean,partitions10_acc_min,0.8877042957042957,0.8877042957042957,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|mean,partitions10_acc_max,0.9092361591845748,0.9066395363176717,-0.2596622866903098,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|mean,partitions10_f1_mean,0.8316469721299347,0.8312445368179103,-0.04024353120243296,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|mean,partitions10_f1_min,0.8090804919958687,0.8090804919958687,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|mean,partitions10_f1_max,0.8499384358331726,0.8497540845060026,-0.01843513271699848,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|product,partitions10_acc_mean,0.893026856786357,0.893026856786357,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|product,partitions10_acc_min,0.8776551736304057,0.8776551736304057,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|product,partitions10_acc_max,0.9095500323798038,0.9095500323798038,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|product,partitions10_f1_mean,0.8263702182989967,0.8266981604771594,0.03279421781626768,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|product,partitions10_f1_min,0.8078536054609142,0.8078536054609142,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|product,partitions10_f1_max,0.8507892048300446,0.8540686266116723,0.3279421781627656,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|mean,partitions10_acc_mean,0.8880227360993447,0.8876590997357082,-0.03636363636364548,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|mean,partitions10_acc_min,0.8740709869192841,0.8740709869192841,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|mean,partitions10_acc_max,0.9053813993533965,0.9028440671836899,-0.253733216970653,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|mean,partitions10_f1_mean,0.8176590235068192,0.8171916454742236,-0.046737803259555566,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|mean,partitions10_f1_min,0.7953182451176797,0.7953182451176797,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|mean,partitions10_f1_max,0.8429959788839672,0.842620777284034,-0.03752015999332059,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|stacking,partitions10_acc_mean,0.8989204688590103,0.9000578708821898,0.11374020231794679,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|stacking,partitions10_acc_min,0.8807288571994455,0.8807288571994455,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|stacking,partitions10_acc_max,0.9145652604476133,0.9205428393490294,0.5977578901416036,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|stacking,partitions10_f1_mean,0.8358618173065061,0.8375062544478545,0.16444371413484316,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|stacking,partitions10_f1_min,0.8098078547154044,0.8098078547154044,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+multispectral+sound+rgb|stacking,partitions10_f1_max,0.8598215600824297,0.8668903481184185,0.706878803598876,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|stacking,partitions10_acc_mean,0.8967056427060044,0.8964708308190186,-0.023481188698581956,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|stacking,partitions10_acc_min,0.8809105483245329,0.8809105483245329,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|stacking,partitions10_acc_max,0.9128725228209384,0.9105244039510805,-0.23481188698579736,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|stacking,partitions10_f1_mean,0.8350367439659001,0.8344495930229746,-0.05871509429254962,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|stacking,partitions10_f1_min,0.8122849875567267,0.8122849875567267,0.0,pp
+v14 partition_sensitivity (Table S13),thermal+sound+rgb|stacking,partitions10_f1_max,0.8608142360129338,0.8549427265836783,-0.5871509429255517,pp
+v14 partition_sensitivity (Table S13),sound+rgb|stacking,partitions10_acc_mean,0.9013927582642227,0.9010223878938524,-0.037037037037035425,pp
+v14 partition_sensitivity (Table S13),sound+rgb|stacking,partitions10_acc_min,0.8879787142606232,0.8879787142606232,0.0,pp
+v14 partition_sensitivity (Table S13),sound+rgb|stacking,partitions10_acc_max,0.9237371008041604,0.9200333971004568,-0.37037037037035425,pp
+v14 partition_sensitivity (Table S13),sound+rgb|stacking,partitions10_f1_mean,0.8410906573679778,0.840565358613846,-0.05252987541318754,pp
+v14 partition_sensitivity (Table S13),sound+rgb|stacking,partitions10_f1_min,0.823909917775319,0.823909917775319,0.0,pp
+v14 partition_sensitivity (Table S13),sound+rgb|stacking,partitions10_f1_max,0.8757350641561168,0.8704820766147998,-0.5252987541316978,pp
+v14 partition_sensitivity (Table S13),sound+rgb|mean,partitions10_acc_mean,0.8930493024060672,0.8930493024060672,0.0,pp
+v14 partition_sensitivity (Table S13),sound+rgb|mean,partitions10_acc_min,0.8811982944502367,0.8811982944502367,0.0,pp
+v14 partition_sensitivity (Table S13),sound+rgb|mean,partitions10_acc_max,0.9078132342833889,0.9078132342833889,0.0,pp
+v14 partition_sensitivity (Table S13),sound+rgb|mean,partitions10_f1_mean,0.8299053279091109,0.8298277349497856,-0.007759295932530108,pp
+v14 partition_sensitivity (Table S13),sound+rgb|mean,partitions10_f1_min,0.8155661795856617,0.8155661795856617,0.0,pp
+v14 partition_sensitivity (Table S13),sound+rgb|mean,partitions10_f1_max,0.8517387374601709,0.8509628078669174,-0.07759295932535659,pp
+50-fold single-sensor ranking (v19),inner selection chose sound,folds of 50,50.0,50.0,0.0,count
+50-fold single-sensor ranking (v19),procedure: highest outer-fold macro-F1 = thermal,folds of 50,11.0,11.0,0.0,count
+50-fold single-sensor ranking (v19),procedure: highest outer-fold macro-F1 = multispectral,folds of 50,2.0,2.0,0.0,count
+50-fold single-sensor ranking (v19),procedure: highest outer-fold macro-F1 = sound,folds of 50,34.0,34.0,0.0,count
+50-fold single-sensor ranking (v19),procedure: highest outer-fold macro-F1 = rgb,folds of 50,3.0,3.0,0.0,count
+50-fold single-sensor ranking (v19),development: highest outer-fold macro-F1 = thermal,folds of 50,12.0,12.0,0.0,count
+50-fold single-sensor ranking (v19),development: highest outer-fold macro-F1 = multispectral,folds of 50,0.0,0.0,0.0,count
+50-fold single-sensor ranking (v19),development: highest outer-fold macro-F1 = sound,folds of 50,32.0,32.0,0.0,count
+50-fold single-sensor ranking (v19),development: highest outer-fold macro-F1 = rgb,folds of 50,6.0,6.0,0.0,count
+B6b capture count,fixed_multispectral k=1,ten_f1_mean_over_draws,0.625197289941761,0.625197289941761,0.0,pp
+B6b capture count,fixed_rgb k=1,ten_f1_mean_over_draws,0.6430280796391237,0.6430280796391237,0.0,pp
+B6b capture count,fixed_sound k=1,ten_f1_mean_over_draws,0.807398187339085,0.8075316935116185,0.013350617253349295,pp
+B6b capture count,fixed_thermal k=1,ten_f1_mean_over_draws,0.7202284608649604,0.7202284608649604,0.0,pp
+B6b capture count,fixed_thermal+multispectral+sound+rgb|stacking k=1,ten_f1_mean_over_draws,0.8103570683700948,0.8103447843228999,-0.0012284047194888181,pp
+B6b capture count,fixed_thermal+sound+rgb|mean k=1,ten_f1_mean_over_draws,0.8174774471109505,0.8171559161255975,-0.03215309853530357,pp
+B6b capture count,fixed_multispectral k=2,ten_f1_mean_over_draws,0.6398417869488194,0.6398417869488194,0.0,pp
+B6b capture count,fixed_rgb k=2,ten_f1_mean_over_draws,0.6940251265040919,0.6940251265040919,0.0,pp
+B6b capture count,fixed_sound k=2,ten_f1_mean_over_draws,0.812702595368663,0.8126860440187785,-0.0016551349884430522,pp
+B6b capture count,fixed_thermal k=2,ten_f1_mean_over_draws,0.7362446014847912,0.7362446014847912,0.0,pp
+B6b capture count,fixed_thermal+multispectral+sound+rgb|stacking k=2,ten_f1_mean_over_draws,0.8262022822554105,0.8267186430932474,0.051636083783690445,pp
+B6b capture count,fixed_thermal+sound+rgb|mean k=2,ten_f1_mean_over_draws,0.8273431575641359,0.8271603275744137,-0.018282998972218856,pp
+B6b capture count,fixed_multispectral k=all,ten_f1_mean_over_draws,0.6747395182899284,0.6747395182899284,0.0,pp
+B6b capture count,fixed_rgb k=all,ten_f1_mean_over_draws,0.7346731305379254,0.7346731305379254,0.0,pp
+B6b capture count,fixed_sound k=all,ten_f1_mean_over_draws,0.812702595368663,0.8126860440187784,-0.0016551349884541544,pp
+B6b capture count,fixed_thermal k=all,ten_f1_mean_over_draws,0.755645897825654,0.755645897825654,0.0,pp
+B6b capture count,fixed_thermal+multispectral+sound+rgb|stacking k=all,ten_f1_mean_over_draws,0.8358618173065061,0.8375062544478545,0.16444371413484316,pp
+B6b capture count,fixed_thermal+sound+rgb|mean k=all,ten_f1_mean_over_draws,0.8316469721299347,0.8312445368179103,-0.04024353120243296,pp

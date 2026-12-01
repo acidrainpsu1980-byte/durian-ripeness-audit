@@ -13,6 +13,8 @@
 #   REV1_ANCHOR=1 revision-1 anchor-window sensitivity analysis (RA1), results/revision1/anchor_window, from the shipped GPU-host fits (~50 min)
 #   REV1B=1      revision-1b analyses B1-B4 for Reviewer 5 (docs/ANALYSIS_PLAN_revision1b.md), results/revision1b (~25 min;
 #                REV1B_REFIT=1 also refits the B3 within-batch classical candidates, ~8 min more)
+#   REV1B=1      revision-1b analyses (docs/ANALYSIS_PLAN_revision1b.md); B5-B7: results/revision1b/{b5_representation,b6_thermal,b6_captures,
+#                b7_hardware,b7_knock_seeds} from the shipped fits (~3 min; REV1B_REFIT=1 refits B5a and B6a, ~20 min; src/revision1b/run_b5_b7.sh)
 set -euo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=${OMP_NUM_THREADS:-4}   # keep >= 4: with 1 thread three lbfgs logistic fits drift at the 1e-2 level
@@ -205,5 +207,8 @@ if [ "${REV1B:-0}" = "1" ]; then
   # batch, tuned elapsed-time reference under LOBO -> results_repro/revision1b, compared with results/revision1b
   echo "[REV1B] revision-1b analyses B1-B4 -> results_repro/revision1b"
   bash src/revision1b/run_rev1b.sh
+  # Revision 1b (Reviewer 5): B5 representation-matched comparison, B6 thermal and capture-count controls, B7 knock-CNN hardware and seeds
+  echo "[REV1B] B5-B7 (revision 1b) -> results_repro/revision1b"
+  bash src/revision1b/run_b5_b7.sh
 fi
 echo "done: all regenerated tables are identical to the shipped ones"
