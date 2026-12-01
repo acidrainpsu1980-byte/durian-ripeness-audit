@@ -3,7 +3,7 @@ message: "If you use this code or the frozen fruit-level splits, please cite the
 type: software
 title: "durian-ripeness-audit: reproducible audit package for fruit-grouped and batch-aware evaluation of multimodal durian ripeness classification"
 version: 2.4.0
-date-released: "2026-11-10"
+date-released: "2026-12-01"
 license: MIT
 repository-code: "https://github.com/acidrainpsu1980-byte/durian-ripeness-audit"
 authors:

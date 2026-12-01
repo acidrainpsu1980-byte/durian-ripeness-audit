@@ -1,4 +1,4 @@
-# Reproducing the paper (audit package v2.3.2)
+# Reproducing the paper (audit package v2.4.0)
 
 This package reproduces every table of *"Fruit-Grouped and Batch-Aware Evaluation of Thermal, Multispectral, Knocking-Sound and
 RGB Sensing for Durian Ripeness Classification on a Public Longitudinal Dataset"* at three depths. Each depth regenerates its
@@ -21,29 +21,35 @@ outputs in a scratch directory and compares them with the shipped files; nothing
 | Level A | v1.9.0, v1.9.1 | 1 Nov 2026 | `./run_all.sh` | Tables from cached predictions | `audit/verification_log_v1.9.0.txt`, `_v1.9.1.txt` |
 | Level A + optional stages | v2.0.0 | 2 Nov 2026 | `LABELSENS=1 ANCHOR=1 ./run_all.sh` | Level A, label-policy retraining, rounds 1–3 | `audit/verification_log_v2.0.0.txt` |
 | Level A + optional stages | v2.3.0 (b074759) | 10 Nov 2026 | `LABELSENS=1 ANCHOR=1 ./run_all.sh` | Level A, label-policy retraining, rounds 1–7, post hoc diagnostics, S1–S29, Figure 1c statistics | `audit/verification_log_v2.3.0.txt` |
+| Full three-level run + all optional stages | v2.4.0 (0e60ae7) | 1 Dec 2026 | `DURIAN_DATA_ROOT=… REFIT=1 RAW=1 CNN=1 LABELSENS=1 ANCHOR=1 REVISION1=1 ./run_all.sh` | Levels A, B and C; label-policy retraining; rounds 1–7 and diagnostics; revision-1 analyses RA1–RA4; new conda-forge environment from `environment.yml` (3 h 37 min) | `audit/verification_log_v2.4.0.txt` |
 
 The v1.8.0 run passed all three levels: every regenerated table was identical to the shipped file (max |diff| = 0), the 300
 classical refits and the five CPU knock-CNN refits reproduced the shipped predictions (max |diff| ≤ 3.3e-16), and every re-extracted feature table and both
 CNN embeddings matched (`audit/raw_verification.csv`, `models/primary_p0/model_check.csv`).
 
-**Levels B and C have not been rerun since v1.8.0.** Later versions changed the following, which the v1.8.0 run does not cover:
-rounds 2–7 and their diagnostics (v2.0–v2.3), the LightGBM refits on the reconstructed label and the single partition manifest
-(v2.2). For v2.3.0, the clean-copy run above regenerates these from cached predictions (and refits the LightGBM models, the targeted-ablation models and the classical models of rounds 1, 2 and 4 from cached features); it does not refit the 20 classical candidates, retrain the knock CNNs or re-extract features from the raw
-archives. Round 7 `fit7` and the round-5 embedding extraction ran on the GPU host and are not rerun by `run_all.sh`.
+**v2.4.0 was verified at all three levels.** In a fresh copy of commit 0e60ae7 and a new conda environment created from
+`environment.yml`, every regenerated table and prediction file (352 comparisons) was identical to the shipped file, the 20 classical
+candidates and the five CPU knock CNNs reproduced the shipped predictions, and every feature table and both CNN embeddings
+re-extracted from the Zenodo archives matched. The run also covered the label-policy retraining, rounds 1–7 with their diagnostics and
+the revision-1 analyses (RA1–RA4). PyPI wheels of the same package versions (Accelerate BLAS) did not reproduce `lobo_table.csv`
+(differences up to 0.0125); use the conda-forge builds. The GPU outputs listed below are shipped, not rerun.
+
+Earlier status (v2.0–v2.3): levels B and C were last rerun for v1.8.0 until v2.4.0; the v2.3.0 run covered level A and the optional
+stages only.
 
 By analysis:
 
-- **Regenerated from cached predictions (verified for v2.3.0):** main Tables 3–7; Supplementary Tables S1–S29 and A1–D5; post hoc AUC,
+- **Regenerated from cached predictions (verified for v2.4.0):** main Tables 3–7; Supplementary Tables S1–S29 and A1–D5; post hoc AUC,
   shift and oracle-threshold diagnostics; Figure 1c statistics.
-- **Re-evaluated from shipped model outputs, not refitted (verified for v2.3.0):** rounds 1–4 from the shipped knock-CNN predictions
+- **Re-evaluated from shipped model outputs, not refitted (verified for v2.4.0):** rounds 1–4 from the shipped knock-CNN predictions
   (their classical models are refitted; `ANCHOR_CNN=1`, which retrains the round-1 knock CNNs, was not part of this run); rounds 5–6
   from the shipped probe predictions; round 7 `evaluate7` from the shipped `fit7` outputs.
-- **Refitted in the v2.3.0 run:** the four LightGBM comparison models (leakage and single-sensor tables); the targeted-ablation
+- **Refitted in the v2.3.0 and v2.4.0 runs:** the four LightGBM comparison models (leakage and single-sensor tables); the targeted-ablation
   models of stage 4 (thermal, multispectral-wavelength and RGB ablations, from cached features and embeddings). The label-policy
   retraining (LABELSENS) was re-evaluated from the shipped retrained predictions and fits in `results/v20/`; `LABELSENS_REFIT=1`, which
   refits its thermal and RGB components, was not part of this run.
-- **Refitted from cached features (last verified for v1.8.0):** the 20 classical candidates on the primary partition.
-- **Recomputed from the raw archives (last verified for v1.8.0):** feature tables, RGB cache and masks, CNN embeddings, log-mel
+- **Refitted from cached features (verified for v2.4.0):** the 20 classical candidates on the primary partition.
+- **Recomputed from the raw archives (verified for v2.4.0):** feature tables, RGB cache and masks, CNN embeddings, log-mel
   arrays, the five primary-partition knock CNNs.
 - **Not rerun by the package:** GPU knock-CNN refits of partitions 1–9, the round-5 foundation-encoder embeddings, BEATs fine-tuning,
   round-7 `fit7` (outputs shipped; md5 sums in `results/round7/DEVIATIONS.md` and `docs/round5/emb_md5_list.txt`).

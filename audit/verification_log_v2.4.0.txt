@@ -1,0 +1,710 @@
+# v2.4.0 verification: all three levels of REPRODUCE.md plus every optional and revision-1 stage, in a fresh copy of the
+# package and a newly created conda environment
+# command:
+#   DURIAN_DATA_ROOT=<zenodo_zips> REFIT=1 RAW=1 CNN=1 LABELSENS=1 ANCHOR=1 REVISION1=1 ./run_all.sh
+# commit: 0e60ae7fa477eb5c89aedab63e76e76156b98275 (tag v2.4.0 adds only this log and the documentation that cites it);
+#   the copy held the 2,067 files of `git archive 0e60ae7`; after the run all 2,067 were still byte-identical to the commit.
+# date: 2026-12-01; start 04:08:12, end 07:44:52 (UTC+7); wall time 13,000 s (3 h 37 min); exit status 0.
+# machine: 10-core Apple-silicon laptop, CPU only; knock CNN on 3 threads as in the paper.
+# environment: conda env created from environment.yml of this commit (conda-forge builds; scikit-image 0.26.0 from pip as the
+#   file specifies). Python 3.12.16, numpy 2.5.4, scikit-learn 1.9.1, pandas 3.1.0, PyTorch 2.14.1 (CPU), LightGBM 4.7.0,
+#   librosa 1.0.0 and OpenBLAS 0.3.34 have the same version and build as audit/conda_lock_osx-arm64.txt; SciPy 1.18.1 is the same
+#   version with a newer conda-forge build (hc6ebad4_4 vs h84b0c4e_2), and some auxiliary libraries were resolved to newer builds.
+#   The environment was therefore created from environment.yml, not from the explicit lock file.
+# raw data: the four Zenodo archives and durian_characteristics_cleaned.csv (10.5281/zenodo.18603796), md5 sums identical to
+#   data/zenodo_checksums.md5.
+#
+# Result: 352 of 352 table/prediction comparisons were identical (max |diff| = 0; the four refitted random-forest prediction
+#   arrays of stage REFIT differ by at most 2.22e-16, as in v1.8.0), and the done line reads
+#   "done: all regenerated tables are identical to the shipped ones".
+#   Level A  04:08-04:47  stages 1-7, LightGBM refits on the reconstructed label
+#   Level B  04:47-04:54  20 classical candidates refitted on the primary partition from cached features
+#   Level C  04:54-06:13  feature tables, RGB crops and both CNN embeddings re-extracted from the archives (all identical);
+#                         five primary-partition knock CNNs retrained on CPU, predictions and weights identical
+#   LABELSENS, ANCHOR     06:13-06:32  label-policy retraining, rounds 1-7, post hoc diagnostics
+#   REVISION1             06:32-07:45  RA2 empirical optimal thresholds, RA4 planning portability and sensitivity,
+#                                      RA3 label policy, RA1 anchor window (rounds 1-7 under W0 and W1 from the shipped host fits)
+#   Not rerun by the package (outputs shipped with md5 sums): GPU knock-CNN refits of partitions 1-9, the GPU refits of the
+#   revision-1 label-policy and anchor-window sensitivity analyses, round-5 foundation embeddings, BEATs fine-tuning, round-7 fit7.
+#   Repeated TensorFlow/absl warnings are kept as printed; they do not affect results.
+#
+start 2026-12-01 04:08:12 +0700 commit 0e60ae7fa477eb5c89aedab63e76e76156b98275 env durian-v240
+04:08:12 [1/7] fusion pipeline and sensitivity tables -> results_repro/ (Tables 5-11; S1-S6, S9, S11)
+04:09:25 WARNING: Logging before InitGoogleLogging() is written to STDERR
+04:12:29 fusion_results.csv                         rows= 996  max|diff|=0  text-mismatches=0
+04:12:29 fusion_results_per_fold.csv                rows= 830  max|diff|=0  text-mismatches=0
+04:12:29 single_modality_common_denominator.csv     rows=  48  max|diff|=0  text-mismatches=0
+04:12:29 two_class_results.csv                      rows= 498  max|diff|=0  text-mismatches=0
+04:12:29 stats_tests.csv                            rows=  12  max|diff|=0  text-mismatches=0
+04:12:29 leakage_table.csv                          rows=  28  max|diff|=0  text-mismatches=0
+04:12:29 lobo_table.csv                             rows=  65  max|diff|=0  text-mismatches=0
+04:12:29 error_analysis.csv                         rows=  57  max|diff|=0  text-mismatches=0
+04:12:29 session_table.csv                          rows= 315  max|diff|=0  text-mismatches=0
+04:12:29 MAX ABS DIFF over all numeric columns: 0.0 | exact: True
+04:12:31 label_sets (268, 15) | sound strata 36 | label-policy rows 36
+04:12:32 ok       label_sets.csv                                               rows=   268 max|diff|=0
+04:12:32 ok       sound_matching_sensitivity.csv                               rows=    36 max|diff|=0
+04:12:32 ok       label_policy_sensitivity.csv                                 rows=    36 max|diff|=0
+04:12:32 ok       nested_vs_global_stacking.csv                                rows=    22 max|diff|=0
+04:12:32 4/4 tables identical
+04:12:32 [2/7] diagnostic figures -> figures/diagnostic/
+04:12:39 [3/7] nested selection, ten partitions, dependence-aware tests -> results_repro/v14 (Tables 3-4, S12-S14)
+04:13:55 written results_repro/v14
+04:13:56 ok       comparisons_v14.csv                                          rows=    10 max|diff|=0
+04:13:56 ok       family_selection_frequency.csv                               rows=    18 max|diff|=0
+04:13:56 ok       nested_choices.csv                                           rows=  2695 max|diff|=0
+04:13:56 ok       partition_per_fold.csv                                       rows=   935 max|diff|=0
+04:13:56 ok       partition_sensitivity.csv                                    rows=    17 max|diff|=0
+04:13:56 5/5 tables identical
+04:13:56 [4/7] targeted ablations -> results_repro/v15 (Table 12, S15-S17, S19)
+04:14:38 fixed families loaded
+04:31:32 thermal done
+04:35:18 rgb done
+04:35:19 devices done
+04:35:20 done
+04:36:21 assumed done
+04:37:21 no_wavelength done
+04:38:20 alt_centres done
+04:40:15 permutations done
+04:40:15                  acc                   f1              
+04:40:15                 mean    min    max   mean    min    max
+04:40:15 variant                                                
+04:40:15 alt_centres    0.751  0.732  0.765  0.676  0.648  0.695
+04:40:15 assumed        0.750  0.736  0.765  0.675  0.652  0.695
+04:40:15 no_wavelength  0.753  0.729  0.765  0.678  0.642  0.695
+04:40:15 perm_00        0.747  0.747  0.747  0.661  0.661  0.661
+04:40:15 perm_01        0.762  0.762  0.762  0.677  0.677  0.677
+04:40:15 perm_02        0.747  0.747  0.747  0.663  0.663  0.663
+04:40:15 perm_03        0.737  0.737  0.737  0.654  0.654  0.654
+04:40:15 perm_04        0.744  0.744  0.744  0.663  0.663  0.663
+04:40:15 perm_05        0.752  0.752  0.752  0.675  0.675  0.675
+04:40:15 perm_06        0.747  0.747  0.747  0.661  0.661  0.661
+04:40:15 perm_07        0.740  0.740  0.740  0.652  0.652  0.652
+04:40:15 perm_08        0.732  0.732  0.732  0.646  0.646  0.646
+04:40:15 perm_09        0.756  0.756  0.756  0.670  0.670  0.670
+04:40:15 perm_10        0.744  0.744  0.744  0.656  0.656  0.656
+04:40:15 perm_11        0.752  0.752  0.752  0.674  0.674  0.674
+04:40:15 perm_12        0.751  0.751  0.751  0.664  0.664  0.664
+04:40:15 perm_13        0.741  0.741  0.741  0.651  0.651  0.651
+04:40:15 perm_14        0.754  0.754  0.754  0.673  0.673  0.673
+04:40:15 perm_15        0.747  0.747  0.747  0.661  0.661  0.661
+04:40:15 perm_16        0.744  0.744  0.744  0.656  0.656  0.656
+04:40:15 perm_17        0.747  0.747  0.747  0.661  0.661  0.661
+04:40:15 perm_18        0.745  0.745  0.745  0.657  0.657  0.657
+04:40:15 perm_19        0.748  0.748  0.748  0.663  0.663  0.663
+04:40:15 plsda_raw8     0.728  0.717  0.743  0.563  0.541  0.592
+04:40:16 ok       device_identical_sessions.csv                                rows=    11 max|diff|=0
+04:40:16 ok       device_paired_tests.csv                                      rows=     6 max|diff|=0
+04:40:16 ok       fusion_with_ablated_inputs.csv                               rows=     8 max|diff|=0
+04:40:16 ok       ms_wavelength_ablation_detail.csv                            rows=    60 max|diff|=0
+04:40:16 ok       rgb_cross_camera.csv                                         rows=    24 max|diff|=0
+04:40:16 ok       rgb_masking.csv                                              rows=     4 max|diff|=0
+04:40:16 ok       rgb_paired_tests.csv                                         rows=     4 max|diff|=0
+04:40:16 ok       thermal_ablation.csv                                         rows=    10 max|diff|=0
+04:40:16 8/8 tables identical
+04:40:16 [5/7] development pipelines vs selection procedures, matched candidate space -> results_repro/v17; macro-F1 summaries and paired comparisons -> results_repro/v19 (Tables 3-4, S20-S22)
+04:40:28 partition 0
+04:40:32 partition 1
+04:40:37 partition 2
+04:40:42 partition 3
+04:40:47 partition 4
+04:40:52 partition 5
+04:40:57 partition 6
+04:41:02 partition 7
+04:41:06 partition 8
+04:41:11 partition 9
+04:41:16 post hoc best C26: fixed_sound+rgb|mean | C37: fixed_sound+rgb|stacking
+04:41:16                                                       acc     f1   mean    min    max
+04:41:16 estimate                                                                             
+04:41:16 fixed_thermal                                       0.840  0.760  0.834  0.799  0.855
+04:41:16 fixed_multispectral                                 0.740  0.652  0.750  0.736  0.765
+04:41:16 fixed_sound                                         0.899  0.828  0.885  0.870  0.899
+04:41:16 fixed_rgb                                           0.827  0.778  0.802  0.764  0.827
+04:41:16 fixed_sound+rgb|mean                                0.908  0.852  0.893  0.881  0.908
+04:41:16 fixed_thermal+sound+rgb|mean                        0.909  0.850  0.898  0.888  0.909
+04:41:16 fixed_thermal+sound+rgb|product                     0.910  0.851  0.893  0.878  0.910
+04:41:16 fixed_thermal+multispectral+sound+rgb|mean          0.905  0.843  0.888  0.874  0.905
+04:41:16 fixed_thermal+multispectral+sound+rgb|product       0.899  0.834  0.887  0.869  0.899
+04:41:16 fixed_sound+rgb|stacking                            0.924  0.876  0.901  0.888  0.924
+04:41:16 fixed_thermal+sound+rgb|stacking                    0.913  0.861  0.897  0.881  0.913
+04:41:16 fixed_thermal+multispectral+sound+rgb|stacking      0.909  0.850  0.899  0.881  0.915
+04:41:16 nested_cfg_fixedfam                                 0.897  0.839  0.881  0.859  0.903
+04:41:16 nested_cfg_nestedfam                                0.897  0.837  0.874  0.848  0.897
+04:41:16 nested_single_nestedfam                             0.899  0.828  0.875  0.848  0.899
+04:41:16 nestedfam_thermal                                   0.803  0.713  0.824  0.794  0.851
+04:41:16 nestedfam_multispectral                             0.748  0.656  0.745  0.733  0.761
+04:41:16 nestedfam_sound                                     0.899  0.828  0.875  0.848  0.899
+04:41:16 nestedfam_rgb                                       0.774  0.712  0.779  0.739  0.809
+04:41:16 nestedfam_thermal+sound+rgb|mean                    0.905  0.845  0.889  0.873  0.905
+04:41:16 nestedfam_thermal+sound+rgb|stacking                0.913  0.858  0.890  0.870  0.913
+04:41:16 nestedfam_thermal+multispectral+sound+rgb|mean      0.904  0.846  0.884  0.869  0.904
+04:41:16 nestedfam_thermal+multispectral+sound+rgb|stacking  0.905  0.845  0.894  0.874  0.919
+04:41:16 posthoc_C26                                         0.908  0.852  0.893  0.881  0.908
+04:41:16 posthoc_C37                                         0.924  0.876  0.901  0.888  0.924
+04:41:16    id                                           candidate                reference  d_acc_pp_primary  ref_only  cand_only  p_mcnemar_fruit_clustered  nb_d_acc_pp  nb_ci_lo  nb_ci_hi   nb_p  partitions_cand_better
+04:41:16 0  P1                    nestedfam_thermal+sound+rgb|mean          nestedfam_sound               0.7         6          8                      0.593          1.5      -2.1       5.0  0.412                       9
+04:41:16 1  P2  nestedfam_thermal+multispectral+sound+rgb|stacking          nestedfam_sound               0.7         7          9                      0.617          1.9      -1.8       5.6  0.309                      10
+04:41:16 2  P3                                nested_cfg_nestedfam  nested_single_nestedfam               0.0         7          7                      1.000         -0.1      -3.9       3.7  0.965                       4
+04:41:16 3  P4                                 nested_cfg_fixedfam              fixed_sound               0.0         7          7                      1.000         -0.4      -3.9       3.1  0.825                       3
+04:41:17 ok       matched_space_detail.csv                                     rows=   550 max|diff|=0
+04:41:17 ok       matched_space_per_fold.csv                                   rows=  2640 max|diff|=0
+04:41:17 ok       matched_space_summary.csv                                    rows=    50 max|diff|=0
+04:41:17 ok       nested_cfg_fixedfam_choices.csv                              rows=    11 max|diff|=0
+04:41:17 ok       procedure_level_comparisons.csv                              rows=     4 max|diff|=0
+04:41:17 ok       matched_space_session_oof.parquet                            rows=147400 max|diff|=0
+04:41:17 6/6 tables identical
+04:42:39 ok       comparisons_macro_f1.csv                                     rows=    13 max|diff|=0
+04:42:39 ok       estimates_by_partition.csv                                   rows=   550 max|diff|=0
+04:42:39 ok       estimates_summary.csv                                        rows=    50 max|diff|=0
+04:42:39 ok       partition0_platform_sensitivity.csv                          rows=   213 max|diff|=0
+04:42:39 ok       single_sensor_fold_ranking.csv                               rows=    50 max|diff|=0
+04:42:39 ok       single_sensor_fold_ranking_summary.csv                       rows=     9 max|diff|=0
+04:42:39 6/6 tables identical
+04:42:39 ok       comparisons_macro_f1.csv                                     rows=    13 max|diff|=0
+04:42:39 ok       estimates_by_partition.csv                                   rows=   550 max|diff|=0
+04:42:39 ok       estimates_summary.csv                                        rows=    50 max|diff|=0
+04:42:39 3/3 tables identical
+04:42:39 [6/7] Supplementary Tables S1-S29 from the regenerated results -> results_repro/supplementary; Figure 1c statistics -> results_repro/fig1c
+04:42:40 29 tables -> results_repro/supplementary
+04:42:41 ok       TableS10_session_labels_common.csv                           rows=   315 max|diff|=0
+04:42:41 ok       TableS11_label_policy_sensitivity.csv                        rows=    36 max|diff|=0
+04:42:41 ok       TableS12_nested_selection_choices.csv                        rows=  2695 max|diff|=0
+04:42:41 ok       TableS13_partition_sensitivity.csv                           rows=    17 max|diff|=0
+04:42:41 ok       TableS14_dependence_aware_comparisons.csv                    rows=    10 max|diff|=0
+04:42:41 ok       TableS15_thermal_quantization_ablation.csv                   rows=    10 max|diff|=0
+04:42:41 ok       TableS16_rgb_masking_cross_camera.csv                        rows=    32 max|diff|=0
+04:42:41 ok       TableS17_device_identical_sessions.csv                       rows=    17 max|diff|=0
+04:42:41 ok       TableS18_literature_design_extraction.csv                    rows=    21 max|diff|=0
+04:42:41 ok       TableS19_multispectral_wavelength_ablation.csv               rows=     5 max|diff|=0
+04:42:41 ok       TableS1_fusion_ablation_all_subsets.csv                      rows=   166 max|diff|=0
+04:42:41 ok       TableS20_development_vs_procedure_matched_space.csv          rows=    54 max|diff|=0
+04:42:41 ok       TableS21_estimates_by_summary_type.csv                       rows=    50 max|diff|=0
+04:42:41 ok       TableS22_paired_comparisons_macro_f1.csv                     rows=    13 max|diff|=0
+04:42:41 ok       TableS23_label_policy_retraining.csv                         rows=    74 max|diff|=0
+04:42:41 ok       TableS24_preregistered_adaptation.csv                        rows=  1175 max|diff|=0
+04:42:41 ok       TableS25_fruit_specific_baseline.csv                         rows=   163 max|diff|=0
+04:42:41 ok       TableS26_foundation_encoders.csv                             rows=   440 max|diff|=0
+04:42:41 ok       TableS27_anchored_shift.csv                                  rows=   115 max|diff|=0
+04:42:41 ok       TableS28_ranking_vs_thresholding.csv                         rows=    33 max|diff|=0
+04:42:41 ok       TableS29_rank_then_anchor.csv                                rows=   127 max|diff|=0
+04:42:41 ok       TableS2_per_fold_scores.csv                                  rows=   830 max|diff|=0
+04:42:41 ok       TableS3_leave_one_batch_out.csv                              rows=    65 max|diff|=0
+04:42:41 ok       TableS4_label_disagreement_sessions.csv                      rows=    12 max|diff|=0
+04:42:41 ok       TableS5_error_analysis.csv                                   rows=    57 max|diff|=0
+04:42:41 ok       TableS6_nested_vs_global_stacking.csv                        rows=    22 max|diff|=0
+04:42:41 ok       TableS7_sound_recording_manifest.csv                         rows=   562 max|diff|=0
+04:42:41 ok       TableS8_sound_session_evidence.csv                           rows=   269 max|diff|=0
+04:42:41 ok       TableS9_sound_matching_sensitivity.csv                       rows=    36 max|diff|=0
+04:42:41 29/29 tables identical
+04:42:47 ok       fig1c_reference_stats.csv                                    rows=     6 max|diff|=0
+04:42:47 1/1 tables identical
+04:42:47 [7/7] audit tables, model registry, out-of-fold prediction export, saved-model check -> results_repro/audit
+04:42:47 level           reason_code                 
+04:42:47 archive_member  archive_metadata                   4
+04:42:47                 fruit_not_in_analysis            408
+04:42:47                 macos_resource_fork             2348
+04:42:47                 tree_code_unlinked              1467
+04:42:47 fruit           fruit_excluded                    25
+04:42:47 recording       recording_from_other_session     106
+04:42:47 session         session_missing_sensor            47
+04:42:47 fruits: {'analysis_set': 164, 'excluded': 25} | sessions: 315 evaluation: 268
+04:42:56 p0cpu done
+04:42:59 p0 done
+04:43:03 p1 done
+04:43:07 p2 done
+04:43:11 p3 done
+04:43:14 p4 done
+04:43:18 p5 done
+04:43:22 p6 done
+04:43:25 p7 done
+04:43:29 p8 done
+04:43:33 p9 done
+04:43:38 capture rows 358633 | session rows 188672 | configurations 64 | max |diff| vs results/v14/partition_per_fold.csv over 935 rows = 0.0
+04:45:55 ok       fruits.csv                                                   rows=   189 max|diff|=0
+04:45:55 ok       sessions.csv                                                 rows=   315 max|diff|=0
+04:45:55 ok       fruit_partitions.csv                                         rows=   164 max|diff|=0
+04:45:55 ok       exclusion_ledger.csv                                         rows=  4405 max|diff|=0
+04:45:55 ok       model_registry.csv                                           rows=    21 max|diff|=0
+04:45:55 ok       configuration_space.csv                                      rows=    37 max|diff|=0
+04:45:55 ok       table1_dataset_structure.csv                                 rows=     4 max|diff|=0
+04:45:55 ok       hyperparameter_search_p0.csv                                 rows=   370 max|diff|=0
+04:45:55 ok       predictions/selection_choices.csv                            rows=  2695 max|diff|=0
+04:45:55 ok       predictions/session_oof_primary.csv                          rows= 17152 max|diff|=0
+04:45:55 ok       predictions/capture_oof.parquet                              rows=358633 max|diff|=0
+04:45:55 ok       predictions/session_oof.parquet                              rows=188672 max|diff|=0
+04:45:55 12/12 tables identical
+04:45:57                                        model  n_train  n_test                            best_params  max_abs_diff_vs_shipped
+04:45:57 0            thermal__svm_rbf__outer0.joblib     1295     376    {"clf__C": 10, "clf__gamma": 0.003}                      0.0
+04:45:57 1            thermal__svm_rbf__outer1.joblib     1331     340    {"clf__C": 10, "clf__gamma": 0.003}                      0.0
+04:45:57 2            thermal__svm_rbf__outer2.joblib     1342     329  {"clf__C": 10, "clf__gamma": "scale"}                      0.0
+04:45:57 3            thermal__svm_rbf__outer3.joblib     1336     335     {"clf__C": 10, "clf__gamma": 0.01}                      0.0
+04:45:57 4            thermal__svm_rbf__outer4.joblib     1380     291  {"clf__C": 10, "clf__gamma": "scale"}                      0.0
+04:45:57 5       multispectral__logreg__outer0.joblib     1736     486                        {"clf__C": 1.0}                      0.0
+04:45:57 6       multispectral__logreg__outer1.joblib     1759     463                       {"clf__C": 10.0}                      0.0
+04:45:57 7       multispectral__logreg__outer2.joblib     1774     448                        {"clf__C": 1.0}                      0.0
+04:45:57 8       multispectral__logreg__outer3.joblib     1791     431                        {"clf__C": 0.1}                      0.0
+04:45:57 9       multispectral__logreg__outer4.joblib     1828     394                        {"clf__C": 0.1}                      0.0
+04:45:57 10  rgb__efficientnetb0_probe__outer0.joblib     1557     442        {"logisticregression__C": 0.01}                      0.0
+04:45:57 11  rgb__efficientnetb0_probe__outer1.joblib     1586     413         {"logisticregression__C": 0.1}                      0.0
+04:45:57 12  rgb__efficientnetb0_probe__outer2.joblib     1603     396        {"logisticregression__C": 0.01}                      0.0
+04:45:57 13  rgb__efficientnetb0_probe__outer3.joblib     1604     395        {"logisticregression__C": 0.01}                      0.0
+04:45:57 14  rgb__efficientnetb0_probe__outer4.joblib     1646     353        {"logisticregression__C": 0.01}                      0.0
+04:45:57 [v2.2] LightGBM comparison models refit on the reconstructed (common) label -> results_repro/common_label (Table B3, Figure 4)
+04:46:52 ok       leakage_lgbm_common.csv                                      rows=    16 max|diff|=0
+04:46:52 ok       leakage_table_v22.csv                                        rows=    28 max|diff|=0
+04:46:52 ok       oof_multispectral__lightgbm__refit.csv                       rows=  2222 max|diff|=0
+04:46:52 ok       oof_rgb__hc_lgbm__refit.csv                                  rows=  1999 max|diff|=0
+04:46:52 ok       oof_sound__lgbm__refit.csv                                   rows=   432 max|diff|=0
+04:46:52 ok       oof_thermal__lgbm__refit.csv                                 rows=  1671 max|diff|=0
+04:46:52 6/6 tables identical
+04:46:52 [REFIT] classical candidates on the primary partition from cached features -> results_repro/fits
+04:47:01 p0 thermal:logreg: 5s
+04:47:13 p0 thermal:rf: 12s
+04:47:27 p0 thermal:lgbm: 14s
+04:48:02 p0 thermal:svm_rbf: 35s
+04:48:03 p0 multispectral:plsda_raw8: 1s
+04:48:06 p0 multispectral:plsda_full: 3s
+04:48:20 p0 multispectral:logreg: 14s
+04:48:41 p0 multispectral:rf: 21s
+04:49:11 p0 multispectral:lightgbm: 31s
+04:52:36 p0 multispectral:svm_rbf: 205s
+04:52:36 p0 sound:logreg: 0s
+04:52:37 p0 sound:knn: 1s
+04:52:45 p0 sound:rf: 8s
+04:52:51 p0 sound:svm: 6s
+04:53:01 p0 sound:lgbm: 10s
+04:53:05 p0 rgb:hc_logreg: 3s
+04:53:20 p0 rgb:hc_rf: 15s
+04:53:38 p0 rgb:hc_lgbm: 18s
+04:53:50 p0 rgb:mobilenetv2_probe: 13s
+04:54:02 p0 rgb:efficientnetb0_probe: 12s
+04:54:02 ok    multispectral__lightgbm.npz              arrays=11 max|diff|=0
+04:54:02 ok    multispectral__logreg.npz                arrays=11 max|diff|=0
+04:54:02 ok    multispectral__plsda_full.npz            arrays=11 max|diff|=0
+04:54:02 ok    multispectral__plsda_raw8.npz            arrays=11 max|diff|=0
+04:54:02 ok    multispectral__rf.npz                    arrays=11 max|diff|=2.22e-16
+04:54:02 ok    multispectral__svm_rbf.npz               arrays=11 max|diff|=0
+04:54:02 ok    rgb__efficientnetb0_probe.npz            arrays=11 max|diff|=0
+04:54:02 ok    rgb__hc_lgbm.npz                         arrays=11 max|diff|=0
+04:54:02 ok    rgb__hc_logreg.npz                       arrays=11 max|diff|=0
+04:54:02 ok    rgb__hc_rf.npz                           arrays=11 max|diff|=2.22e-16
+04:54:02 ok    rgb__mobilenetv2_probe.npz               arrays=11 max|diff|=0
+04:54:02 ok    sound__knn.npz                           arrays=11 max|diff|=0
+04:54:02 ok    sound__lgbm.npz                          arrays=11 max|diff|=0
+04:54:02 ok    sound__logreg.npz                        arrays=11 max|diff|=0
+04:54:02 ok    sound__rf.npz                            arrays=11 max|diff|=2.22e-16
+04:54:02 ok    sound__svm.npz                           arrays=11 max|diff|=0
+04:54:02 ok    thermal__lgbm.npz                        arrays=11 max|diff|=0
+04:54:02 ok    thermal__logreg.npz                      arrays=11 max|diff|=0
+04:54:02 ok    thermal__rf.npz                          arrays=11 max|diff|=2.22e-16
+04:54:02 ok    thermal__svm_rbf.npz                     arrays=11 max|diff|=0
+04:54:02 20/20 prediction files identical
+04:54:02 [RAW] feature tables from the Zenodo archives (DURIAN_DATA_ROOT=/Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/45dd9c38-b65e-44d4-8eb8-9c48cae9f31a/zenodo_zips) -> work/raw
+04:54:03 [raw] /Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/45dd9c38-b65e-44d4-8eb8-9c48cae9f31a/cleanrun_final/pkg/work/raw/thermal run_extract.py
+04:54:41 0 37.2
+04:54:51 400 47.4
+04:55:01 800 57.6
+04:55:12 1200 68.0
+04:55:22 1600 78.3
+04:55:23 done 79.5 (1671, 75) (1671, 128, 128)
+04:55:23 [raw] /Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/45dd9c38-b65e-44d4-8eb8-9c48cae9f31a/cleanrun_final/pkg/work/raw/multispectral extract_all.py
+04:55:25 0 0.2
+04:56:25 400 60.8
+04:57:26 800 121.2
+04:58:26 1200 181.7
+04:59:27 1600 242.1
+05:00:27 2000 302.3
+05:01:00 done (2222, 150) 2222 2222
+05:01:01 [raw] /Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/45dd9c38-b65e-44d4-8eb8-9c48cae9f31a/cleanrun_final/pkg/work/raw/sound sound_pipeline.py features
+05:01:03 recordings 538 | sessions 269 | fruits 164
+05:01:59 decoded + segmented 538 files in 50.0 s
+05:02:00 unreadable: 0 []
+05:02:00 knocks (15709, 145) mels (15709, 64, 31) recording features 265
+05:02:01 [raw] /Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/45dd9c38-b65e-44d4-8eb8-9c48cae9f31a/cleanrun_final/pkg/work/raw/sound prepare_sound_cnn_inputs.py
+05:02:02 recordings 538 | excluded from training 106 | label counts {0: 318, 1: 122, 2: 98}
+05:02:02 [raw] /Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/45dd9c38-b65e-44d4-8eb8-9c48cae9f31a/cleanrun_final/pkg/work/raw/rgb build_cache.py
+05:02:08 200/1999 5s
+05:02:12 400/1999 10s
+05:02:17 600/1999 14s
+05:02:21 800/1999 19s
+05:02:26 1000/1999 23s
+05:02:30 1200/1999 28s
+05:02:35 1400/1999 32s
+05:02:39 1600/1999 36s
+05:02:43 1800/1999 41s
+05:02:49 done 46.28194999694824 failures 0
+05:02:49 {'Canon EOS M50m2': 1518, 'Canon EOS R50': 481}
+05:02:49 [raw] /Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/45dd9c38-b65e-44d4-8eb8-9c48cae9f31a/cleanrun_final/pkg/work/raw/rgb extract_features.py
+05:02:55 400 4s
+05:02:57 800 6s
+05:02:59 1200 8s
+05:03:02 1600 10s
+05:03:04 done 12.768753290176392 (1999, 110) seg failures 0
+05:03:04 [raw] /Users/sakonchankhachon/.claude-science/orgs/f0d94ed0-c874-4eec-a1f3-96afbe8be396/workspaces/45dd9c38-b65e-44d4-8eb8-9c48cae9f31a/cleanrun_final/pkg/work/raw/rgb rgb_models.py embed
+05:03:36 crops (1999, 224, 224, 3) 4s
+05:10:06 mobilenetv2 (1999, 5, 160, 7, 7) (1999, 5, 1280) 390s
+05:22:29 efficientnetb0 (1999, 5, 192, 7, 7) (1999, 5, 1280) 743s
+05:22:30                        table  rows_reextracted  rows_shipped  rows_matched  feature_columns  max_abs_diff  nan_mismatch  label_rows_differing
+05:22:30 0           features_thermal              1671          1671          1671               70           0.0             0                   NaN
+05:22:30 1     features_multispectral              2222          2222          2222              136           0.0             0                  22.0
+05:22:30 2  features_sound_recordings               538           432           432              270           0.0             0                  16.0
+05:22:30 3      features_sound_knocks             15709         15709         15709              137           0.0             0                   0.0
+05:22:30 4               features_rgb              1999          1999          1999              100           0.0             0                  18.0
+05:22:30 5            emb_mobilenetv2              1999          1999          1999             6400           0.0             0                   NaN
+05:22:30 6         emb_efficientnetb0              1999          1999          1999             6400           0.0             0                   NaN
+05:22:30 [CNN] primary-partition knock CNNs on CPU (3 threads, as in the paper) with weight export -> models/primary_p0
+05:22:32 knock labels changed: 522
+05:31:59 outer:0: train 9695 knocks, test 3582, knock acc 0.712, 567s
+05:42:07 outer:1: train 10018 knocks, test 3162, knock acc 0.698, 608s
+05:52:14 outer:2: train 10064 knocks, test 3162, knock acc 0.696, 607s
+06:02:26 outer:3: train 10122 knocks, test 3095, knock acc 0.684, 612s
+06:13:01 outer:4: train 10413 knocks, test 2708, knock acc 0.653, 634s
+06:13:01 DONE
+06:13:01 ok    cnn_common_outer_0.npy                   arrays= 1 max|diff|=0
+06:13:01 ok    cnn_common_outer_1.npy                   arrays= 1 max|diff|=0
+06:13:01 ok    cnn_common_outer_2.npy                   arrays= 1 max|diff|=0
+06:13:01 ok    cnn_common_outer_3.npy                   arrays= 1 max|diff|=0
+06:13:01 ok    cnn_common_outer_4.npy                   arrays= 1 max|diff|=0
+06:13:01 5/5 prediction files identical
+06:13:13                                        model n_train  n_test                            best_params  max_abs_diff_vs_shipped
+06:13:13 0            thermal__svm_rbf__outer0.joblib    1295     376    {"clf__C": 10, "clf__gamma": 0.003}                      0.0
+06:13:13 1            thermal__svm_rbf__outer1.joblib    1331     340    {"clf__C": 10, "clf__gamma": 0.003}                      0.0
+06:13:13 2            thermal__svm_rbf__outer2.joblib    1342     329  {"clf__C": 10, "clf__gamma": "scale"}                      0.0
+06:13:13 3            thermal__svm_rbf__outer3.joblib    1336     335     {"clf__C": 10, "clf__gamma": 0.01}                      0.0
+06:13:13 4            thermal__svm_rbf__outer4.joblib    1380     291  {"clf__C": 10, "clf__gamma": "scale"}                      0.0
+06:13:13 5       multispectral__logreg__outer0.joblib    1736     486                        {"clf__C": 1.0}                      0.0
+06:13:13 6       multispectral__logreg__outer1.joblib    1759     463                       {"clf__C": 10.0}                      0.0
+06:13:13 7       multispectral__logreg__outer2.joblib    1774     448                        {"clf__C": 1.0}                      0.0
+06:13:13 8       multispectral__logreg__outer3.joblib    1791     431                        {"clf__C": 0.1}                      0.0
+06:13:13 9       multispectral__logreg__outer4.joblib    1828     394                        {"clf__C": 0.1}                      0.0
+06:13:13 10  rgb__efficientnetb0_probe__outer0.joblib    1557     442        {"logisticregression__C": 0.01}                      0.0
+06:13:13 11  rgb__efficientnetb0_probe__outer1.joblib    1586     413         {"logisticregression__C": 0.1}                      0.0
+06:13:13 12  rgb__efficientnetb0_probe__outer2.joblib    1603     396        {"logisticregression__C": 0.01}                      0.0
+06:13:13 13  rgb__efficientnetb0_probe__outer3.joblib    1604     395        {"logisticregression__C": 0.01}                      0.0
+06:13:13 14  rgb__efficientnetb0_probe__outer4.joblib    1646     353        {"logisticregression__C": 0.01}                      0.0
+06:13:13 15                     cnn_common_outer_0.pt            3582                                                             0.0
+06:13:13 16                     cnn_common_outer_1.pt            3162                                                             0.0
+06:13:13 17                     cnn_common_outer_2.pt            3162                                                             0.0
+06:13:13 18                     cnn_common_outer_3.pt            3095                                                             0.0
+06:13:13 19                     cnn_common_outer_4.pt            2708                                                             0.0
+06:13:13 [LABELSENS] retraining without questionable sessions + matched random-removal control -> results_repro/v20
+06:13:16 ok       question_sets.csv                                            rows=   315 max|diff|=0
+06:13:16 ok       distribution_evaluation_sessions.csv                         rows=    16 max|diff|=0
+06:13:16 ok       distribution_training_captures.csv                           rows=    12 max|diff|=0
+06:13:16 3/3 tables identical
+06:13:50 ok       results.csv                                                  rows=    24 max|diff|=0
+06:13:50 ok       comparisons.csv                                              rows=    12 max|diff|=0
+06:13:50 ok       control_results.csv                                          rows=    10 max|diff|=0
+06:13:50 3/3 tables identical
+06:13:50 [ANCHOR] intake-anchored calibration and physics-guided acoustics -> results_repro/v21
+06:13:52 ok       anchor_sessions.csv                                          rows=   315 max|diff|=0
+06:13:52 1/1 tables identical
+06:15:09 ok       physics_knocks.parquet                                       rows= 15709 max|diff|=0
+06:15:09 ok       physics_recordings.parquet                                   rows=   538 max|diff|=0
+06:15:09 2/2 tables identical
+06:15:12 ok       anchor_draws.csv                                             rows=   580 max|diff|=0
+06:15:12 1/1 tables identical
+06:27:32 ok       anchor_draws.csv                                             rows=   580 max|diff|=0
+06:27:32 ok       anchor_sensitivity.csv                                       rows=    80 max|diff|=0
+06:27:32 ok       anchor_sessions.csv                                          rows=   315 max|diff|=0
+06:27:32 ok       primary_contrasts.csv                                        rows=     3 max|diff|=0
+06:27:32 ok       scores.csv                                                   rows=   840 max|diff|=0
+06:27:32 ok       secondary_contrasts.csv                                      rows=    45 max|diff|=0
+06:27:32 ok       within_batch_scores.csv                                      rows=    64 max|diff|=0
+06:27:32 ok       within_batch_summary.csv                                     rows=    10 max|diff|=0
+06:27:32 ok       anchor_sens_classical.parquet                                rows= 13696 max|diff|=0
+06:27:32 ok       anchor_sens_cnn.parquet                                      rows=  4304 max|diff|=0
+06:27:32 ok       lobo_baselines_sessions.parquet                              rows=  4035 max|diff|=0
+06:27:32 ok       lobo_classical_sessions.parquet                              rows=  5625 max|diff|=0
+06:27:32 ok       lobo_cnn_sessions.parquet                                    rows=  1883 max|diff|=0
+06:27:32 ok       physics_knocks.parquet                                       rows= 15709 max|diff|=0
+06:27:32 ok       physics_recordings.parquet                                   rows=   538 max|diff|=0
+06:27:32 ok       within_batch_physics.parquet                                 rows=  5380 max|diff|=0
+06:27:33 ok       within_batch_rgb.parquet                                     rows=  6240 max|diff|=0
+06:27:33 ok       within_batch_thermal.parquet                                 rows=  5500 max|diff|=0
+06:27:33 18/18 tables identical
+06:27:43 ok       inner_scores.csv                                             rows=    45 max|diff|=0
+06:27:43 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+06:27:43 ok       scores.csv                                                   rows=    40 max|diff|=0
+06:27:43 ok       secondary_contrasts.csv                                      rows=     9 max|diff|=0
+06:27:43 ok       selection.csv                                                rows=     3 max|diff|=0
+06:27:43 ok       cnn_sessions.parquet                                         rows=  1614 max|diff|=0
+06:27:43 ok       inner_classical_sessions.parquet                             rows=  1712 max|diff|=0
+06:27:43 7/7 tables identical
+06:27:46 ok       inner_scores.csv                                             rows=    36 max|diff|=0
+06:27:46 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+06:27:46 ok       priors.csv                                                   rows=     9 max|diff|=0
+06:27:46 ok       scores.csv                                                   rows=    36 max|diff|=0
+06:27:46 ok       secondary_contrasts.csv                                      rows=    12 max|diff|=0
+06:27:46 ok       selection.csv                                                rows=     3 max|diff|=0
+06:27:46 6/6 tables identical
+06:28:11 ok       baseline_only_diagnostic.csv                                 rows=     4 max|diff|=0
+06:28:11 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+06:28:11 ok       scores.csv                                                   rows=   117 max|diff|=0
+06:28:11 ok       secondary_contrasts.csv                                      rows=    40 max|diff|=0
+06:28:11 ok       classical_sessions.parquet                                   rows=  6930 max|diff|=0
+06:28:11 5/5 tables identical
+06:30:40 ok       audio_family_contrasts.csv                                   rows=     4 max|diff|=0
+06:30:40 ok       baseline_only_diagnostic.csv                                 rows=     2 max|diff|=0
+06:30:40 ok       batch_decodability.csv                                       rows=    17 max|diff|=0
+06:30:40 ok       posthoc_auc_ci.csv                                           rows=    33 max|diff|=0
+06:30:40 ok       posthoc_auc_diff.csv                                         rows=    15 max|diff|=0
+06:30:40 ok       posthoc_shift_diagnostic.csv                                 rows=    33 max|diff|=0
+06:30:40 ok       posthoc_shift_rules.csv                                      rows=    28 max|diff|=0
+06:30:40 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+06:30:40 ok       scores.csv                                                   rows=   264 max|diff|=0
+06:30:40 ok       secondary_contrasts.csv                                      rows=    42 max|diff|=0
+06:30:40 10/10 tables identical
+06:30:41 ok       per_batch_ci.csv                                             rows=    32 max|diff|=0
+06:30:41 ok       primary_contrast.csv                                         rows=     1 max|diff|=0
+06:30:41 ok       scores.csv                                                   rows=    68 max|diff|=0
+06:30:41 ok       secondary_contrasts.csv                                      rows=    14 max|diff|=0
+06:30:41 4/4 tables identical
+06:31:22 ok       batch_decodability_centred.csv                               rows=     2 max|diff|=0
+06:31:22 ok       posthoc_oracle_headroom.csv                                  rows=    13 max|diff|=0
+06:31:22 ok       posthoc_oracle_headroom_contrasts.csv                        rows=     8 max|diff|=0
+06:31:22 ok       primary_contrast.csv                                         rows=     1 max|diff|=0
+06:31:22 ok       ranking_offset_diagnostics.csv                               rows=    36 max|diff|=0
+06:31:22 ok       scores.csv                                                   rows=    48 max|diff|=0
+06:31:22 ok       secondary_contrasts.csv                                      rows=    14 max|diff|=0
+06:31:22 7/7 tables identical
+06:31:23 ok       TableS24_preregistered_adaptation.csv                        rows=  1175 max|diff|=0
+06:31:23 ok       TableS25_fruit_specific_baseline.csv                         rows=   163 max|diff|=0
+06:31:23 ok       TableS26_foundation_encoders.csv                             rows=   440 max|diff|=0
+06:31:23 ok       TableS27_anchored_shift.csv                                  rows=   115 max|diff|=0
+06:31:23 ok       TableS28_ranking_vs_thresholding.csv                         rows=    33 max|diff|=0
+06:31:23 ok       TableS29_rank_then_anchor.csv                                rows=   127 max|diff|=0
+06:31:23 6/6 tables identical
+06:31:59 ok       power_analysis.csv                                           rows=    46 max|diff|=0
+06:31:59 ok       power_halfwidth_scaling.csv                                  rows=   660 max|diff|=0
+06:31:59 ok       harvest_variance_scenarios.csv                               rows=    42 max|diff|=0
+06:31:59 3/3 tables identical
+06:31:59 [revision 1, RA2] empirical optimal thresholds -> results_repro/revision1/oracle_threshold
+06:32:03 ok       posthoc_oracle_headroom.csv                                  rows=    13 max|diff|=0
+06:32:03 ok       posthoc_oracle_headroom_contrasts.csv                        rows=     8 max|diff|=0
+06:32:03 2/2 tables identical
+06:34:16 written: results_repro/revision1/oracle_threshold (oracle_thresholds_arms.csv, _by_batch.csv, _contrasts.csv, _bootstrap_draws.csv, verification.json)  POST HOC
+06:34:17 written: results_repro/revision1/oracle_threshold/RESULTS_SUMMARY.md | wording rule: upper limit 12.58 pp -> headroom not resolved
+06:34:17 ok       oracle_thresholds_arms.csv                                   rows=    32 max|diff|=0
+06:34:17 ok       oracle_thresholds_bootstrap_draws.csv                        rows=  2000 max|diff|=0
+06:34:17 ok       oracle_thresholds_by_batch.csv                               rows=    96 max|diff|=0
+06:34:17 ok       oracle_thresholds_contrasts.csv                              rows=    16 max|diff|=0
+06:34:17 ok       shipped_rerun/posthoc_oracle_headroom.csv                    rows=    13 max|diff|=0
+06:34:17 ok       shipped_rerun/posthoc_oracle_headroom_contrasts.csv          rows=     8 max|diff|=0
+06:34:17 6/6 tables identical
+06:34:17 RESULTS_SUMMARY.md and verification.json identical
+06:34:17 [revision 1, RA4] portability of the planning script, planning sensitivity -> results_repro/revision1/power
+06:56:11 ok       contrast_check.csv                                           rows=     3 max|diff|=0
+06:56:11 ok       halfwidth_scaling.csv                                        rows=  1980 max|diff|=0
+06:56:11 ok       scaling_constants.csv                                        rows=     3 max|diff|=0
+06:56:11 ok       simulation_candidates.csv                                    rows=     9 max|diff|=0
+06:56:11 ok       power_simulation.csv                                         rows=    81 max|diff|=0
+06:56:11 ok       power_simulation_replicates.parquet                          rows= 81000 max|diff|=0
+06:56:11 ok       planning_numbers.csv                                         rows=    36 max|diff|=0
+06:56:11 ok       power_at_tabulated_sizes.csv                                 rows=    36 max|diff|=0
+06:56:11 ok       shipped_vs_new_simulation.csv                                rows=    24 max|diff|=0
+06:56:11 9/9 tables identical
+06:56:11 [REV1_LABEL] label policy (revision 1, RA3) -> results_repro/revision1/label_policy
+06:56:13 ok       control_sessions.csv                                         rows=  1300 max|diff|=0
+06:56:13 ok       cnn_lists_summary.csv                                        rows=    64 max|diff|=0
+06:56:13 2/2 tables identical
+06:56:39 ok       partition_cells.csv                                          rows=   528 max|diff|=0
+06:56:39 ok       partition_fusion_minus_sound.csv                             rows=   132 max|diff|=0
+06:56:39 ok       across_partitions.csv                                        rows=    24 max|diff|=0
+06:56:39 ok       retraining_effect.csv                                        rows=     6 max|diff|=0
+06:56:39 ok       control_draws.csv                                            rows=    69 max|diff|=0
+06:56:39 ok       control_summary.csv                                          rows=     9 max|diff|=0
+06:56:39 ok       control_shipped_three_draws.csv                              rows=     5 max|diff|=0
+06:56:39 ok       lobo_scores.csv                                              rows=   168 max|diff|=0
+06:56:39 ok       lobo_contrasts.csv                                           rows=    48 max|diff|=0
+06:56:39 ok       lobo_population.csv                                          rows=    12 max|diff|=0
+06:56:39 ok       lobo_r6_shifts.csv                                           rows=    12 max|diff|=0
+06:56:39 ok       lobo_control_draws.csv                                       rows=   132 max|diff|=0
+06:56:39 ok       lobo_control_summary.csv                                     rows=    30 max|diff|=0
+06:56:40 ok       lobo_seed_scores.csv                                         rows=   256 max|diff|=0
+06:56:40 ok       lobo_seed_contrasts.csv                                      rows=   128 max|diff|=0
+06:56:40 ok       lobo_seed_summary.csv                                        rows=    60 max|diff|=0
+06:56:40 ok       lobo_seed_fall.csv                                           rows=     6 max|diff|=0
+06:56:40 ok       lobo_seed_agreement.csv                                      rows=    21 max|diff|=0
+06:56:40 18/18 tables identical
+06:56:40 RA3 label policy: regenerated tables identical to the shipped ones
+06:56:40 [REV1_ANCHOR] anchor window (revision 1, RA1) -> results_repro/revision1/anchor_window
+06:56:41 [1/3] W0 with the shipped inputs against the shipped rounds 1-7
+07:13:09 [2/3] rounds 1-7 under W0 and W1 from the host fits
+07:44:32 [3/3] tables, seed control, summary
+07:44:41 [check] regenerated tables against results/revision1/anchor_window
+07:44:42 ok       anchor_counts.csv                                            rows=     8 max|diff|=0
+07:44:42 ok       anchor_sessions_W1.csv                                       rows=   315 max|diff|=0
+07:44:42 ok       arm_dependence.csv                                           rows=    46 max|diff|=0
+07:44:42 ok       batch_decodability_by_window.csv                             rows=    19 max|diff|=0
+07:44:42 ok       cdr_ro_by_window.csv                                         rows=     7 max|diff|=0
+07:44:42 ok       endpoint_populations.csv                                     rows=    16 max|diff|=0
+07:44:42 ok       endpoint_prediction_changes.csv                              rows=    88 max|diff|=0
+07:44:42 ok       primary_contrasts_by_window.csv                              rows=    13 max|diff|=0
+07:44:42 ok       probability_diff_by_arm.csv                                  rows=   626 max|diff|=0
+07:44:42 ok       scores_by_window.csv                                         rows=  1413 max|diff|=0
+07:44:42 ok       seed_control.csv                                             rows=    10 max|diff|=0
+07:44:42 ok       seed_control_summary.csv                                     rows=     6 max|diff|=0
+07:44:42 ok       uncertain_sessions.csv                                       rows=    13 max|diff|=0
+07:44:42 ok       wording_conditions_by_window.csv                             rows=    12 max|diff|=0
+07:44:42 14/14 tables identical
+07:44:42 ok       anchor_draws.csv                                             rows=   580 max|diff|=0
+07:44:42 ok       anchor_sensitivity.csv                                       rows=    80 max|diff|=0
+07:44:42 ok       anchor_sessions.csv                                          rows=   315 max|diff|=0
+07:44:42 ok       primary_contrasts.csv                                        rows=     3 max|diff|=0
+07:44:42 ok       scores.csv                                                   rows=   840 max|diff|=0
+07:44:42 ok       secondary_contrasts.csv                                      rows=    45 max|diff|=0
+07:44:42 ok       within_batch_scores.csv                                      rows=    64 max|diff|=0
+07:44:42 ok       within_batch_summary.csv                                     rows=    10 max|diff|=0
+07:44:42 ok       anchor_sens_classical.parquet                                rows= 13696 max|diff|=0
+07:44:42 ok       anchor_sens_cnn.parquet                                      rows=  4304 max|diff|=0
+07:44:42 ok       lobo_baselines_sessions.parquet                              rows=  4035 max|diff|=0
+07:44:42 ok       lobo_classical_sessions.parquet                              rows=  5625 max|diff|=0
+07:44:42 ok       lobo_cnn_sessions.parquet                                    rows=  1883 max|diff|=0
+07:44:42 ok       physics_knocks.parquet                                       rows= 15709 max|diff|=0
+07:44:42 ok       physics_recordings.parquet                                   rows=   538 max|diff|=0
+07:44:42 ok       within_batch_physics.parquet                                 rows=  5380 max|diff|=0
+07:44:42 ok       within_batch_rgb.parquet                                     rows=  6240 max|diff|=0
+07:44:42 ok       within_batch_thermal.parquet                                 rows=  5500 max|diff|=0
+07:44:42 18/18 tables identical
+07:44:43 ok       inner_scores.csv                                             rows=    45 max|diff|=0
+07:44:43 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+07:44:43 ok       scores.csv                                                   rows=    40 max|diff|=0
+07:44:43 ok       secondary_contrasts.csv                                      rows=     9 max|diff|=0
+07:44:43 ok       selection.csv                                                rows=     3 max|diff|=0
+07:44:43 ok       cnn_sessions.parquet                                         rows=  1614 max|diff|=0
+07:44:43 ok       inner_classical_sessions.parquet                             rows=  1712 max|diff|=0
+07:44:43 7/7 tables identical
+07:44:44 ok       inner_scores.csv                                             rows=    36 max|diff|=0
+07:44:44 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+07:44:44 ok       priors.csv                                                   rows=     9 max|diff|=0
+07:44:44 ok       scores.csv                                                   rows=    36 max|diff|=0
+07:44:44 ok       secondary_contrasts.csv                                      rows=    12 max|diff|=0
+07:44:44 ok       selection.csv                                                rows=     3 max|diff|=0
+07:44:44 6/6 tables identical
+07:44:44 ok       baseline_only_diagnostic.csv                                 rows=     4 max|diff|=0
+07:44:44 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+07:44:44 ok       scores.csv                                                   rows=   117 max|diff|=0
+07:44:44 ok       secondary_contrasts.csv                                      rows=    40 max|diff|=0
+07:44:44 ok       classical_sessions.parquet                                   rows=  6930 max|diff|=0
+07:44:44 5/5 tables identical
+07:44:45 ok       audio_family_contrasts.csv                                   rows=     4 max|diff|=0
+07:44:45 ok       baseline_only_diagnostic.csv                                 rows=     2 max|diff|=0
+07:44:45 ok       batch_decodability.csv                                       rows=    17 max|diff|=0
+07:44:45 ok       posthoc_auc_ci.csv                                           rows=    33 max|diff|=0
+07:44:45 ok       posthoc_auc_diff.csv                                         rows=    15 max|diff|=0
+07:44:45 ok       posthoc_shift_diagnostic.csv                                 rows=    33 max|diff|=0
+07:44:45 ok       posthoc_shift_rules.csv                                      rows=    28 max|diff|=0
+07:44:45 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+07:44:45 ok       scores.csv                                                   rows=   264 max|diff|=0
+07:44:45 ok       secondary_contrasts.csv                                      rows=    42 max|diff|=0
+07:44:45 ok       probe_sessions.parquet                                       rows=  5200 max|diff|=0
+07:44:45 11/11 tables identical
+07:44:46 ok       per_batch_ci.csv                                             rows=    32 max|diff|=0
+07:44:46 ok       primary_contrast.csv                                         rows=     1 max|diff|=0
+07:44:46 ok       scores.csv                                                   rows=    68 max|diff|=0
+07:44:46 ok       secondary_contrasts.csv                                      rows=    14 max|diff|=0
+07:44:46 ok       probe_sessions_with_intake.parquet                           rows=  9224 max|diff|=0
+07:44:46 5/5 tables identical
+07:44:47 ok       batch_decodability_centred.csv                               rows=     2 max|diff|=0
+07:44:47 ok       posthoc_oracle_headroom.csv                                  rows=    13 max|diff|=0
+07:44:47 ok       posthoc_oracle_headroom_contrasts.csv                        rows=     8 max|diff|=0
+07:44:47 ok       primary_contrast.csv                                         rows=     1 max|diff|=0
+07:44:47 ok       ranking_offset_diagnostics.csv                               rows=    36 max|diff|=0
+07:44:47 ok       scores.csv                                                   rows=    48 max|diff|=0
+07:44:47 ok       secondary_contrasts.csv                                      rows=    14 max|diff|=0
+07:44:47 ok       rta_sessions.parquet                                         rows=  4778 max|diff|=0
+07:44:47 8/8 tables identical
+07:44:47 ok       anchor_draws.csv                                             rows=   540 max|diff|=0
+07:44:47 ok       anchor_sensitivity.csv                                       rows=    80 max|diff|=0
+07:44:47 ok       anchor_sessions.csv                                          rows=   315 max|diff|=0
+07:44:47 ok       primary_contrasts.csv                                        rows=     3 max|diff|=0
+07:44:47 ok       scores.csv                                                   rows=   840 max|diff|=0
+07:44:47 ok       secondary_contrasts.csv                                      rows=    45 max|diff|=0
+07:44:47 ok       within_batch_scores.csv                                      rows=    64 max|diff|=0
+07:44:47 ok       within_batch_summary.csv                                     rows=    10 max|diff|=0
+07:44:47 ok       anchor_sens_classical.parquet                                rows= 13696 max|diff|=0
+07:44:47 ok       anchor_sens_cnn.parquet                                      rows=  4304 max|diff|=0
+07:44:47 ok       lobo_baselines_sessions.parquet                              rows=  4035 max|diff|=0
+07:44:47 ok       lobo_classical_sessions.parquet                              rows=  5625 max|diff|=0
+07:44:47 ok       lobo_cnn_sessions.parquet                                    rows=  1883 max|diff|=0
+07:44:47 ok       physics_knocks.parquet                                       rows= 15709 max|diff|=0
+07:44:47 ok       physics_recordings.parquet                                   rows=   538 max|diff|=0
+07:44:47 ok       within_batch_physics.parquet                                 rows=  5380 max|diff|=0
+07:44:47 ok       within_batch_rgb.parquet                                     rows=  6240 max|diff|=0
+07:44:47 ok       within_batch_thermal.parquet                                 rows=  5500 max|diff|=0
+07:44:47 18/18 tables identical
+07:44:48 ok       inner_scores.csv                                             rows=    45 max|diff|=0
+07:44:48 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+07:44:48 ok       scores.csv                                                   rows=    40 max|diff|=0
+07:44:48 ok       secondary_contrasts.csv                                      rows=     9 max|diff|=0
+07:44:48 ok       selection.csv                                                rows=     3 max|diff|=0
+07:44:48 ok       cnn_sessions.parquet                                         rows=  1614 max|diff|=0
+07:44:48 ok       inner_classical_sessions.parquet                             rows=  1712 max|diff|=0
+07:44:48 7/7 tables identical
+07:44:49 ok       inner_scores.csv                                             rows=    36 max|diff|=0
+07:44:49 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+07:44:49 ok       priors.csv                                                   rows=     9 max|diff|=0
+07:44:49 ok       scores.csv                                                   rows=    36 max|diff|=0
+07:44:49 ok       secondary_contrasts.csv                                      rows=    12 max|diff|=0
+07:44:49 ok       selection.csv                                                rows=     3 max|diff|=0
+07:44:49 6/6 tables identical
+07:44:50 ok       baseline_only_diagnostic.csv                                 rows=     4 max|diff|=0
+07:44:50 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+07:44:50 ok       scores.csv                                                   rows=   117 max|diff|=0
+07:44:50 ok       secondary_contrasts.csv                                      rows=    40 max|diff|=0
+07:44:50 ok       classical_sessions.parquet                                   rows=  6930 max|diff|=0
+07:44:50 5/5 tables identical
+07:44:50 ok       audio_family_contrasts.csv                                   rows=     4 max|diff|=0
+07:44:50 ok       baseline_only_diagnostic.csv                                 rows=     2 max|diff|=0
+07:44:50 ok       batch_decodability.csv                                       rows=    17 max|diff|=0
+07:44:50 ok       posthoc_auc_ci.csv                                           rows=    33 max|diff|=0
+07:44:50 ok       posthoc_auc_diff.csv                                         rows=    15 max|diff|=0
+07:44:50 ok       posthoc_shift_diagnostic.csv                                 rows=    33 max|diff|=0
+07:44:50 ok       posthoc_shift_rules.csv                                      rows=    28 max|diff|=0
+07:44:50 ok       primary_contrasts.csv                                        rows=     2 max|diff|=0
+07:44:50 ok       scores.csv                                                   rows=   264 max|diff|=0
+07:44:50 ok       secondary_contrasts.csv                                      rows=    42 max|diff|=0
+07:44:50 ok       probe_sessions.parquet                                       rows=  5200 max|diff|=0
+07:44:50 11/11 tables identical
+07:44:51 ok       per_batch_ci.csv                                             rows=    32 max|diff|=0
+07:44:51 ok       primary_contrast.csv                                         rows=     1 max|diff|=0
+07:44:51 ok       scores.csv                                                   rows=    68 max|diff|=0
+07:44:51 ok       secondary_contrasts.csv                                      rows=    14 max|diff|=0
+07:44:51 ok       probe_sessions_with_intake.parquet                           rows=  8600 max|diff|=0
+07:44:51 5/5 tables identical
+07:44:52 ok       batch_decodability_centred.csv                               rows=     2 max|diff|=0
+07:44:52 ok       posthoc_oracle_headroom.csv                                  rows=    13 max|diff|=0
+07:44:52 ok       posthoc_oracle_headroom_contrasts.csv                        rows=     8 max|diff|=0
+07:44:52 ok       primary_contrast.csv                                         rows=     1 max|diff|=0
+07:44:52 ok       ranking_offset_diagnostics.csv                               rows=    36 max|diff|=0
+07:44:52 ok       scores.csv                                                   rows=    48 max|diff|=0
+07:44:52 ok       secondary_contrasts.csv                                      rows=    14 max|diff|=0
+07:44:52 ok       rta_sessions.parquet                                         rows=  4453 max|diff|=0
+07:44:52 8/8 tables identical
+07:44:52 identical wording_rule.json
+07:44:52 identical RESULTS_SUMMARY.md
+07:44:52 identical W0/round2/leakage_audit.json
+07:44:52 identical W0/round3/leakage_audit.json
+07:44:52 identical W0/round4/audit_and_cost.json
+07:44:52 identical W0/round5/a1ft_index_sets.json
+07:44:52 identical W0/round5/audit.json
+07:44:52 identical W0/round6/audit.json
+07:44:52 identical W0/round7/audit.json
+07:44:52 identical W0/round7/fit7_identity_check.json
+07:44:52 identical W0/v21/cnn_controls.json
+07:44:52 identical W0/v21/leakage_audit.json
+07:44:52 identical W1/round2/leakage_audit.json
+07:44:52 identical W1/round3/leakage_audit.json
+07:44:52 identical W1/round4/audit_and_cost.json
+07:44:52 identical W1/round5/a1ft_index_sets.json
+07:44:52 identical W1/round5/audit.json
+07:44:52 identical W1/round6/audit.json
+07:44:52 identical W1/round7/audit.json
+07:44:52 identical W1/round7/fit7_identity_check.json
+07:44:52 identical W1/v21/cnn_controls.json
+07:44:52 identical W1/v21/leakage_audit.json
+07:44:52 done: results_repro/revision1/anchor_window
+07:44:52 done: all regenerated tables are identical to the shipped ones
+07:44:52 EXIT 0
+end 2026-12-01 07:44:52 +0700 secs 13000
