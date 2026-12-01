@@ -42,8 +42,9 @@ macro-F1, with the corrected resampled 95% interval over the 10 x 5 folds; 'prim
 - thermal_fixed_svm_rbf_ambient_sub minus thermal_fixed_svm_rbf_original: -1.2 pp [-5.4, +3.0] (primary partition +1.0 pp, bootstrap [-2.1, +4.2]); interval includes 0.
 - thermal_ambient_proxy_only minus thermal_nestedfam_original: -44.1 pp [-53.2, -35.0] (primary partition -41.2 pp, bootstrap [-48.9, -32.9]); interval below 0.
 - Ambient value used: the only one available, the image-derived background median of each frame (session mean), i.e. the 'ambient' of
-  Table 1; it is not an independent air-temperature measurement. Subtracting it from the 15 absolute-temperature features did not lower
-  the ten-partition thermal score, and the proxy alone scored near the chance level of three-class macro-F1.
+  Table 1; it is not an independent air-temperature measurement. Subtracting it from the 15 absolute-temperature features changed the
+  ten-partition thermal score by the amounts above (selection procedure and SVM arm), both intervals including 0, and the proxy alone
+  scored far below the thermal procedure.
 
 ## B6(b). Capture count (20 draws per k; registered pipelines and manifest)
 

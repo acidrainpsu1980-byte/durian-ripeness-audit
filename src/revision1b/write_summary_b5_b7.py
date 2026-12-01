@@ -72,8 +72,9 @@ for e in ["thermal_nestedfam_original", "thermal_nestedfam_ambient_sub", "therma
 L += [""] + [f"- {c.candidate} minus {c.reference}: {f1(c.d_f1_pp)} pp {ivp(c.d_f1_ci_lo_pp, c.d_f1_ci_hi_pp)} (primary partition {f1(c.primary_pooled_d_f1_pp)} pp, "
              f"bootstrap {ivp(c.boot_d_f1_lo_pp, c.boot_d_f1_hi_pp)}); interval {c.rule.replace('_', ' ')}." for c in TC.itertuples()]
 L += ["- Ambient value used: the only one available, the image-derived background median of each frame (session mean), i.e. the 'ambient' of",
-      "  Table 1; it is not an independent air-temperature measurement. Subtracting it from the 15 absolute-temperature features did not lower",
-      "  the ten-partition thermal score, and the proxy alone scored near the chance level of three-class macro-F1.", ""]
+      "  Table 1; it is not an independent air-temperature measurement. Subtracting it from the 15 absolute-temperature features changed the",
+      "  ten-partition thermal score by the amounts above (selection procedure and SVM arm), both intervals including 0, and the proxy alone",
+      "  scored far below the thermal procedure.", ""]
 # ---------------- B6b
 CS = pd.read_csv(f"{R}/b6_captures/capture_count_summary.csv"); CS["k"] = CS.k.astype(str); CS = CS.set_index(["k", "estimate"])
 CC = pd.read_csv(f"{R}/b6_captures/capture_count_contrasts.csv"); CC["k"] = CC.k.astype(str)
