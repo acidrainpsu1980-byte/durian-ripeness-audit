@@ -1,4 +1,7 @@
-# durian-ripeness-audit (v2.5.0)
+# durian-ripeness-audit (v2.5.1)
+
+v2.5.1 has the same code, data and results as v2.5.0 (verification: `audit/verification_log_v2.5.0.txt`); it completes the
+citation metadata (`CITATION.cff`, `.zenodo.json`: authors, affiliations, ORCID iDs) so that the release can be archived on Zenodo.
 
 Reproducible audit package for *"A Fruit-Grouped, Confound-Aware Audit of Four-Sensor Durian Ripeness Classification on a Public Dataset"* (manuscript under revision at *Digital*, digital-4726002, 2026; earlier title:
 "Limited Cross-Harvest Transfer of Durian Ripeness Classification: A Fruit-Grouped, Batch-Aware Audit of Four Sensors").

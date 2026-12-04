@@ -1,15 +1,42 @@
 {
- "title": "durian-ripeness-audit: reproducible audit package (v1.9.1) for fruit-grouped and batch-aware evaluation of thermal, multispectral, knocking-sound and RGB durian ripeness classification",
+ "title": "durian-ripeness-audit v2.5.1: reproducible audit package for \"A Fruit-Grouped, Confound-Aware Audit of Four-Sensor Durian Ripeness Classification on a Public Dataset\"",
  "upload_type": "software",
- "version": "1.9.1",
+ "version": "2.5.1",
  "license": "MIT",
- "description": "Code, frozen fruit partitions, session labels with the rule applied, recording exclusions with evidence, raw-archive inventory, feature tables, out-of-fold predictions, fitted models, model registry with hyper-parameter searches, Supplementary Tables S1-S22 and verified commands reproducing every table of the paper from cached predictions, cached features or the raw Zenodo dataset (doi:10.5281/zenodo.18603796). Derived tables: CC BY 4.0 with attribution to the dataset authors.",
+ "publication_date": "2026-12-04",
+ "creators": [
+  {
+   "name": "Kongsen, Jongsuk",
+   "affiliation": "School of Informatics, Walailak University, Nakhon Si Thammarat, Thailand",
+   "orcid": "0000-0003-0578-4126"
+  },
+  {
+   "name": "Chankhachon, Sakon",
+   "affiliation": "School of Informatics, Walailak University, Nakhon Si Thammarat, Thailand",
+   "orcid": "0009-0002-9823-3517"
+  },
+  {
+   "name": "Kaewkorn, Hathai",
+   "affiliation": "Faculty of Science and Technology, Rajamangala University of Technology Srivijaya, Nakhon Si Thammarat, Thailand",
+   "orcid": "0009-0007-3774-1784"
+  },
+  {
+   "name": "Weekaew, Jakkarin",
+   "affiliation": "School of Informatics, Walailak University, Nakhon Si Thammarat, Thailand",
+   "orcid": "0000-0001-9785-4886"
+  }
+ ],
+ "description": "Code, frozen fruit partitions, session labels with the rule applied, recording exclusions with evidence, raw-archive inventory, feature tables, out-of-fold predictions, fitted models, model registry with hyper-parameter searches, analysis plans, Supplementary Tables S1-S41 and E1-E3, and verified commands (run_all.sh) reproducing every table of the article \"A Fruit-Grouped, Confound-Aware Audit of Four-Sensor Durian Ripeness Classification on a Public Dataset\" (Digital, MDPI, manuscript digital-4726002) from cached predictions, cached features or the raw Zenodo dataset of Mesa-Satina et al. (doi:10.5281/zenodo.18603796). Release v2.5.1 has the same code, data and results as v2.5.0 (verified: 406 of 406 table comparisons identical, audit/verification_log_v2.5.0.txt); only the citation metadata were completed so that the release can be archived. Derived tables: CC BY 4.0 with attribution to the dataset authors.",
  "keywords": [
   "durian",
   "fruit ripeness",
   "multimodal sensing",
+  "thermal imaging",
+  "multispectral imaging",
+  "knocking sound",
   "fruit-grouped cross-validation",
   "data leakage",
+  "negative controls",
   "reproducibility"
  ],
  "related_identifiers": [
@@ -17,6 +44,11 @@
    "identifier": "10.5281/zenodo.18603796",
    "relation": "isDerivedFrom",
    "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/acidrainpsu1980-byte/durian-ripeness-audit/tree/v2.5.1",
+   "relation": "isIdenticalTo",
+   "resource_type": "software"
   }
  ]
 }

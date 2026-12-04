@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.5.1 — citation metadata for archiving (no code or result changes)
+
+- `CITATION.cff`: authors, affiliations and ORCID iDs filled in (were `[TODO]`); version 2.5.1, release date 2026-12-04.
+- `.zenodo.json`: updated from v1.9.1 to this release (title, creators with ORCID iDs, description, keywords), so that Zenodo
+  archives the release with a DOI. Zenodo reads `.zenodo.json` in preference to `CITATION.cff`.
+- `README.md`: version line. Code, data, intermediate files and results are unchanged from v2.5.0 (`git diff v2.5.0 v2.5.1`
+  touches only these four files), so the v2.5.0 verification (406 of 406 table comparisons identical) applies.
+
 ## v2.5.0 — revision 1b for *Digital* (Reviewer 5 analyses B1-B7)
 
 Seven post hoc analyses requested by Reviewer 5, specified in `docs/ANALYSIS_PLAN_revision1b.md` before any of them was fitted or
