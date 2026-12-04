@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.5.2 — literature table S18: full-text extraction of Orkweha et al. 2025 (no code or result changes)
+
+- `data/literature/TableS18_literature_design_extraction.csv` and its copy `audit/supplementary/TableS18_literature_design_extraction.csv`
+  (Supplementary Table S18; curated input, copied unchanged by `src/audit/build_supplementary_tables.py`): the row for ref. 15,
+  Orkweha et al. 2025 (RFAConv-KAN, doi:10.1016/j.atech.2025.101625), was extracted from the abstract only. It is now extracted
+  from the full text: 52 'Monthong' fruits (12 immature, 40 mature, 20 cured to ripeness), 2,918 knock repetitions, three classes,
+  stratified 5-fold cross-validation with splits "defined at the repetition level", 96.16 +/- 0.70% accuracy. Its fruit grouping
+  is now "sample-level split stated" and its source "full text". Summary of the 21 studies: 1 states a fruit-level split, 3 state
+  sample-level splits, 17 do not state the split unit; 3 full texts accessed (were 1 / 2 / 18 and 2).
+- The regenerated copy is byte-identical to the input (`pd.read_csv(...).to_csv(index=False)`), as for every other row; no other
+  file used by `run_all.sh` changed, so the v2.5.0 verification applies to all other tables.
+- `CITATION.cff`, `.zenodo.json`, `README.md`: version 2.5.2.
+
 ## v2.5.1 — citation metadata for archiving (no code or result changes)
 
 - `CITATION.cff`: authors, affiliations and ORCID iDs filled in (were `[TODO]`); version 2.5.1, release date 2026-12-04.

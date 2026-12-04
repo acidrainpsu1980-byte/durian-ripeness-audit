@@ -1,7 +1,7 @@
 {
- "title": "durian-ripeness-audit v2.5.1: reproducible audit package for \"A Fruit-Grouped, Confound-Aware Audit of Four-Sensor Durian Ripeness Classification on a Public Dataset\"",
+ "title": "durian-ripeness-audit v2.5.2: reproducible audit package for \"A Fruit-Grouped, Confound-Aware Audit of Four-Sensor Durian Ripeness Classification on a Public Dataset\"",
  "upload_type": "software",
- "version": "2.5.1",
+ "version": "2.5.2",
  "license": "MIT",
  "publication_date": "2026-12-04",
  "creators": [
@@ -26,7 +26,7 @@
    "orcid": "0000-0001-9785-4886"
   }
  ],
- "description": "Code, frozen fruit partitions, session labels with the rule applied, recording exclusions with evidence, raw-archive inventory, feature tables, out-of-fold predictions, fitted models, model registry with hyper-parameter searches, analysis plans, Supplementary Tables S1-S41 and E1-E3, and verified commands (run_all.sh) reproducing every table of the article \"A Fruit-Grouped, Confound-Aware Audit of Four-Sensor Durian Ripeness Classification on a Public Dataset\" (Digital, MDPI, manuscript digital-4726002) from cached predictions, cached features or the raw Zenodo dataset of Mesa-Satina et al. (doi:10.5281/zenodo.18603796). Release v2.5.1 has the same code, data and results as v2.5.0 (verified: 406 of 406 table comparisons identical, audit/verification_log_v2.5.0.txt); only the citation metadata were completed so that the release can be archived. Derived tables: CC BY 4.0 with attribution to the dataset authors.",
+ "description": "Code, frozen fruit partitions, session labels with the rule applied, recording exclusions with evidence, raw-archive inventory, feature tables, out-of-fold predictions, fitted models, model registry with hyper-parameter searches, analysis plans, Supplementary Tables S1-S41 and E1-E3, and verified commands (run_all.sh) reproducing every table of the article \"A Fruit-Grouped, Confound-Aware Audit of Four-Sensor Durian Ripeness Classification on a Public Dataset\" (Digital, MDPI, manuscript digital-4726002) from cached predictions, cached features or the raw Zenodo dataset of Mesa-Satina et al. (doi:10.5281/zenodo.18603796). Release v2.5.2 has the same code and results as v2.5.0 (verified: 406 of 406 table comparisons identical, audit/verification_log_v2.5.0.txt), with completed citation metadata and one corrected row of the curated literature table S18 (Orkweha et al. 2025, now extracted from the full text). Derived tables: CC BY 4.0 with attribution to the dataset authors.",
  "keywords": [
   "durian",
   "fruit ripeness",
@@ -46,8 +46,13 @@
    "resource_type": "dataset"
   },
   {
-   "identifier": "https://github.com/acidrainpsu1980-byte/durian-ripeness-audit/tree/v2.5.1",
+   "identifier": "https://github.com/acidrainpsu1980-byte/durian-ripeness-audit/tree/v2.5.2",
    "relation": "isIdenticalTo",
+   "resource_type": "software"
+  },
+  {
+   "identifier": "10.5281/zenodo.24807205",
+   "relation": "isNewVersionOf",
    "resource_type": "software"
   }
  ]
