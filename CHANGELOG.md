@@ -1,5 +1,25 @@
 # Changelog
 
+## v2.6.0 — second review round: within-batch date probe and masked within-date RGB contrast
+
+- `docs/ANALYSIS_PLAN_revision2.md` (commit f5b5c68, tag `prereg-revision2`): written, committed and pushed on 11 December 2026 before the
+  runs. The tag `prereg-revision1b` (commit 2b6e48a, 1 December 2026) was pushed at the same time; it had been local until then.
+  Tags are dated by the committer and give no third-party anchoring.
+- N1 `src/revision2/n1_within_batch_date_probe.py` -> `results/revision2/n1_within_batch_date_probe/`: the capture day is decodable
+  from every feature set with the batch held fixed (Immature 5 vs 6 September 0.91-0.99; Mature 19 vs 20 September 0.74-0.93; chance 0.5).
+  In the Immature batch the capture day coincides with size class and camera use; in both batches with one further day since harvest.
+- N2 `src/revision2/n2_within_date_rgb_masked.py` -> `results/revision2/n2_within_date_rgb_masked/`: the within-date gain of T + RGB over T
+  is retained with fruit-only and stalk-free fruit-body crops (+12.1 and +14.3 pp, 10 of 10 partitions) and not with the context alone
+  (+5.1 pp, 8 of 10). `n2_posthoc_localization.py` is a tabulation added after the planned results were seen.
+- `results/revision2/environment_comparison/`: the date probe with default threads differs from the shipped single-threaded tables in 4 of
+  1,100 fold-level values (at most 0.061) and by at most 0.0008 in its pooled values. The comparison under PyPI wheels was not extended.
+- `results/revision2/DEVIATIONS.md`: departures from the plan, including what was not done.
+- Verification: `bash src/revision2/run_rev2.sh` regenerated all 11 tables identically (`results/revision2/verification_rev2.txt`). This was
+  one rerun in the working tree and environment that produced the results, not a fresh copy in a new environment as for v2.4.0 and v2.5.0.
+- Not included: the round-5 embeddings needed for Table S39b (two transfers from the GPU host failed on 11 December 2026).
+- No file of v2.5.2 changed except `CITATION.cff`, `.zenodo.json`, `README.md`, `REPRODUCE.md` and this file (version 2.6.0; Walailak
+  University affiliation now names the Informatics Innovation Center of Excellence).
+
 ## v2.5.2 — literature table S18: full-text extraction of Orkweha et al. 2025 (no code or result changes)
 
 - `data/literature/TableS18_literature_design_extraction.csv` and its copy `audit/supplementary/TableS18_literature_design_extraction.csv`

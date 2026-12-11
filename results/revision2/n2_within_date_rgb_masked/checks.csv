@@ -1,0 +1,21 @@
+check,partition,value
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p0,0.00962895154953003
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p1,0.015547454357147217
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p2,0.0017500817775726318
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p3,0.013018175959587097
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p4,0.01007997989654541
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p5,0.0025961697101593018
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p6,0.0017346739768981934
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p7,0.0030778050422668457
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p8,0.012801408767700195
+max abs difference of the 'original' outer capture probabilities to intermediate_v14/fits,p9,0.009996920824050903
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p0,268.0
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p1,268.0
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p2,268.0
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p3,268.0
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p4,268.0
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p5,268.0
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p6,268.0
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p7,268.0
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p8,268.0
+sessions with the same T prediction as results/revision1b/b2_beyond_timing,p9,268.0

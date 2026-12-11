@@ -1,7 +1,8 @@
-# durian-ripeness-audit (v2.5.2)
+# durian-ripeness-audit (v2.6.0)
 
-v2.5.2 has the same code and results as v2.5.0 (verification: `audit/verification_log_v2.5.0.txt`). It completes the citation
-metadata (`CITATION.cff`, `.zenodo.json`; v2.5.1) and corrects one row of the curated literature table S18 (see `CHANGELOG.md`).
+v2.6.0 adds the two post hoc analyses of the second review round (`docs/ANALYSIS_PLAN_revision2.md`, `src/revision2/`,
+`results/revision2/`; Supplementary Table S42). No earlier file changed, so the v2.5.0 verification (`audit/verification_log_v2.5.0.txt`)
+applies to everything else. The round-5 embeddings behind Table S39b are still not included (`results/revision2/DEVIATIONS.md`, C3).
 
 Reproducible audit package for *"A Fruit-Grouped, Confound-Aware Audit of Four-Sensor Durian Ripeness Classification on a Public Dataset"* (manuscript under revision at *Digital*, digital-4726002, 2026; earlier title:
 "Limited Cross-Harvest Transfer of Durian Ripeness Classification: A Fruit-Grouped, Batch-Aware Audit of Four Sensors").

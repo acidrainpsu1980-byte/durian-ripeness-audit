@@ -2,18 +2,18 @@ cff-version: 1.2.0
 message: "If you use this code or the frozen fruit-level splits, please cite the paper and this repository, and cite the underlying dataset separately (see references)."
 type: software
 title: "durian-ripeness-audit: reproducible audit package for fruit-grouped and batch-aware evaluation of multimodal durian ripeness classification"
-version: 2.5.2
-date-released: "2026-12-04"
+version: 2.6.0
+date-released: "2026-12-11"
 license: MIT
 repository-code: "https://github.com/acidrainpsu1980-byte/durian-ripeness-audit"
 authors:
   - family-names: "Kongsen"
     given-names: "Jongsuk"
-    affiliation: "School of Informatics, Walailak University, Nakhon Si Thammarat, Thailand"
+    affiliation: "Informatics Innovation Center of Excellence, School of Informatics, Walailak University, Nakhon Si Thammarat 80160, Thailand"
     orcid: "https://orcid.org/0000-0003-0578-4126"
   - family-names: "Chankhachon"
     given-names: "Sakon"
-    affiliation: "School of Informatics, Walailak University, Nakhon Si Thammarat, Thailand"
+    affiliation: "Informatics Innovation Center of Excellence, School of Informatics, Walailak University, Nakhon Si Thammarat 80160, Thailand"
     orcid: "https://orcid.org/0009-0002-9823-3517"
   - family-names: "Kaewkorn"
     given-names: "Hathai"
@@ -21,7 +21,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-3774-1784"
   - family-names: "Weekaew"
     given-names: "Jakkarin"
-    affiliation: "School of Informatics, Walailak University, Nakhon Si Thammarat, Thailand"
+    affiliation: "Informatics Innovation Center of Excellence, School of Informatics, Walailak University, Nakhon Si Thammarat 80160, Thailand"
     orcid: "https://orcid.org/0000-0001-9785-4886"
 keywords:
   - durian

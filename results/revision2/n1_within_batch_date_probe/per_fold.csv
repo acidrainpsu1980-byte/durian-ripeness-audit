@@ -1,0 +1,751 @@
+subset,features,partition,fold,balanced_accuracy
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p0,0,0.8571428571428572
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p0,1,0.875
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p0,2,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p0,3,0.95
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p0,4,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p1,0,0.6666666666666666
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p1,1,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p1,2,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p1,3,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p1,4,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p2,0,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p2,1,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p2,2,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p2,3,0.875
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p2,4,0.9
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p3,0,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p3,1,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p3,2,0.9375
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p3,3,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p3,4,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p4,0,0.8
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p4,1,0.8333333333333333
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p4,2,0.875
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p4,3,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p4,4,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p5,0,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p5,1,0.7777777777777778
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p5,2,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p5,3,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p5,4,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p6,0,0.85
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p6,1,0.9375
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p6,2,0.9
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p6,3,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p6,4,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p7,0,0.85
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p7,1,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p7,2,0.8636363636363636
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p7,3,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p7,4,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p8,0,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p8,1,0.8333333333333333
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p8,2,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p8,3,0.9
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p8,4,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p9,0,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p9,1,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p9,2,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p9,3,1.0
+"N1-I Immature, 5 vs 6 Sep",thermal:full,p9,4,0.8333333333333333
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p0,0,0.8571428571428572
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p0,1,0.875
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p0,2,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p0,3,0.95
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p0,4,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p1,0,0.9166666666666666
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p1,1,0.75
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p1,2,0.9375
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p1,3,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p1,4,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p2,0,0.8333333333333333
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p2,1,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p2,2,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p2,3,0.8125
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p2,4,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p3,0,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p3,1,0.9
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p3,2,0.8125
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p3,3,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p3,4,0.9
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p4,0,0.8285714285714285
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p4,1,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p4,2,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p4,3,0.8285714285714285
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p4,4,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p5,0,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p5,1,0.8333333333333333
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p5,2,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p5,3,0.8333333333333333
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p5,4,0.7142857142857143
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p6,0,0.7
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p6,1,0.9375
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p6,2,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p6,3,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p6,4,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p7,0,0.9
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p7,1,0.9
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p7,2,0.9545454545454546
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p7,3,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p7,4,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p8,0,0.7
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p8,1,0.8888888888888888
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p8,2,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p8,3,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p8,4,0.8571428571428572
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p9,0,0.7
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p9,1,1.0
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p9,2,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p9,3,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",multispectral:full,p9,4,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",sound:full,p0,0,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p0,1,0.9375
+"N1-I Immature, 5 vs 6 Sep",sound:full,p0,2,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",sound:full,p0,3,0.9
+"N1-I Immature, 5 vs 6 Sep",sound:full,p0,4,0.8571428571428572
+"N1-I Immature, 5 vs 6 Sep",sound:full,p1,0,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p1,1,0.875
+"N1-I Immature, 5 vs 6 Sep",sound:full,p1,2,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p1,3,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p1,4,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p2,0,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p2,1,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p2,2,0.75
+"N1-I Immature, 5 vs 6 Sep",sound:full,p2,3,0.9375
+"N1-I Immature, 5 vs 6 Sep",sound:full,p2,4,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p3,0,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p3,1,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p3,2,0.9375
+"N1-I Immature, 5 vs 6 Sep",sound:full,p3,3,0.8333333333333333
+"N1-I Immature, 5 vs 6 Sep",sound:full,p3,4,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p4,0,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p4,1,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p4,2,0.8125
+"N1-I Immature, 5 vs 6 Sep",sound:full,p4,3,0.9
+"N1-I Immature, 5 vs 6 Sep",sound:full,p4,4,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p5,0,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",sound:full,p5,1,0.8333333333333333
+"N1-I Immature, 5 vs 6 Sep",sound:full,p5,2,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p5,3,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",sound:full,p5,4,0.875
+"N1-I Immature, 5 vs 6 Sep",sound:full,p6,0,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p6,1,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p6,2,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p6,3,0.9
+"N1-I Immature, 5 vs 6 Sep",sound:full,p6,4,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p7,0,0.9
+"N1-I Immature, 5 vs 6 Sep",sound:full,p7,1,0.9
+"N1-I Immature, 5 vs 6 Sep",sound:full,p7,2,0.9545454545454546
+"N1-I Immature, 5 vs 6 Sep",sound:full,p7,3,0.9375
+"N1-I Immature, 5 vs 6 Sep",sound:full,p7,4,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p8,0,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p8,1,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",sound:full,p8,2,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p8,3,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p8,4,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",sound:full,p9,0,0.75
+"N1-I Immature, 5 vs 6 Sep",sound:full,p9,1,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p9,2,1.0
+"N1-I Immature, 5 vs 6 Sep",sound:full,p9,3,0.8571428571428572
+"N1-I Immature, 5 vs 6 Sep",sound:full,p9,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p0,0,0.8571428571428572
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p0,1,0.875
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p0,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p0,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p0,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p1,0,0.9166666666666666
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p1,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p1,2,0.875
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p1,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p1,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p2,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p2,1,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p2,2,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p2,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p2,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p3,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p3,1,0.95
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p3,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p3,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p3,4,0.9
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p4,0,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p4,1,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p4,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p4,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p4,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p5,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p5,1,0.7777777777777777
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p5,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p5,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p5,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p6,0,0.75
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p6,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p6,2,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p6,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p6,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p7,0,0.7
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p7,1,0.9
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p7,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p7,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p7,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p8,0,0.65
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p8,1,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p8,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p8,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p8,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p9,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p9,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p9,2,0.8333333333333333
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p9,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:hc,p9,4,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p0,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p0,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p0,2,0.9166666666666667
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p0,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p0,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p1,0,0.9166666666666666
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p1,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p1,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p1,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p1,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p2,0,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p2,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p2,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p2,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p2,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p3,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p3,1,0.95
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p3,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p3,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p3,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p4,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p4,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p4,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p4,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p4,4,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p5,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p5,1,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p5,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p5,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p5,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p6,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p6,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p6,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p6,3,0.9285714285714286
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p6,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p7,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p7,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p7,2,0.9545454545454546
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p7,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p7,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p8,0,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p8,1,0.9444444444444444
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p8,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p8,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p8,4,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p9,0,0.95
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p9,1,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p9,2,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p9,3,1.0
+"N1-I Immature, 5 vs 6 Sep",rgb:effnet,p9,4,1.0
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p0,0,0.8375
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p0,1,0.8125
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p0,2,0.5625
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p0,3,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p0,4,0.875
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p1,0,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p1,1,0.75
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p1,2,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p1,3,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p1,4,0.7321428571428572
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p2,0,1.0
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p2,1,0.8035714285714286
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p2,2,0.7166666666666667
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p2,3,0.9
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p2,4,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p3,0,0.9
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p3,1,0.6785714285714286
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p3,2,0.7321428571428572
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p3,3,1.0
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p3,4,0.7333333333333334
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p4,0,0.75
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p4,1,0.75
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p4,2,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p4,3,0.7916666666666667
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p4,4,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p5,0,0.8
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p5,1,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p5,2,0.8125
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p5,3,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p5,4,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p6,0,0.65
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p6,1,0.7857142857142857
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p6,2,0.6333333333333333
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p6,3,0.7916666666666667
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p6,4,1.0
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p7,0,1.0
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p7,1,0.9
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p7,2,0.75
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p7,3,0.7916666666666667
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p7,4,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p8,0,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p8,1,0.8125
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p8,2,1.0
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p8,3,0.8125
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p8,4,0.6785714285714286
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p9,0,0.7083333333333333
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p9,1,1.0
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p9,2,0.8035714285714286
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p9,3,0.7
+"N1-M Mature, 19 vs 20 Sep",thermal:full,p9,4,1.0
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p0,0,0.775
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p0,1,0.75
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p0,2,0.4375
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p0,3,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p0,4,1.0
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p1,0,0.7333333333333334
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p1,1,0.6607142857142857
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p1,2,0.5166666666666667
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p1,3,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p1,4,0.8035714285714286
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p2,0,0.8125
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p2,1,0.6785714285714286
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p2,2,0.7
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p2,3,0.8
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p2,4,0.6333333333333333
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p3,0,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p3,1,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p3,2,0.5535714285714286
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p3,3,0.7916666666666667
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p3,4,0.6166666666666667
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p4,0,0.7
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p4,1,0.8888888888888888
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p4,2,0.7857142857142857
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p4,3,0.75
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p4,4,0.7321428571428572
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p5,0,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p5,1,0.5833333333333333
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p5,2,0.9375
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p5,3,0.7619047619047619
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p5,4,0.48214285714285715
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p6,0,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p6,1,0.7321428571428572
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p6,2,0.6
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p6,3,0.6666666666666667
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p6,4,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p7,0,0.8
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p7,1,0.65
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p7,2,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p7,3,0.75
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p7,4,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p8,0,0.45
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p8,1,0.75
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p8,2,0.7083333333333333
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p8,3,0.9375
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p8,4,0.6785714285714286
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p9,0,0.9375
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p9,1,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p9,2,0.6785714285714286
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p9,3,0.7
+"N1-M Mature, 19 vs 20 Sep",multispectral:full,p9,4,0.9
+"N1-M Mature, 19 vs 20 Sep",sound:full,p0,0,0.9
+"N1-M Mature, 19 vs 20 Sep",sound:full,p0,1,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p0,2,0.9375
+"N1-M Mature, 19 vs 20 Sep",sound:full,p0,3,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p0,4,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p1,0,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p1,1,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p1,2,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p1,3,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",sound:full,p1,4,0.875
+"N1-M Mature, 19 vs 20 Sep",sound:full,p2,0,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p2,1,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",sound:full,p2,2,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p2,3,0.9
+"N1-M Mature, 19 vs 20 Sep",sound:full,p2,4,0.9
+"N1-M Mature, 19 vs 20 Sep",sound:full,p3,0,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p3,1,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p3,2,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",sound:full,p3,3,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p3,4,0.9
+"N1-M Mature, 19 vs 20 Sep",sound:full,p4,0,0.8
+"N1-M Mature, 19 vs 20 Sep",sound:full,p4,1,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p4,2,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p4,3,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",sound:full,p4,4,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",sound:full,p5,0,0.75
+"N1-M Mature, 19 vs 20 Sep",sound:full,p5,1,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p5,2,0.875
+"N1-M Mature, 19 vs 20 Sep",sound:full,p5,3,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",sound:full,p5,4,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",sound:full,p6,0,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p6,1,0.875
+"N1-M Mature, 19 vs 20 Sep",sound:full,p6,2,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p6,3,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",sound:full,p6,4,0.875
+"N1-M Mature, 19 vs 20 Sep",sound:full,p7,0,0.9
+"N1-M Mature, 19 vs 20 Sep",sound:full,p7,1,0.9
+"N1-M Mature, 19 vs 20 Sep",sound:full,p7,2,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p7,3,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",sound:full,p7,4,0.9
+"N1-M Mature, 19 vs 20 Sep",sound:full,p8,0,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",sound:full,p8,1,0.8125
+"N1-M Mature, 19 vs 20 Sep",sound:full,p8,2,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",sound:full,p8,3,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p8,4,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p9,0,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p9,1,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",sound:full,p9,2,0.875
+"N1-M Mature, 19 vs 20 Sep",sound:full,p9,3,1.0
+"N1-M Mature, 19 vs 20 Sep",sound:full,p9,4,1.0
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p0,0,0.675
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p0,1,0.8125
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p0,2,1.0
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p0,3,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p0,4,0.6666666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p1,0,0.75
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p1,1,0.8035714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p1,2,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p1,3,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p1,4,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p2,0,0.9375
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p2,1,0.875
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p2,2,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p2,3,0.9
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p2,4,0.7333333333333334
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p3,0,0.9
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p3,1,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p3,2,0.6607142857142857
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p3,3,0.7916666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p3,4,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p4,0,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p4,1,0.6388888888888888
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p4,2,1.0
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p4,3,0.7916666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p4,4,0.75
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p5,0,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p5,1,0.7083333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p5,2,0.7083333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p5,3,1.0
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p5,4,0.8035714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p6,0,0.7166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p6,1,0.75
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p6,2,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p6,3,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p6,4,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p7,0,0.8
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p7,1,0.9166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p7,2,0.7708333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p7,3,0.875
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p7,4,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p8,0,0.8
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p8,1,0.7708333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p8,2,0.9375
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p8,3,0.4375
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p8,4,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p9,0,0.6666666666666666
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p9,1,1.0
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p9,2,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p9,3,0.9
+"N1-M Mature, 19 vs 20 Sep",rgb:hc,p9,4,0.7333333333333334
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p0,0,0.8
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p0,1,0.5833333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p0,2,0.9375
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p0,3,0.9285714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p0,4,0.875
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p1,0,0.7
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p1,1,0.5892857142857143
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p1,2,0.9
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p1,3,0.5952380952380952
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p1,4,0.7321428571428572
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p2,0,0.7708333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p2,1,0.6785714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p2,2,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p2,3,0.8
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p2,4,0.7166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p3,0,0.8
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p3,1,0.5892857142857143
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p3,2,0.7857142857142857
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p3,3,0.875
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p3,4,1.0
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p4,0,0.8
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p4,1,0.5833333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p4,2,0.7321428571428572
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p4,3,0.625
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p4,4,0.6785714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p5,0,0.6666666666666666
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p5,1,0.625
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p5,2,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p5,3,0.8571428571428572
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p5,4,0.4107142857142857
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p6,0,0.8
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p6,1,0.5178571428571428
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p6,2,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p6,3,0.625
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p6,4,0.5535714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p7,0,0.65
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p7,1,0.65
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p7,2,0.8333333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p7,3,0.7916666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p7,4,0.6166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p8,0,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p8,1,0.5208333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p8,2,0.7708333333333333
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p8,3,0.8125
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p8,4,0.875
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p9,0,0.6666666666666666
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p9,1,0.8166666666666667
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p9,2,0.8035714285714286
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p9,3,0.9
+"N1-M Mature, 19 vs 20 Sep",rgb:effnet,p9,4,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p0,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p0,1,0.9166666666666667
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p0,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p0,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p0,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p1,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p1,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p1,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p1,3,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p1,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p2,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p2,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p2,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p2,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p2,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p3,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p3,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p3,2,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p3,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p3,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p4,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p4,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p4,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p4,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p4,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p5,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p5,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p5,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p5,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p5,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p6,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p6,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p6,2,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p6,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p6,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p7,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p7,1,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p7,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p7,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p7,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p8,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p8,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p8,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p8,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p8,4,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p9,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p9,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p9,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p9,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",thermal:full,p9,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p0,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p0,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p0,2,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p0,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p0,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p1,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p1,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p1,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p1,3,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p1,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p2,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p2,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p2,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p2,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p2,4,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p3,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p3,1,0.9166666666666667
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p3,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p3,3,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p3,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p4,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p4,1,0.9
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p4,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p4,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p4,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p5,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p5,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p5,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p5,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p5,4,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p6,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p6,1,0.6333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p6,2,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p6,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p6,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p7,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p7,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p7,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p7,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p7,4,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p8,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p8,1,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p8,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p8,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p8,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p9,0,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p9,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p9,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p9,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",multispectral:full,p9,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p0,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p0,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p0,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p0,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p0,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p1,0,0.9166666666666667
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p1,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p1,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p1,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p1,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p2,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p2,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p2,2,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p2,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p2,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p3,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p3,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p3,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p3,3,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p3,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p4,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p4,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p4,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p4,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p4,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p5,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p5,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p5,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p5,3,0.9166666666666667
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p5,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p6,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p6,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p6,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p6,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p6,4,0.9166666666666667
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p7,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p7,1,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p7,2,0.5
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p7,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p7,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p8,0,0.9375
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p8,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p8,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p8,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p8,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p9,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p9,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p9,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p9,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",sound:full,p9,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p0,0,0.9
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p0,1,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p0,2,0.6666666666666666
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p0,3,0.6
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p0,4,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p1,0,0.6666666666666666
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p1,1,0.5
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p1,2,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p1,3,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p1,4,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p2,0,0.6666666666666667
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p2,1,0.7333333333333334
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p2,2,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p2,3,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p2,4,0.5833333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p3,0,0.625
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p3,1,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p3,2,0.5
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p3,3,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p3,4,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p4,0,0.625
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p4,1,0.6333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p4,2,0.4
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p4,3,0.6333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p4,4,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p5,0,0.6666666666666666
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p5,1,0.4583333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p5,2,0.45
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p5,3,0.5833333333333334
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p5,4,0.5
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p6,0,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p6,1,0.7333333333333334
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p6,2,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p6,3,0.3333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p6,4,0.6666666666666667
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p7,0,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p7,1,0.375
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p7,2,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p7,3,0.7333333333333334
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p7,4,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p8,0,0.9375
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p8,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p8,2,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p8,3,0.775
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p8,4,0.7083333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p9,0,0.7083333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p9,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p9,2,0.9
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p9,3,0.5
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:hc,p9,4,0.7083333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p0,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p0,1,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p0,2,0.6666666666666666
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p0,3,0.5
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p0,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p1,0,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p1,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p1,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p1,3,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p1,4,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p2,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p2,1,0.8
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p2,2,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p2,3,0.9166666666666667
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p2,4,0.5833333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p3,0,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p3,1,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p3,2,0.625
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p3,3,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p3,4,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p4,0,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p4,1,0.7333333333333334
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p4,2,0.5
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p4,3,0.7333333333333334
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p4,4,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p5,0,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p5,1,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p5,2,0.65
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p5,3,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p5,4,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p6,0,0.5666666666666667
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p6,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p6,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p6,3,0.5
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p6,4,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p7,0,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p7,1,0.5
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p7,2,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p7,3,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p7,4,0.8333333333333333
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p8,0,0.625
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p8,1,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p8,2,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p8,3,0.475
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p8,4,0.875
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p9,0,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p9,1,0.7333333333333334
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p9,2,1.0
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p9,3,0.75
+"N1-O Overmature, 24 Sep vs 2 Oct (descriptive)",rgb:effnet,p9,4,1.0

@@ -1,0 +1,18 @@
+# Revision 2 verification: bash src/revision2/run_rev2.sh 8 (regenerates N1 and N2 into results_repro/revision2 and compares with results/revision2)
+# date: 2026-12-11; machine: authors' 10-core Apple-silicon laptop, CPU only; conda-forge environment of environment.yml (env durian);
+# commit of code and results: see git log of results/revision2; all fits single-threaded inside 8 worker processes.
+ok       covariates.csv                                               rows=    31 max|diff|=0
+ok       per_fold.csv                                                 rows=   750 max|diff|=0
+ok       within_batch_date_probe.csv                                  rows=    15 max|diff|=0
+3/3 tables identical
+ok       checks.csv                                                   rows=    20 max|diff|=0
+ok       pooled_contrasts.csv                                         rows=     8 max|diff|=0
+ok       posthoc_accuracy_ten_dates.csv                               rows=    18 max|diff|=0
+ok       posthoc_recall_by_date_class.csv                             rows=    22 max|diff|=0
+ok       ripe_overripe_accuracy.csv                                   rows=     9 max|diff|=0
+ok       within_date_contrasts.csv                                    rows=     8 max|diff|=0
+ok       within_date_scores.csv                                       rows=     9 max|diff|=0
+ok       oof_predictions.parquet                                      rows= 24120 max|diff|=0
+8/8 tables identical
+done: revision-2 tables are identical to the shipped ones
+exit 0

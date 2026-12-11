@@ -161,6 +161,15 @@ B3 is evaluated from the shipped within-batch fits unless `REV1B_REFIT=1`; B5(b)
 embeddings, not shipped); the 600 knock-CNN seed fits of B7 were made on the GPU host and are shipped, not rerun. No knock CNN is
 retrained by this stage.
 
+## 5b. Revision 2 (v2.6.0)
+
+```bash
+bash src/revision2/run_rev2.sh 8      # N1 (~12 min) and N2 (~60 min) -> results_repro/revision2, compared with results/revision2
+```
+Fits run single-threaded inside the worker processes. The stage is not part of `run_all.sh`. It was verified by one rerun in the authors'
+working tree and environment (`results/revision2/verification_rev2.txt`: 11 of 11 tables identical), not in a fresh copy. Table S39b still
+needs the round-5 embeddings (`R5_EMB=<dir>`), which are not in the package.
+
 ## 5. Optional stages (v2.0–v2.3)
 
 ```bash
