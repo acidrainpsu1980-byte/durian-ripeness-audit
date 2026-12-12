@@ -4,7 +4,7 @@
 # Default (~3 min): from the shipped fits - B5 session probabilities, the ambient-subtracted thermal fits, the knock-CNN seed fits.
 #   REV1B_REFIT=1   also refits B5(a) (same learner, ten partitions; ~10 min on 9 workers) and the ambient-subtracted thermal candidates
 #                   (B6a; ~8 min on 6 workers) and compares them with the shipped session probabilities / fits
-#   R5_EMB=<dir>    also refits the B5(b) round-5 probes from the frozen embeddings (kept on the GPU host; md5 checked; ~7 min)
+#   R5_EMB=<dir>    also refits the B5(b) round-5 probes from the frozen embeddings (shipped since v2.6.1 in intermediate_r5emb/; md5 checked; ~7 min)
 #   DURIAN_DATA_ROOT=<zips>  also re-reads the thermal archive for the deposit facts (B6a; ~3 min)
 # The 600 knock-CNN seed fits (B7b) were made on the GPU host (src/revision1b/knock_seeds/host_seeds.sh) and are not rerun here.
 set -euo pipefail

@@ -117,7 +117,8 @@ departures are stated with their size.
    `lgbm`, RGB `hc_lgbm`), one of which is chosen per outer fold by the inner CV. Inner CV: fruit-grouped 3-fold on the outer training
    captures, capture macro-F1 (as the submitted candidates). Only outer fits are needed (no family selection), so no fold-pair fits were made.
 3. **Embeddings (b).** The round-5 embeddings are documented in the package (`docs/round5/`, md5 list) but kept on the GPU host. Four files
-   were copied (md5 verified against `docs/round5/emb_md5_list.txt`) and are not shipped (75 MB); `R5_EMB` points the refit at them. One
+   were copied (md5 verified against `docs/round5/emb_md5_list.txt`) and are not shipped (75 MB); `R5_EMB` points the refit at them. [Note of 12 December 2026: shipped since v2.6.1 in
+   `intermediate_r5emb/`.] One
    encoder per sensor was probed, the round-5 primary one: DINOv2-base `pooler` for thermal (`padsq_fixed20to40C`), multispectral
    (`band8`, the eight band embeddings concatenated, 6144 dimensions, as in round 5) and RGB (`padsq`); BEATs W150 `maskedmean` for sound,
    averaged over the knocks of each recording (one row per analysed recording). The secondary round-5 encoders (SigLIP, CLIP, PANNs, AST,

@@ -47,7 +47,8 @@ All runs: 11 December 2026, authors' CPU machine, conda-forge environment of `en
 2. The rerun in an environment built from PyPI wheels was not carried out. The known difference is that of the test of
    30 November 2026 (`results/lobo_table.csv`, at most 0.0125; the run stops at the first differing table, so later stages
    were not compared). See `results/revision2/environment_comparison/README.md`.
-3. Round-5 embeddings (Reviewer 5, N5: deposit requested). Not deposited. Two attempts on 11 December 2026 to copy the four
-   embedding files and their indexes (about 75 MB) from the GPU host (`/root/durian_r5/emb`) transferred no file; the cause was not
-   established. Table S39b (B5b) therefore still needs `R5_EMB=<dir>` and cannot be regenerated from the archived package alone.
-   The md5 sums of the files are unchanged in `docs/round5/emb_md5_list.txt`.
+3. Round-5 embeddings (Reviewer 5, N5: deposit requested). Shipped since v2.6.1 in `intermediate_r5emb/` (four embeddings and four
+   index files, 71 MB; all md5 sums equal `docs/round5/emb_md5_list.txt`). Table S39b (B5b) was regenerated identically from them
+   (`verification_r5emb.txt`). Correction: this item said in v2.6.0 that two attempts to copy the files "transferred no file". That was
+   wrong; the transfers had succeeded and the check had looked in the wrong folder. The embeddings were therefore missing from v2.6.0
+   because of that error, not because they could not be copied.

@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.6.1 — round-5 embeddings for Table S39b shipped; correction of a statement in v2.6.0
+
+- `intermediate_r5emb/`: the four frozen round-5 embeddings used by the representation-matched probes (B5b, Supplementary Table S39b) and
+  their four index files (71 MB; DINOv2-base pooler for thermal, multispectral and RGB; BEATs W150 masked mean for sound), copied from the
+  GPU host on 11-12 December 2026. All eight md5 sums equal those of `docs/round5/emb_md5_list.txt`.
+- Verification: `R5_EMB=intermediate_r5emb bash src/revision1b/run_b5_b7.sh` refitted the B5(b) probes from these files and regenerated
+  `probe_session_oof.parquet`, `probe_inner_choices.csv` and every B5-B7 table identically (`results/revision2/verification_r5emb.txt`).
+- **Correction.** v2.6.0 stated in `results/revision2/DEVIATIONS.md` (C3), in this changelog and in its release notes that two transfers
+  of the embeddings from the GPU host "transferred no file". That was wrong: the transfers had succeeded, and the check had looked in the
+  wrong folder. `results/revision2/DEVIATIONS.md` C3 is corrected; the v2.6.0 entry below is left as released.
+- `REPRODUCE.md`, `README.md`, the header comment of `src/revision1b/run_b5_b7.sh` and a dated note in
+  `results/revision1b/DEVIATIONS.md` (B5, item 3) now say where the embeddings are. No code and no result file changed.
+- `CITATION.cff`, `.zenodo.json`: version 2.6.1.
+
 ## v2.6.0 — second review round: within-batch date probe and masked within-date RGB contrast
 
 - `docs/ANALYSIS_PLAN_revision2.md` (commit f5b5c68, tag `prereg-revision2`): written, committed and pushed on 11 December 2026 before the
