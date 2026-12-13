@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.6.2 — sensitivity of the timing controls to the harvest dates of 13 sessions
+
+- `docs/ANALYSIS_PLAN_revision2b.md` and `src/revision2b/dates_sensitivity.py` (commit 914915d, tag `prereg-revision2b`): committed on
+  13 December 2026 and pushed before the run. Tags are dated by the committer and give no third-party anchoring.
+- Background: according to the dataset authors (personal communication, 10 December 2026) the logged harvest date of 13 Overmature-batch
+  fruits imaged on 24 September 2025 is wrong (nine default-filled dates, four fallen fruits), so `days_from_recorded_harvest` = -5 is
+  wrong for 13 of the 268 sessions.
+- `results/revision2b/dates_sensitivity/`: the sensor-free controls and the contrasts (T+S) - T refitted with corrected dates (D1, 264
+  sessions) and with the 13 sessions removed (D2, 255 sessions). The timing model scores 0.832 and 0.831 against 0.833; every interval of
+  (T+S) - T includes zero in both variants. `results/revision2b/RESULTS_SUMMARY.md`, `DEVIATIONS.md`, `verification_rev2b.txt`.
+- No shipped result changed; `audit/sessions.csv` keeps the logged values. `README.md`, `REPRODUCE.md`, `CITATION.cff`, `.zenodo.json`: version 2.6.2.
+
 ## v2.6.1 — round-5 embeddings for Table S39b shipped; correction of a statement in v2.6.0
 
 - `intermediate_r5emb/`: the four frozen round-5 embeddings used by the representation-matched probes (B5b, Supplementary Table S39b) and

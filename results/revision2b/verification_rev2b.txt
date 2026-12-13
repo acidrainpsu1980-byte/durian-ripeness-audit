@@ -1,0 +1,12 @@
+# Revision 2b verification: bash src/revision2b/run_rev2b.sh (regenerates results/revision2b/dates_sensitivity into results_repro/revision2b and compares)
+# date: 2026-12-14 (05:50-06:28 +07:00); machine: authors' 10-core Apple-silicon laptop, CPU only; conda-forge environment of environment.yml (env durian); OMP_NUM_THREADS=4
+# same working tree and environment as the run that produced the shipped tables, not a fresh copy of the package; code of commit 914915d
+ok       beyond_timing_contrasts.csv                                  rows=    60 max|diff|=0
+ok       checks.csv                                                   rows=   111 max|diff|=0
+ok       controls.csv                                                 rows=   140 max|diff|=0
+ok       procedure_minus_control.csv                                  rows=   120 max|diff|=0
+ok       within_date_contrasts.csv                                    rows=    60 max|diff|=0
+ok       predictions.parquet                                          rows=225120 max|diff|=0
+6/6 tables identical
+[REV2B] all revision-2b tables identical to the shipped ones
+# wall time 37 min

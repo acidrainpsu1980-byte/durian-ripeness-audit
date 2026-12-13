@@ -1,4 +1,9 @@
-# durian-ripeness-audit (v2.6.1)
+# durian-ripeness-audit (v2.6.2)
+
+v2.6.2 adds a post hoc sensitivity analysis of the sensor-free timing controls to the harvest dates of 13 sessions that the dataset
+authors reported as wrong (`docs/ANALYSIS_PLAN_revision2b.md`, `src/revision2b/`, `results/revision2b/`; Supplementary Table S43): the
+timing model scores 0.832 and 0.831 against 0.833, and no sensor is shown to add information beyond acquisition timing in either variant.
+No shipped result changed.
 
 v2.6.1 contains the two post hoc analyses of the second review round (`docs/ANALYSIS_PLAN_revision2.md`, `src/revision2/`,
 `results/revision2/`; Supplementary Table S42; added in v2.6.0) and now ships the round-5 embeddings behind Supplementary Table S39b

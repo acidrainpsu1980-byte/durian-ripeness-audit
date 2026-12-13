@@ -171,6 +171,13 @@ working tree and environment (`results/revision2/verification_rev2.txt`: 11 of 1
 (B5b) regenerates from the shipped round-5 embeddings with `R5_EMB=intermediate_r5emb bash src/revision1b/run_b5_b7.sh` (~10 min;
 `results/revision2/verification_r5emb.txt`).
 
+The sensitivity analysis of the timing controls to the harvest dates of 13 sessions (Supplementary Table S43; `docs/ANALYSIS_PLAN_revision2b.md`):
+```bash
+bash src/revision2b/run_rev2b.sh    # ~35 min -> results_repro/revision2b, compared with results/revision2b
+```
+It refits the metadata models and the T + S stackers only (OMP_NUM_THREADS=4) and was verified by one rerun in the authors' working tree
+(`results/revision2b/verification_rev2b.txt`), not in a fresh copy.
+
 ## 5. Optional stages (v2.0–v2.3)
 
 ```bash
